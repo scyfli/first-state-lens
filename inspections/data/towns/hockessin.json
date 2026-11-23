@@ -34,20 +34,12 @@
    "id": "98f7dc5c56",
    "inspections": [
     {
-     "date": "2026-10-27",
+     "date": "2026-10-30",
      "type": "Routine",
      "violations": [
       {
-       "code": "3-306.11",
-       "description": "Food Display-Preventing Contamination by Consumers"
-      },
-      {
        "code": "4-204.112",
        "description": "Temperature Measuring Devices-Functionality"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
       },
       {
        "code": "6-501.16",
@@ -479,6 +471,26 @@
    "id": "68568bce4a",
    "inspections": [
     {
+     "date": "2026-11-05",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "5-103.11",
+       "description": "Capacity-Quantity and Availability"
+      }
+     ]
+    },
+    {
+     "date": "2026-10-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "5-103.11",
+       "description": "Capacity-Quantity and Availability"
+      }
+     ]
+    },
+    {
      "date": "2026-10-20",
      "type": "Routine",
      "violations": [
@@ -842,11 +854,6 @@
        "description": "System Maintained in Good Repair"
       }
      ]
-    },
-    {
-     "date": "2024-11-15",
-     "type": "Follow-up",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -1168,11 +1175,6 @@
        "description": "Using a Handwashing Sink-Operation and Maintenance"
       }
      ]
-    },
-    {
-     "date": "2024-11-12",
-     "type": "Follow-up",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -1662,6 +1664,6 @@
   }
  ],
  "slug": "hockessin",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Hockessin"
 }

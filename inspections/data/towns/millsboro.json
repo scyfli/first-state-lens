@@ -3,7 +3,7 @@
   {
    "address": "26370 Bay Farm Rd",
    "city": "Millsboro",
-   "id": "17f25be41c",
+   "id": "9ab728bb50",
    "inspections": [
     {
      "date": "2026-09-15",
@@ -21,7 +21,7 @@
     }
    ],
    "mobile": false,
-   "name": "AFC Sushi @ Harris Teeter #336",
+   "name": "AFC SUSHI - HARRIS TEETER #336 - AFC Franchise Cor",
    "zip": "19966"
   },
   {
@@ -286,20 +286,6 @@
        "description": "Using a Handwashing Sink-Operation and Maintenance"
       }
      ]
-    },
-    {
-     "date": "2024-11-14",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -422,16 +408,6 @@
      "date": "2025-01-08",
      "type": "Follow-up",
      "violations": []
-    },
-    {
-     "date": "2024-11-13",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "5-202.12",
-       "description": "Handwashing Sinks, Installation"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -777,6 +753,36 @@
    "city": "Millsboro",
    "id": "0d461bcf49",
    "inspections": [
+    {
+     "date": "2026-11-05",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "3-307.11",
+       "description": "Miscellaneous Sources of Contamination"
+      },
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      },
+      {
+       "code": "6-202.13",
+       "description": "Insect Control Devices, Design and Installation"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
     {
      "date": "2026-05-13",
      "type": "Routine",
@@ -1218,6 +1224,42 @@
    "city": "Millsboro",
    "id": "4702caa275",
    "inspections": [
+    {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-201.11",
+       "description": "Floors, Walls and Ceilings-Cleanability"
+      },
+      {
+       "code": "6-501.11",
+       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-04",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-201.11",
+       "description": "Floors, Walls and Ceilings-Cleanability"
+      },
+      {
+       "code": "6-501.11",
+       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      }
+     ]
+    },
     {
      "date": "2026-03-31",
      "type": "Routine",
@@ -3590,16 +3632,6 @@
        "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
       }
      ]
-    },
-    {
-     "date": "2024-11-18",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -4561,16 +4593,6 @@
        "description": "Other Liquid Wastes and Rainwater"
       }
      ]
-    },
-    {
-     "date": "2024-11-13",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -4778,52 +4800,6 @@
      "date": "2024-12-02",
      "type": "Follow-up",
      "violations": []
-    },
-    {
-     "date": "2024-11-13",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-101.11",
-       "description": "Safe, Unadulterated and Honestly Presented"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "3-307.11",
-       "description": "Miscellaneous Sources of Contamination"
-      },
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      },
-      {
-       "code": "8-405.11",
-       "description": "Timely Correction"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -5154,20 +5130,6 @@
        "description": "Timely Correction"
       }
      ]
-    },
-    {
-     "date": "2024-11-13",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "8-405.11",
-       "description": "Timely Correction"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -5306,58 +5268,6 @@
   {
    "address": "25938 Plaza Dr Unit 3",
    "city": "Millsboro",
-   "id": "69a5407535",
-   "inspections": [
-    {
-     "date": "2024-11-06",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "2-102.11",
-       "description": "Demonstration of Knowledge"
-      },
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "3-301.11",
-       "description": "Preventing Contamination from Hands"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      },
-      {
-       "code": "6-301.14",
-       "description": "Handwashing Signage"
-      },
-      {
-       "code": "8-405.11",
-       "description": "Timely Correction"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Wings To Go",
-   "zip": "19966"
-  },
-  {
-   "address": "25938 Plaza Dr Unit 3",
-   "city": "Millsboro",
    "id": "c6e6cbad5e",
    "inspections": [
     {
@@ -5421,6 +5331,16 @@
    "city": "Millsboro",
    "id": "c39b447ae8",
    "inspections": [
+    {
+     "date": "2026-11-12",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      }
+     ]
+    },
     {
      "date": "2026-09-30",
      "type": "Routine",
@@ -6066,28 +5986,6 @@
        "description": "Mechanical-Ventilation"
       }
      ]
-    },
-    {
-     "date": "2024-11-08",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "2-102.11",
-       "description": "Demonstration of Knowledge"
-      },
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "6-304.11",
-       "description": "Mechanical-Ventilation"
-      },
-      {
-       "code": "8-405.11",
-       "description": "Timely Correction"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -6096,6 +5994,6 @@
   }
  ],
  "slug": "millsboro",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Millsboro"
 }

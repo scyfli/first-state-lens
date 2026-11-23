@@ -1,22 +1,24 @@
 {
  "dashboard": "inspections",
  "dates_after_source_update": [
-  "2026-11-18",
-  "2026-12-03"
+  "2026-11-23",
+  "2026-11-24",
+  "2026-12-03",
+  "2026-12-04"
  ],
- "generated_at": "2026-11-16T19:33:24Z",
+ "generated_at": "2026-11-23T21:06:56Z",
  "row_counts": {
-  "establishments": 3741,
-  "inspections": 9261,
-  "rows_after_source_update": 10,
+  "establishments": 3742,
+  "inspections": 9251,
+  "rows_after_source_update": 48,
   "rows_before_window": 0,
-  "rows_in": 33463,
+  "rows_in": 33441,
   "rows_incomplete": 0,
-  "rows_used": 33453,
+  "rows_used": 33393,
   "towns": 55,
-  "violations": 32486
+  "violations": 32425
  },
- "rows_updated_at": "2026-11-13T08:31:28Z",
+ "rows_updated_at": "2026-11-20T08:31:33Z",
  "source": {
   "api": "https://data.delaware.gov/resource/384s-wygj.json",
   "dataset": "384s-wygj",
@@ -26,7 +28,7 @@
   "publishing": "Weekly; the state keeps about the past two years",
   "url": "https://data.delaware.gov/Health/Food-Establishment-Inspection-Violations/384s-wygj"
  },
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "towns": [
   {
    "establishments": 97,
@@ -34,7 +36,7 @@
    "town": "Bear"
   },
   {
-   "establishments": 85,
+   "establishments": 84,
    "slug": "bethany-beach",
    "town": "Bethany Beach"
   },
@@ -64,7 +66,7 @@
    "town": "Claymont"
   },
   {
-   "establishments": 9,
+   "establishments": 10,
    "slug": "clayton",
    "town": "Clayton"
   },
@@ -89,7 +91,7 @@
    "town": "Dewey Beach"
   },
   {
-   "establishments": 346,
+   "establishments": 349,
    "slug": "dover",
    "town": "Dover"
   },
@@ -119,7 +121,7 @@
    "town": "Fenwick Island"
   },
   {
-   "establishments": 13,
+   "establishments": 14,
    "slug": "frankford",
    "town": "Frankford"
   },
@@ -209,7 +211,7 @@
    "town": "Milford"
   },
   {
-   "establishments": 105,
+   "establishments": 104,
    "slug": "millsboro",
    "town": "Millsboro"
   },
@@ -224,12 +226,12 @@
    "town": "Milton"
   },
   {
-   "establishments": 237,
+   "establishments": 238,
    "slug": "new-castle",
    "town": "New Castle"
   },
   {
-   "establishments": 441,
+   "establishments": 446,
    "slug": "newark",
    "town": "Newark"
   },
@@ -239,7 +241,7 @@
    "town": "Newport"
   },
   {
-   "establishments": 33,
+   "establishments": 32,
    "slug": "ocean-view",
    "town": "Ocean View"
   },
@@ -259,12 +261,12 @@
    "town": "Port Penn"
   },
   {
-   "establishments": 207,
+   "establishments": 205,
    "slug": "rehoboth-beach",
    "town": "Rehoboth Beach"
   },
   {
-   "establishments": 65,
+   "establishments": 67,
    "slug": "seaford",
    "town": "Seaford"
   },
@@ -274,7 +276,7 @@
    "town": "Selbyville"
   },
   {
-   "establishments": 70,
+   "establishments": 69,
    "slug": "smyrna",
    "town": "Smyrna"
   },
@@ -284,12 +286,12 @@
    "town": "Stanton"
   },
   {
-   "establishments": 16,
+   "establishments": 14,
    "slug": "townsend",
    "town": "Townsend"
   },
   {
-   "establishments": 975,
+   "establishments": 971,
    "slug": "wilmington",
    "town": "Wilmington"
   },
@@ -305,9 +307,9 @@
   }
  ],
  "window": {
-  "date_max": "2026-11-12",
-  "date_min": "2024-11-06",
-  "start": "2023-11-13",
+  "date_max": "2026-11-20",
+  "date_min": "2024-11-19",
+  "start": "2023-11-20",
   "years": 3
  }
 }

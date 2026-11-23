@@ -1302,20 +1302,6 @@
        "description": "In-Use Utensils, Between-Use Storage"
       }
      ]
-    },
-    {
-     "date": "2024-11-14",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-602.11",
-       "description": "Food Labels"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -1384,6 +1370,6 @@
   }
  ],
  "slug": "dewey-beach",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Dewey Beach"
 }

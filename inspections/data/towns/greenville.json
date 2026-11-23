@@ -204,6 +204,20 @@
    "id": "b5aa9828b1",
    "inspections": [
     {
+     "date": "2026-11-05",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-301.14",
+       "description": "When to Wash"
+      },
+      {
+       "code": "3-501.18",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Disposition"
+      }
+     ]
+    },
+    {
      "date": "2026-02-06",
      "type": "Complaint",
      "violations": []
@@ -650,6 +664,6 @@
   }
  ],
  "slug": "greenville",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Greenville"
 }

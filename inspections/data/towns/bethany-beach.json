@@ -1872,7 +1872,7 @@
   {
    "address": "97 Garfield Pkwy",
    "city": "Bethany Beach",
-   "id": "1b8187a019",
+   "id": "298f3ac491",
    "inspections": [
     {
      "date": "2026-06-15",
@@ -1912,13 +1912,13 @@
     }
    ],
    "mobile": false,
-   "name": "Heidaway Restaurant - HHH Group LLC",
+   "name": "Hideaway Restaurant - HHH Group LLC",
    "zip": "19930"
   },
   {
    "address": "695 Bethany Loop",
    "city": "Bethany Beach",
-   "id": "2049ee770d",
+   "id": "c02b2587fc",
    "inspections": [
     {
      "date": "2026-03-17",
@@ -1978,7 +1978,7 @@
     }
    ],
    "mobile": false,
-   "name": "Hockers G&E@ Salt Pond",
+   "name": "Hockers G&E @ Salt Pond",
    "zip": "19930"
   },
   {
@@ -2708,9 +2708,9 @@
    "zip": "19930"
   },
   {
-   "address": "39597 Jefferson Bridge Rd",
+   "address": null,
    "city": "Bethany Beach",
-   "id": "f79040452f",
+   "id": "0a8dbc845d",
    "inspections": [
     {
      "date": "2025-09-17",
@@ -2727,9 +2727,9 @@
      ]
     }
    ],
-   "mobile": false,
-   "name": "Moo Cow Cone",
-   "zip": "19930"
+   "mobile": true,
+   "name": "Moo Cow Cone (MOB) (Closed)",
+   "zip": null
   },
   {
    "address": "784 Garfield Parkway",
@@ -2899,16 +2899,6 @@
       {
        "code": "7-201.11",
        "description": "Separation-Storage"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-11",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "3-307.11",
-       "description": "Miscellaneous Sources of Contamination"
       }
      ]
     }
@@ -3924,21 +3914,6 @@
    "zip": "19930"
   },
   {
-   "address": "761 Garfield Pkwy",
-   "city": "Bethany Beach",
-   "id": "ef847a2713",
-   "inspections": [
-    {
-     "date": "2024-11-11",
-     "type": "Follow-up",
-     "violations": []
-    }
-   ],
-   "mobile": false,
-   "name": "Taste Events (Closed)",
-   "zip": "19930"
-  },
-  {
    "address": "699 Bethany Loop",
    "city": "Bethany Beach",
    "id": "1973c9c449",
@@ -4367,6 +4342,6 @@
   }
  ],
  "slug": "bethany-beach",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Bethany Beach"
 }

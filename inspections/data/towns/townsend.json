@@ -405,26 +405,6 @@
    "zip": "19734"
   },
   {
-   "address": "4296 N Dupont Parkway",
-   "city": "Townsend",
-   "id": "c56b8584c1",
-   "inspections": [
-    {
-     "date": "2024-11-12",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Shore Stop #260",
-   "zip": "19734"
-  },
-  {
    "address": "5988 Summit Bridge Road",
    "city": "Townsend",
    "id": "bce7f30215",
@@ -472,21 +452,6 @@
    ],
    "mobile": false,
    "name": "Townsend Elementary School",
-   "zip": "19734"
-  },
-  {
-   "address": "107 Main Street",
-   "city": "Townsend",
-   "id": "225f9c03be",
-   "inspections": [
-    {
-     "date": "2024-11-12",
-     "type": "Follow-up",
-     "violations": []
-    }
-   ],
-   "mobile": false,
-   "name": "Townsend Fire Co",
    "zip": "19734"
   },
   {
@@ -549,6 +514,6 @@
   }
  ],
  "slug": "townsend",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Townsend"
 }

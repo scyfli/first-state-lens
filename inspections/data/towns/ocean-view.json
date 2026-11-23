@@ -59,7 +59,7 @@
   {
    "address": "30415 Ceder Neck Rd",
    "city": "Ocean View",
-   "id": "b681f4489f",
+   "id": "30930c7f85",
    "inspections": [
     {
      "date": "2025-10-08",
@@ -149,7 +149,7 @@
     }
    ],
    "mobile": false,
-   "name": "Big Fish Grill Ocean View",
+   "name": "Big Fish Grill Ocean View (Closed)",
    "zip": "19970"
   },
   {
@@ -202,60 +202,6 @@
    ],
    "mobile": false,
    "name": "Cedar Land & Sea Kitchen",
-   "zip": "19970"
-  },
-  {
-   "address": "95 Atlantic Avenue",
-   "city": "Ocean View",
-   "id": "74849f5bd8",
-   "inspections": [
-    {
-     "date": "2026-08-12",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-303.11",
-       "description": "Prohibition-Jewelry"
-      },
-      {
-       "code": "3-602.11",
-       "description": "Food Labels"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      }
-     ]
-    },
-    {
-     "date": "2025-07-28",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-501.11",
-       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
-      },
-      {
-       "code": "6-501.111",
-       "description": "Controlling Pests"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Charlie Ks BBQ",
    "zip": "19970"
   },
   {
@@ -334,32 +280,6 @@
       {
        "code": "6-501.12",
        "description": "Cleaning, Frequency and Restrictions"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-14",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-203.12",
-       "description": "Shellstock, Maintaining Identification"
-      },
-      {
-       "code": "4-501.16",
-       "description": "Warewashing Sinks, Use Limitation"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      },
-      {
-       "code": "6-201.13",
-       "description": "Floor and Wall Junctures, Coved, and Enclosed or Sealed"
-      },
-      {
-       "code": "6-501.19",
-       "description": "Closing Toilet Room Doors"
       }
      ]
     }
@@ -487,9 +407,9 @@
    "zip": "19970"
   },
   {
-   "address": "34960 Atlantic Ave",
+   "address": null,
    "city": "Ocean View",
-   "id": "a1a16d6331",
+   "id": "5160c55689",
    "inspections": [
     {
      "date": "2025-06-12",
@@ -506,9 +426,9 @@
      ]
     }
    ],
-   "mobile": false,
-   "name": "Hockers Bbq",
-   "zip": "19970"
+   "mobile": true,
+   "name": "Hockers Bbq (MOB)",
+   "zip": null
   },
   {
    "address": "30244 Cedar Neck Road",
@@ -549,7 +469,7 @@
   {
    "address": null,
    "city": "Ocean View",
-   "id": "2f75d45af8",
+   "id": "bfd4106b6c",
    "inspections": [
     {
      "date": "2025-06-12",
@@ -575,7 +495,7 @@
     }
    ],
    "mobile": true,
-   "name": "Hockers Grocery & Deli(MOB)",
+   "name": "Hockers Grocery & Deli (MOB)",
    "zip": null
   },
   {
@@ -901,56 +821,6 @@
       {
        "code": "5-205.11",
        "description": "Using a Handwashing Sink-Operation and Maintenance"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-14",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
-      },
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "4-101.16",
-       "description": "Sponges Use Limitation"
-      },
-      {
-       "code": "4-101.19",
-       "description": "Nonfood-Contact Surfaces"
-      },
-      {
-       "code": "4-202.18",
-       "description": "Ventilation Hood Systems, Filters"
-      },
-      {
-       "code": "4-203.12",
-       "description": "Temperature Measuring Devices, Ambient Air and Water-Accuracy"
-      },
-      {
-       "code": "4-502.13",
-       "description": "Single-Service and Single-Use Articles-Use Limitations"
-      },
-      {
-       "code": "6-305.11",
-       "description": "Designation-Dressing Areas and Lockers"
-      },
-      {
-       "code": "6-501.16",
-       "description": "Drying Mops"
-      },
-      {
-       "code": "6-501.19",
-       "description": "Closing Toilet Room Doors"
-      },
-      {
-       "code": "7-102.11",
-       "description": "Common Name-Working Containers"
       }
      ]
     }
@@ -1804,6 +1674,6 @@
   }
  ],
  "slug": "ocean-view",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Ocean View"
 }

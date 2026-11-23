@@ -709,7 +709,7 @@
   {
    "address": "29 Baltimore Avenue",
    "city": "Rehoboth Beach",
-   "id": "3a5d0f8906",
+   "id": "dc894c3452",
    "inspections": [
     {
      "date": "2026-04-30",
@@ -775,7 +775,7 @@
     }
    ],
    "mobile": false,
-   "name": "AVAS PIZZERIA & WINE BAR",
+   "name": "AVAS PIZZERIA & WINE BAR - Baltimore Ave",
    "zip": "19971"
   },
   {
@@ -1792,30 +1792,6 @@
    "zip": "19971"
   },
   {
-   "address": "36453 Seaside Outlet Dr",
-   "city": "Rehoboth Beach",
-   "id": "0c251c7f69",
-   "inspections": [
-    {
-     "date": "2024-11-06",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-602.13",
-       "description": "Nonfood Contact Surfaces"
-      },
-      {
-       "code": "8-304.11",
-       "description": "Responsibilities of the Permit Holder"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Chipotle Mexican Grill #1833 - Rehoboth",
-   "zip": "19971"
-  },
-  {
    "address": "5 North 1st Street",
    "city": "Rehoboth Beach",
    "id": "4c68aba0fe",
@@ -1901,6 +1877,16 @@
    "id": "490d96dac2",
    "inspections": [
     {
+     "date": "2026-11-09",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
+    {
      "date": "2025-08-04",
      "type": "Routine",
      "violations": [
@@ -1918,7 +1904,7 @@
   {
    "address": "101 N Boardwalk",
    "city": "Rehoboth Beach",
-   "id": "662278fcad",
+   "id": "ccdb33d6aa",
    "inspections": [
     {
      "date": "2025-06-10",
@@ -1944,7 +1930,7 @@
     }
    ],
    "mobile": false,
-   "name": "Coastal Cafe",
+   "name": "Coastal Cafe (Closed)",
    "zip": "19971"
   },
   {
@@ -2310,6 +2296,20 @@
    "city": "Rehoboth Beach",
    "id": "9831539e2d",
    "inspections": [
+    {
+     "date": "2026-10-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-303.11",
+       "description": "Intensity-Lighting"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
     {
      "date": "2025-11-07",
      "type": "Routine",
@@ -3858,7 +3858,7 @@
   {
    "address": "8 Rehoboth Avenue",
    "city": "Rehoboth Beach",
-   "id": "86d2b6c5dd",
+   "id": "bc3ddcd653",
    "inspections": [
     {
      "date": "2025-08-21",
@@ -3918,7 +3918,7 @@
     }
    ],
    "mobile": false,
-   "name": "First State Corn & More",
+   "name": "First State Corn & More - Rehoboth Ave",
    "zip": "19971"
   },
   {
@@ -4010,6 +4010,20 @@
    "city": "Rehoboth Beach",
    "id": "8b425c13b8",
    "inspections": [
+    {
+     "date": "2026-11-02",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
     {
      "date": "2025-11-03",
      "type": "Routine",
@@ -4353,36 +4367,6 @@
       {
        "code": "6-501.111",
        "description": "Controlling Pests"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-15",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-307.11",
-       "description": "Miscellaneous Sources of Contamination"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "5-203.11",
-       "description": "Handwashing Sinks-Numbers and Capacities"
-      },
-      {
-       "code": "6-201.11",
-       "description": "Floors, Walls and Ceilings-Cleanability"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
       }
      ]
     }
@@ -5036,20 +5020,6 @@
        "description": "Cleaning, Frequency and Restrictions"
       }
      ]
-    },
-    {
-     "date": "2024-11-12",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.13",
-       "description": "Thawing"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -5639,6 +5609,20 @@
    "city": "Rehoboth Beach",
    "id": "9087cf106e",
    "inspections": [
+    {
+     "date": "2026-11-12",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      }
+     ]
+    },
     {
      "date": "2025-07-22",
      "type": "Routine",
@@ -6963,28 +6947,6 @@
        "description": "System Maintained in Good Repair"
       }
      ]
-    },
-    {
-     "date": "2024-11-18",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -7030,6 +6992,16 @@
    "city": "Rehoboth Beach",
    "id": "93fdf14863",
    "inspections": [
+    {
+     "date": "2026-11-06",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      }
+     ]
+    },
     {
      "date": "2025-11-06",
      "type": "Routine",
@@ -7318,36 +7290,6 @@
       {
        "code": "6-501.12",
        "description": "Cleaning, Frequency and Restrictions"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-18",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
-      },
-      {
-       "code": "4-301.14",
-       "description": "Ventilation Hood Systems, Adequacy"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-202.12",
-       "description": "Heating, Ventilation, Air Conditioning System Vents"
-      },
-      {
-       "code": "6-303.11",
-       "description": "Intensity-Lighting"
-      },
-      {
-       "code": "7-102.11",
-       "description": "Common Name-Working Containers"
       }
      ]
     }
@@ -8348,48 +8290,6 @@
        "description": "Floor and Wall Junctures, Coved, and Enclosed or Sealed"
       }
      ]
-    },
-    {
-     "date": "2024-11-12",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-203.12",
-       "description": "Shellstock, Maintaining Identification"
-      },
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "3-603.11",
-       "description": "Consumption of Animal Foods that are Raw, Undercooked, or Not Otherwise Processed to Eliminate Pathogens"
-      },
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      },
-      {
-       "code": "6-201.11",
-       "description": "Floors, Walls and Ceilings-Cleanability"
-      },
-      {
-       "code": "6-201.13",
-       "description": "Floor and Wall Junctures, Coved, and Enclosed or Sealed"
-      },
-      {
-       "code": "7-201.11",
-       "description": "Separation-Storage"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -8455,9 +8355,9 @@
    "zip": "19971"
   },
   {
-   "address": "7 S Wilmington Ave Boardwalk",
+   "address": "7 S Boardwalk",
    "city": "Rehoboth Beach",
-   "id": "004e93c1d1",
+   "id": "b4eca6502d",
    "inspections": [
     {
      "date": "2026-07-06",
@@ -8501,7 +8401,7 @@
     }
    ],
    "mobile": false,
-   "name": "Starkeys Funnel Cake Factory - 7 S Wilmington Av",
+   "name": "Starkeys Funnel Cake Factory - 7 S Boardwalk Ave",
    "zip": "19971"
   },
   {
@@ -8958,6 +8858,20 @@
    "id": "79ada010d1",
    "inspections": [
     {
+     "date": "2026-11-12",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
+    {
      "date": "2025-08-04",
      "type": "Routine",
      "violations": [
@@ -8982,26 +8896,6 @@
    ],
    "mobile": false,
    "name": "Sweet Frog Shop",
-   "zip": "19971"
-  },
-  {
-   "address": "19010 Coastal Hwy",
-   "city": "Rehoboth Beach",
-   "id": "8748bf470b",
-   "inspections": [
-    {
-     "date": "2024-11-11",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "8-404.11",
-       "description": "Ceasing Operations and Reporting"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Taco Bell (Closed)",
    "zip": "19971"
   },
   {
@@ -9556,6 +9450,16 @@
    "id": "df62412279",
    "inspections": [
     {
+     "date": "2026-11-10",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
+    {
      "date": "2025-10-13",
      "type": "Routine",
      "violations": [
@@ -9952,6 +9856,6 @@
   }
  ],
  "slug": "rehoboth-beach",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Rehoboth Beach"
 }

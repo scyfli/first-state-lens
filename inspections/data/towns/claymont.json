@@ -849,20 +849,12 @@
    "id": "6ec8ab80db",
    "inspections": [
     {
-     "date": "2026-10-26",
+     "date": "2026-11-06",
      "type": "Routine",
      "violations": [
       {
-       "code": "2-103.11",
-       "description": "Person-In-Charge-Duties"
-      },
-      {
        "code": "4-204.112",
        "description": "Temperature Measuring Devices-Functionality"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
       }
      ]
     },
@@ -1060,20 +1052,6 @@
        "description": "Handwashing Cleanser, Availability"
       }
      ]
-    },
-    {
-     "date": "2024-11-12",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "4-602.12",
-       "description": "Cooking and Baking Equipment"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -1164,6 +1142,38 @@
    "city": "Claymont",
    "id": "139dcd4722",
    "inspections": [
+    {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-09",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      },
+      {
+       "code": "6-501.16",
+       "description": "Drying Mops"
+      }
+     ]
+    },
     {
      "date": "2025-08-18",
      "type": "Routine",
@@ -1526,13 +1536,14 @@
    "id": "f5e888d41f",
    "inspections": [
     {
+     "date": "2026-11-05",
+     "type": "Routine",
+     "violations": []
+    },
+    {
      "date": "2026-10-28",
      "type": "Routine",
      "violations": [
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
       {
        "code": "4-302.14",
        "description": "Sanitizing Solutions, Testing Devices"
@@ -1867,6 +1878,6 @@
   }
  ],
  "slug": "claymont",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Claymont"
 }

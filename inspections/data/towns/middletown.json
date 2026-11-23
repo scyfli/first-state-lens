@@ -142,20 +142,6 @@
        "description": "Certified Food Protection Manager"
       }
      ]
-    },
-    {
-     "date": "2024-11-13",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -580,24 +566,6 @@
       {
        "code": "3-501.19",
        "description": "Time as a Public Health Control"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-13",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "4-602.11",
-       "description": "Equipment Food-Contact Surfaces and Utensils-Frequency"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
       }
      ]
     }
@@ -3477,32 +3445,6 @@
      "date": "2024-11-26",
      "type": "Follow-up",
      "violations": []
-    },
-    {
-     "date": "2024-11-12",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "2-103.11",
-       "description": "Person-In-Charge-Duties"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-501.110",
-       "description": "Mechanical Warewashing Equipment, Wash Solution Temperature"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -3683,7 +3625,7 @@
   {
    "address": "359 Auto Park Drive",
    "city": "Middletown",
-   "id": "c1517bde80",
+   "id": "56fe5cd704",
    "inspections": [
     {
      "date": "2026-07-31",
@@ -3742,7 +3684,7 @@
     }
    ],
    "mobile": false,
-   "name": "Lidl",
+   "name": "Lidl #1129- Auto Park Middletown",
    "zip": "19709"
   },
   {
@@ -3941,24 +3883,6 @@
       {
        "code": "6-301.12",
        "description": "Hand Drying Provision"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-13",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-602.11",
-       "description": "Equipment Food-Contact Surfaces and Utensils-Frequency"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
       }
      ]
     }
@@ -4758,16 +4682,6 @@
        "description": "Using a Handwashing Sink-Operation and Maintenance"
       }
      ]
-    },
-    {
-     "date": "2024-11-13",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -4953,6 +4867,16 @@
    "city": "Middletown",
    "id": "9d09d57be1",
    "inspections": [
+    {
+     "date": "2026-10-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      }
+     ]
+    },
     {
      "date": "2026-04-15",
      "type": "Routine",
@@ -5441,11 +5365,6 @@
        "description": "Grease Trap"
       }
      ]
-    },
-    {
-     "date": "2024-11-07",
-     "type": "Complaint",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -5673,7 +5592,7 @@
   {
    "address": "401 B E Main Street",
    "city": "Middletown",
-   "id": "c4cbe56cd0",
+   "id": "ce0b5f828a",
    "inspections": [
     {
      "date": "2025-09-16",
@@ -5724,7 +5643,7 @@
     }
    ],
    "mobile": false,
-   "name": "Roma Pizza",
+   "name": "Roma Pizza - Middletown",
    "zip": "19709"
   },
   {
@@ -5932,16 +5851,6 @@
       {
        "code": "4-302.12",
        "description": "Food Temperature Measuring Devices"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-07",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
       }
      ]
     }
@@ -6337,20 +6246,6 @@
       {
        "code": "2-102.12",
        "description": "Certified Food Protection Manager"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-07",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
       }
      ]
     }
@@ -7441,6 +7336,16 @@
    "id": "a5d9bd5853",
    "inspections": [
     {
+     "date": "2026-10-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "7-102.11",
+       "description": "Common Name-Working Containers"
+      }
+     ]
+    },
+    {
      "date": "2026-01-13",
      "type": "Routine",
      "violations": [
@@ -7558,6 +7463,6 @@
   }
  ],
  "slug": "middletown",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Middletown"
 }

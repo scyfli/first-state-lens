@@ -202,24 +202,6 @@
        "description": "Prerequisite for Operation"
       }
      ]
-    },
-    {
-     "date": "2024-11-06",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-204.112",
-       "description": "Temperature Measuring Devices-Functionality"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-501.11",
-       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -502,6 +484,6 @@
   }
  ],
  "slug": "marydel",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Marydel"
 }

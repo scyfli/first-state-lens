@@ -278,28 +278,6 @@
      "date": "2024-11-21",
      "type": "Follow-up",
      "violations": []
-    },
-    {
-     "date": "2024-11-08",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "6-201.11",
-       "description": "Floors, Walls and Ceilings-Cleanability"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      },
-      {
-       "code": "8-405.11",
-       "description": "Timely Correction"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -633,22 +611,9 @@
    "id": "19dca60e99",
    "inspections": [
     {
-     "date": "2026-11-06",
+     "date": "2026-11-10",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "3-602.11",
-       "description": "Food Labels"
-      },
-      {
-       "code": "8-201.11",
-       "description": "When Plans Are Required"
-      },
-      {
-       "code": "8-304.11",
-       "description": "Responsibilities of the Permit Holder"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-10-27",
@@ -987,6 +952,6 @@
   }
  ],
  "slug": "dagsboro",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Dagsboro"
 }

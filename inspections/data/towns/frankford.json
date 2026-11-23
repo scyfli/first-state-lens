@@ -94,6 +94,60 @@
    "zip": "19945"
   },
   {
+   "address": "34506 Evans Rd",
+   "city": "Frankford",
+   "id": "5e540a34b9",
+   "inspections": [
+    {
+     "date": "2026-08-12",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-303.11",
+       "description": "Prohibition-Jewelry"
+      },
+      {
+       "code": "3-602.11",
+       "description": "Food Labels"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "5-205.15",
+       "description": "System Maintained in Good Repair"
+      }
+     ]
+    },
+    {
+     "date": "2025-07-28",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      },
+      {
+       "code": "6-501.11",
+       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Charlie Ks BBQ",
+   "zip": "19945"
+  },
+  {
    "address": "34051 Dupont Boulevard",
    "city": "Frankford",
    "id": "a654da4a0c",
@@ -573,6 +627,6 @@
   }
  ],
  "slug": "frankford",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Frankford"
 }

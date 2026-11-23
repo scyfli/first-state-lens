@@ -667,32 +667,6 @@
        "description": "Hand Drying Provision"
       }
      ]
-    },
-    {
-     "date": "2024-11-13",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "4-903.11",
-       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
-      },
-      {
-       "code": "5-103.11",
-       "description": "Capacity-Quantity and Availability"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -2470,29 +2444,9 @@
    "zip": "19720"
   },
   {
-   "address": "2501 Red Lion Road",
-   "city": "Wyoming",
-   "id": "1fb9e5ec3c",
-   "inspections": [
-    {
-     "date": "2024-11-14",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "6-501.114",
-       "description": "Maintaining Premises, Unnecessary Items and Litter"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "The Seafood Cafe",
-   "zip": "19708"
-  },
-  {
    "address": "44 Baltimore Ave",
    "city": "Wyoming",
-   "id": "cb8dc2b344",
+   "id": "78416a9363",
    "inspections": [
     {
      "date": "2026-05-26",
@@ -2542,8 +2496,28 @@
     }
    ],
    "mobile": false,
-   "name": "Theos Steaks Sides & Spirits",
+   "name": "Theos Steaks Sides & Spirits - Baltimore Ave",
    "zip": "19971"
+  },
+  {
+   "address": null,
+   "city": "Wyoming",
+   "id": "3125c3bec1",
+   "inspections": [
+    {
+     "date": "2026-11-05",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      }
+     ]
+    }
+   ],
+   "mobile": true,
+   "name": "TNT Mobile Comfort Foods (MOB)",
+   "zip": null
   },
   {
    "address": null,
@@ -3050,6 +3024,6 @@
   }
  ],
  "slug": "wyoming",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Wyoming"
 }

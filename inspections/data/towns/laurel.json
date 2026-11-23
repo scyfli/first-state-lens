@@ -6,6 +6,16 @@
    "id": "66da539c55",
    "inspections": [
     {
+     "date": "2026-11-02",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
+    {
      "date": "2025-10-28",
      "type": "Routine",
      "violations": [
@@ -224,6 +234,30 @@
    ],
    "mobile": false,
    "name": "El Rinconcito Latino",
+   "zip": "19956"
+  },
+  {
+   "address": "114 West",
+   "city": "Laurel",
+   "id": "f75135f72d",
+   "inspections": [
+    {
+     "date": "2026-11-02",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-307.11",
+       "description": "Miscellaneous Sources of Contamination"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "First Stop Inc",
    "zip": "19956"
   },
   {
@@ -854,26 +888,6 @@
    "zip": "19956"
   },
   {
-   "address": null,
-   "city": "Laurel",
-   "id": "cc445b59e7",
-   "inspections": [
-    {
-     "date": "2024-11-08",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      }
-     ]
-    }
-   ],
-   "mobile": true,
-   "name": "Tacos Chabelita Mobile",
-   "zip": null
-  },
-  {
    "address": "Rt 13 Market",
    "city": "Laurel",
    "id": "fbeee10ebc",
@@ -943,6 +957,6 @@
   }
  ],
  "slug": "laurel",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Laurel"
 }

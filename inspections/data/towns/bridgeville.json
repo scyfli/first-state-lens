@@ -483,7 +483,7 @@
   {
    "address": "201 Waterside Dr",
    "city": "Bridgeville",
-   "id": "fe33ca8ccc",
+   "id": "2bd1fc6176",
    "inspections": [
     {
      "date": "2026-04-15",
@@ -515,7 +515,7 @@
     }
    ],
    "mobile": false,
-   "name": "Sugar Beet Market",
+   "name": "Sugar Beet Market - Heritage Shore HOA",
    "zip": "19933"
   },
   {
@@ -666,6 +666,6 @@
   }
  ],
  "slug": "bridgeville",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Bridgeville"
 }

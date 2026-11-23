@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-16T19:31:41Z",
+  "generated_at": "2026-11-23T21:05:40Z",
   "fiscal_year": 2026,
   "scope": "place_of_performance=DE",
   "scope_note": "Money spent in Delaware (place of performance), not money to Delaware-based recipients.",
   "counts": {
-    "contracts": 3644,
-    "grants": 2094,
-    "direct_payments": 3062,
-    "loans": 880,
+    "contracts": 3649,
+    "grants": 2115,
+    "direct_payments": 3144,
+    "loans": 881,
     "idvs": 0,
     "other": 539
   },
-  "total_awards": 10219,
+  "total_awards": 10328,
   "top_contracts": [
     {
       "recipient": "AGATE CONSTRUCTION COMPANY, INC.",
@@ -142,12 +142,6 @@
       "type": "FORMULA GRANT (A)"
     },
     {
-      "recipient": "TRANSPORTATION, DELAWARE DEPARTMENT OF",
-      "amount": 51016049.01,
-      "agency": "Department of Transportation",
-      "type": "FORMULA GRANT (A)"
-    },
-    {
       "recipient": "DIAMOND STATE PORT CORPORATION",
       "amount": 50000000.0,
       "agency": "Department of Transportation",
@@ -194,6 +188,12 @@
       "amount": 29770149.0,
       "agency": "Department of Education",
       "type": "PROJECT GRANT (B)"
+    },
+    {
+      "recipient": "UNIVERSITY OF DELAWARE",
+      "amount": 27706552.0,
+      "agency": "Department of Commerce",
+      "type": "COOPERATIVE AGREEMENT (B)"
     }
   ],
   "source": {

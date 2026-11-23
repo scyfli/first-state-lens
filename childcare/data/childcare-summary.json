@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-16T19:31:43Z",
+  "generated_at": "2026-11-23T21:05:41Z",
   "acs_vintage": "2019-2023 5-year",
-  "total_providers": 1187,
-  "total_capacity": 67117,
+  "total_providers": 1190,
+  "total_capacity": 67141,
   "total_children_under_6": 66258,
   "statewide_children_per_slot": 0.99,
   "by_county": [
     {
       "county": "New Castle",
-      "providers": 742,
-      "capacity": 46477,
+      "providers": 745,
+      "capacity": 46501,
       "children_under_6": 38558,
       "children_per_slot": 0.83
     },
@@ -31,14 +31,14 @@
   "stars_distribution": [
     {
       "label": "Not Participating",
-      "count": 1110
-    },
-    {
-      "label": "Five Stars",
-      "count": 19
+      "count": 1113
     },
     {
       "label": "Three Stars",
+      "count": 19
+    },
+    {
+      "label": "Five Stars",
       "count": 19
     },
     {

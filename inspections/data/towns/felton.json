@@ -547,98 +547,6 @@
        "description": "Drying Mops"
       }
      ]
-    },
-    {
-     "date": "2024-11-15",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "2-402.11",
-       "description": "Effectiveness-Hair Restraints"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "4-101.19",
-       "description": "Nonfood-Contact Surfaces"
-      },
-      {
-       "code": "4-904.11",
-       "description": "Kitchenware and Tableware-Preventing Contamination"
-      },
-      {
-       "code": "6-501.11",
-       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      },
-      {
-       "code": "6-501.14",
-       "description": "Cleaning Ventilation Systems, Nuisance and Discharge Prohibition"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-07",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-201.11",
-       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
-      },
-      {
-       "code": "2-402.11",
-       "description": "Effectiveness-Hair Restraints"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "3-501.18",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Disposition"
-      },
-      {
-       "code": "4-101.19",
-       "description": "Nonfood-Contact Surfaces"
-      },
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      },
-      {
-       "code": "4-904.11",
-       "description": "Kitchenware and Tableware-Preventing Contamination"
-      },
-      {
-       "code": "5-202.13",
-       "description": "Backflow Prevention, Air Gap"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      },
-      {
-       "code": "6-404.11",
-       "description": "Segregation and Location-Distressed Merchandise"
-      },
-      {
-       "code": "6-501.11",
-       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      },
-      {
-       "code": "6-501.14",
-       "description": "Cleaning Ventilation Systems, Nuisance and Discharge Prohibition"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -1729,6 +1637,6 @@
   }
  ],
  "slug": "felton",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Felton"
 }

@@ -53,7 +53,7 @@
   {
    "address": "31221 Americana Parkway",
    "city": "Selbyville",
-   "id": "2f572de89f",
+   "id": "9a8ac1184e",
    "inspections": [
     {
      "date": "2026-10-06",
@@ -67,7 +67,7 @@
     }
    ],
    "mobile": false,
-   "name": "AFC Sushi @ Harris Teeter #327",
+   "name": "AFC SUSHI - HARRIS TEETER #327 - AFC Franchise Cor",
    "zip": "19975"
   },
   {
@@ -212,11 +212,6 @@
        "description": "Hand Drying Provision"
       }
      ]
-    },
-    {
-     "date": "2024-11-13",
-     "type": "Complaint",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -1514,6 +1509,54 @@
    "id": "09c589cbaa",
    "inspections": [
     {
+     "date": "2026-11-12",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "2-402.11",
+       "description": "Effectiveness-Hair Restraints"
+      },
+      {
+       "code": "4-101.11",
+       "description": "Characteristics-Materials for Construction and Repair"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-02",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "2-402.11",
+       "description": "Effectiveness-Hair Restraints"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "4-101.11",
+       "description": "Characteristics-Materials for Construction and Repair"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      }
+     ]
+    },
+    {
      "date": "2025-08-01",
      "type": "Routine",
      "violations": [
@@ -1575,16 +1618,6 @@
      "date": "2024-12-06",
      "type": "Follow-up",
      "violations": []
-    },
-    {
-     "date": "2024-11-18",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -1649,16 +1682,6 @@
       {
        "code": "2-102.12",
        "description": "Certified Food Protection Manager"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-13",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
       }
      ]
     }
@@ -3518,6 +3541,6 @@
   }
  ],
  "slug": "selbyville",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Selbyville"
 }

@@ -170,6 +170,28 @@
    "id": "6ba4e95399",
    "inspections": [
     {
+     "date": "2026-11-10",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      },
+      {
+       "code": "6-304.11",
+       "description": "Mechanical-Ventilation"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
+    {
      "date": "2026-03-16",
      "type": "Routine",
      "violations": [
@@ -201,7 +223,7 @@
   {
    "address": "304 High Street",
    "city": "Seaford",
-   "id": "737daeee70",
+   "id": "6769d54392",
    "inspections": [
     {
      "date": "2025-07-30",
@@ -215,7 +237,7 @@
     }
    ],
    "mobile": false,
-   "name": "C & Cs Country Kitchen",
+   "name": "C & Cs Country Kitchen (Closed)",
    "zip": "19973"
   },
   {
@@ -462,16 +484,6 @@
        "description": "Drying Mops"
       }
      ]
-    },
-    {
-     "date": "2024-11-15",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "6-501.16",
-       "description": "Drying Mops"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -519,8 +531,34 @@
   {
    "address": "505 Bridgeville Highway",
    "city": "Seaford",
-   "id": "e4e3d9fe69",
+   "id": "62c8002a14",
    "inspections": [
+    {
+     "date": "2026-11-04",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "5-205.15",
+       "description": "System Maintained in Good Repair"
+      },
+      {
+       "code": "6-303.11",
+       "description": "Intensity-Lighting"
+      }
+     ]
+    },
     {
      "date": "2026-05-11",
      "type": "Routine",
@@ -667,7 +705,7 @@
     }
    ],
    "mobile": false,
-   "name": "El Torito de San Marcos",
+   "name": "El Torito de San Marcos - Seaford",
    "zip": "19973"
   },
   {
@@ -699,6 +737,16 @@
    "city": "Seaford",
    "id": "c471201d06",
    "inspections": [
+    {
+     "date": "2026-10-28",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      }
+     ]
+    },
     {
      "date": "2024-11-25",
      "type": "Routine",
@@ -944,6 +992,30 @@
    ],
    "mobile": false,
    "name": "Hardees of Seaford - OTAC Inc",
+   "zip": "19973"
+  },
+  {
+   "address": "22812 Sussex Hwy",
+   "city": "Seaford",
+   "id": "ef0fa1368c",
+   "inspections": [
+    {
+     "date": "2026-11-10",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      },
+      {
+       "code": "6-501.114",
+       "description": "Maintaining Premises, Unnecessary Items and Litter"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "IHOP - Chenega IH LLC - #3128/504",
    "zip": "19973"
   },
   {
@@ -1195,7 +1267,7 @@
   {
    "address": "22802 Sussex Highway",
    "city": "Seaford",
-   "id": "0758f392ac",
+   "id": "1d360177db",
    "inspections": [
     {
      "date": "2026-10-29",
@@ -1339,28 +1411,10 @@
        "description": "Cleaning, Frequency and Restrictions"
       }
      ]
-    },
-    {
-     "date": "2024-11-15",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      },
-      {
-       "code": "6-501.16",
-       "description": "Drying Mops"
-      }
-     ]
     }
    ],
    "mobile": false,
-   "name": "Little Caesars",
+   "name": "Little Caesars - Seaford",
    "zip": "19973"
   },
   {
@@ -1484,7 +1538,7 @@
   {
    "address": "1609 A Middleford Rd",
    "city": "Seaford",
-   "id": "902abc2287",
+   "id": "1eb89cecd8",
    "inspections": [
     {
      "date": "2026-03-18",
@@ -1512,7 +1566,7 @@
     }
    ],
    "mobile": false,
-   "name": "Outshine Protein",
+   "name": "Outshine Protein (Closed)",
    "zip": "19973"
   },
   {
@@ -2063,6 +2117,69 @@
    "id": "a228df891a",
    "inspections": [
     {
+     "date": "2026-11-06",
+     "type": "Routine",
+     "violations": []
+    },
+    {
+     "date": "2026-10-28",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      },
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      },
+      {
+       "code": "4-501.14",
+       "description": "Warewashing Equipment, Cleaning Frequency"
+      },
+      {
+       "code": "4-502.11",
+       "description": "Good Repair and Calibration"
+      },
+      {
+       "code": "4-502.13",
+       "description": "Single-Service and Single-Use Articles-Use Limitations"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      },
+      {
+       "code": "6-305.11",
+       "description": "Designation-Dressing Areas and Lockers"
+      },
+      {
+       "code": "6-501.16",
+       "description": "Drying Mops"
+      },
+      {
+       "code": "7-102.11",
+       "description": "Common Name-Working Containers"
+      },
+      {
+       "code": "7-209.11",
+       "description": "Storage-Other Personal Care Items"
+      }
+     ]
+    },
+    {
      "date": "2025-07-28",
      "type": "Routine",
      "violations": [
@@ -2176,6 +2293,56 @@
    "city": "Seaford",
    "id": "8cfbc67bb1",
    "inspections": [
+    {
+     "date": "2026-10-29",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "2-402.11",
+       "description": "Effectiveness-Hair Restraints"
+      },
+      {
+       "code": "3-301.11",
+       "description": "Preventing Contamination from Hands"
+      },
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      },
+      {
+       "code": "4-501.12",
+       "description": "Cutting Surfaces"
+      },
+      {
+       "code": "5-205.15",
+       "description": "System Maintained in Good Repair"
+      },
+      {
+       "code": "6-201.11",
+       "description": "Floors, Walls and Ceilings-Cleanability"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      },
+      {
+       "code": "7-207.11",
+       "description": "Restriction and Storage-Medicines"
+      }
+     ]
+    },
     {
      "date": "2026-02-11",
      "type": "Routine",
@@ -2718,9 +2885,33 @@
    "mobile": false,
    "name": "UNCLE WILLES - P&N SEAFORD MART INC - #Seaford",
    "zip": "19973"
+  },
+  {
+   "address": "9767 Middleford Road",
+   "city": "Seaford",
+   "id": "a53cacd3b2",
+   "inspections": [
+    {
+     "date": "2026-10-28",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Virgil Wilson VFW #4961",
+   "zip": "19973"
   }
  ],
  "slug": "seaford",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Seaford"
 }

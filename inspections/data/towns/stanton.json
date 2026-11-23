@@ -120,20 +120,6 @@
        "description": "Handwashing Cleanser, Availability"
       }
      ]
-    },
-    {
-     "date": "2024-11-07",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "6-201.11",
-       "description": "Floors, Walls and Ceilings-Cleanability"
-      },
-      {
-       "code": "6-501.111",
-       "description": "Controlling Pests"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -204,6 +190,6 @@
   }
  ],
  "slug": "stanton",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Stanton"
 }

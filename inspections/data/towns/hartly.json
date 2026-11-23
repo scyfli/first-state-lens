@@ -14,11 +14,6 @@
        "description": "Intensity-Lighting"
       }
      ]
-    },
-    {
-     "date": "2024-11-18",
-     "type": "Follow-up",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -229,6 +224,6 @@
   }
  ],
  "slug": "hartly",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Hartly"
 }

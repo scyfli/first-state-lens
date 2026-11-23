@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T19:31:49Z",
+  "generated_at": "2026-11-23T21:05:44Z",
   "dashboard": "kent-reassessment",
   "sources": {
     "kent_arcgis": {
@@ -10,8 +10,8 @@
     }
   },
   "row_counts": {
-    "parcels_total": 84016,
-    "parcels_valued": 81322,
+    "parcels_total": 84022,
+    "parcels_valued": 81332,
     "property_use_classes": 95
   }
 }

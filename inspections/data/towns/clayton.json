@@ -150,6 +150,49 @@
    "zip": "19938"
   },
   {
+   "address": null,
+   "city": "Clayton",
+   "id": "d0d9a420ce",
+   "inspections": [
+    {
+     "date": "2026-11-12",
+     "type": "Routine",
+     "violations": []
+    },
+    {
+     "date": "2026-11-06",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "5-104.12",
+       "description": "Alternative Water Supply"
+      }
+     ]
+    },
+    {
+     "date": "2026-10-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "5-104.12",
+       "description": "Alternative Water Supply"
+      }
+     ]
+    }
+   ],
+   "mobile": true,
+   "name": "Good Jawns (Mobile)",
+   "zip": null
+  },
+  {
    "address": "314 Main Street",
    "city": "Clayton",
    "id": "c1ac87df86",
@@ -411,14 +454,9 @@
    "id": "29335ac94f",
    "inspections": [
     {
-     "date": "2026-11-04",
+     "date": "2026-11-12",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "5-202.12",
-       "description": "Handwashing Sinks, Installation"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-10-21",
@@ -581,6 +619,6 @@
   }
  ],
  "slug": "clayton",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Clayton"
 }

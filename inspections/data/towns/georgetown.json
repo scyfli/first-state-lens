@@ -759,6 +759,11 @@
    "id": "58d0a08a18",
    "inspections": [
     {
+     "date": "2026-11-06",
+     "type": "Complaint",
+     "violations": []
+    },
+    {
      "date": "2026-05-07",
      "type": "Routine",
      "violations": [
@@ -1537,20 +1542,6 @@
        "description": "Single-Service and Single-Use Articles-Use Limitations"
       }
      ]
-    },
-    {
-     "date": "2024-11-08",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "6-501.16",
-       "description": "Drying Mops"
-      },
-      {
-       "code": "8-304.11",
-       "description": "Responsibilities of the Permit Holder"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -2165,6 +2156,6 @@
   }
  ],
  "slug": "georgetown",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Georgetown"
 }

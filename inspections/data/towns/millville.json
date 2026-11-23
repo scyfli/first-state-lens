@@ -868,32 +868,6 @@
        "description": "Floors, Walls and Ceilings-Cleanability"
       }
      ]
-    },
-    {
-     "date": "2024-11-08",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-302.12",
-       "description": "Food Storage Containers Identified with Common Name of Food"
-      },
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "4-903.11",
-       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
-      },
-      {
-       "code": "6-201.11",
-       "description": "Floors, Walls and Ceilings-Cleanability"
-      },
-      {
-       "code": "6-201.13",
-       "description": "Floor and Wall Junctures, Coved, and Enclosed or Sealed"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -1578,6 +1552,6 @@
   }
  ],
  "slug": "millville",
- "source_updated": "2026-11-13",
+ "source_updated": "2026-11-20",
  "town": "Millville"
 }
