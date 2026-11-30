@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-23T21:05:40Z",
+  "generated_at": "2026-11-30T22:15:09Z",
   "fiscal_year": 2026,
   "scope": "place_of_performance=DE",
   "scope_note": "Money spent in Delaware (place of performance), not money to Delaware-based recipients.",
   "counts": {
-    "contracts": 3649,
-    "grants": 2115,
-    "direct_payments": 3144,
-    "loans": 881,
+    "contracts": 3653,
+    "grants": 2130,
+    "direct_payments": 3151,
+    "loans": 882,
     "idvs": 0,
     "other": 539
   },
-  "total_awards": 10328,
+  "total_awards": 10355,
   "top_contracts": [
     {
       "recipient": "AGATE CONSTRUCTION COMPANY, INC.",

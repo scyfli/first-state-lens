@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T21:05:42Z",
+  "generated_at": "2026-11-30T22:15:12Z",
   "cycle": 2026,
   "scope": "Delaware federal candidates, 2026 election cycle",
   "scope_note": "Money raised and spent by candidates for U.S. House and U.S. Senate from Delaware, as reported to the Federal Election Commission. Amounts are as-filed and the most recent filing may lag current activity. FEC registration is not the Delaware ballot: a registered candidate may or may not be certified on the November ballot.",
@@ -102,10 +102,10 @@
       "office": "Senate",
       "party": "REP",
       "incumbency": "Challenger",
-      "receipts": 126466.38,
-      "disbursements": 126415.38,
+      "receipts": 128943.45,
+      "disbursements": 128943.45,
       "cash_on_hand": null,
-      "coverage_end": "2026-09-30"
+      "coverage_end": "2026-11-23"
     },
     {
       "name": "BEARDSLEY, CHRISTOPHER MR.",
@@ -141,21 +141,10 @@
       "coverage_end": null
     },
     {
-      "name": "COPPOLA, ALEC",
-      "candidate_id": "S6DE00214",
+      "name": "STEVENS, TRAVIS",
+      "candidate_id": "S6DE00222",
       "office": "Senate",
-      "party": "REP",
-      "incumbency": "\u2014",
-      "receipts": 0.0,
-      "disbursements": 0.0,
-      "cash_on_hand": null,
-      "coverage_end": null
-    },
-    {
-      "name": "SOLOMON, GAVIN",
-      "candidate_id": "S6DE00248",
-      "office": "Senate",
-      "party": "REP",
+      "party": "DEM",
       "incumbency": "Challenger",
       "receipts": 0.0,
       "disbursements": 0.0,
@@ -174,6 +163,17 @@
       "coverage_end": null
     },
     {
+      "name": "SOLOMON, GAVIN",
+      "candidate_id": "S6DE00255",
+      "office": "Senate",
+      "party": "REP",
+      "incumbency": "Challenger",
+      "receipts": 0.0,
+      "disbursements": 0.0,
+      "cash_on_hand": null,
+      "coverage_end": null
+    },
+    {
       "name": "HANSEN, ERIC",
       "candidate_id": "S4DE00094",
       "office": "Senate",
@@ -185,11 +185,11 @@
       "coverage_end": "2025-01-09"
     },
     {
-      "name": "STEVENS, TRAVIS",
-      "candidate_id": "S6DE00222",
+      "name": "COPPOLA, ALEC",
+      "candidate_id": "S6DE00214",
       "office": "Senate",
-      "party": "DEM",
-      "incumbency": "Challenger",
+      "party": "REP",
+      "incumbency": "\u2014",
       "receipts": 0.0,
       "disbursements": 0.0,
       "cash_on_hand": null,
@@ -208,7 +208,7 @@
     },
     {
       "name": "SOLOMON, GAVIN",
-      "candidate_id": "S6DE00255",
+      "candidate_id": "S6DE00248",
       "office": "Senate",
       "party": "REP",
       "incumbency": "Challenger",
@@ -221,8 +221,8 @@
   "totals": {
     "candidate_count": 19,
     "candidates_with_receipts": 9,
-    "total_receipts": 13597934.23,
-    "total_disbursements": 8255416.78
+    "total_receipts": 13600411.299999999,
+    "total_disbursements": 8257944.850000001
   },
   "source": {
     "name": "Federal Election Commission (OpenFEC)",

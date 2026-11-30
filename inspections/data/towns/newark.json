@@ -10604,6 +10604,20 @@
    "id": "0cbe56c280",
    "inspections": [
     {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      }
+     ]
+    },
+    {
      "date": "2026-11-09",
      "type": "Routine",
      "violations": [
@@ -19664,6 +19678,6 @@
   }
  ],
  "slug": "newark",
- "source_updated": "2026-11-20",
+ "source_updated": "2026-11-27",
  "town": "Newark"
 }

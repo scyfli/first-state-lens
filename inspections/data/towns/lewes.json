@@ -382,6 +382,16 @@
    "id": "e84552c30b",
    "inspections": [
     {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      }
+     ]
+    },
+    {
      "date": "2026-11-12",
      "type": "Routine",
      "violations": [
@@ -5763,6 +5773,6 @@
   }
  ],
  "slug": "lewes",
- "source_updated": "2026-11-20",
+ "source_updated": "2026-11-27",
  "town": "Lewes"
 }

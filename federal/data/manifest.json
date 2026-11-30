@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T21:05:40Z",
+  "generated_at": "2026-11-30T22:15:09Z",
   "dashboard": "federal-dollars",
   "fiscal_year": 2026,
   "sources": {
@@ -14,6 +14,6 @@
     "award_type_buckets": 5,
     "top_contracts": 15,
     "top_grants": 15,
-    "total_awards": 10328
+    "total_awards": 10355
   }
 }
