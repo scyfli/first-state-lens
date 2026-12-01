@@ -48,3 +48,8 @@ docs
 
 # Worker script source (E2 district lookup) and its test fixtures
 worker
+
+# Clean Slate tracker: taken down temporarily (Mark, 2026-12-01). The source stays in
+# clean-slate/ so it can come back; it is no longer uploaded, so /clean-slate/ answers 404.
+# To restore: delete these lines, re-add /clean-slate/ to robots.txt and the a11y ROUTES.
+clean-slate
