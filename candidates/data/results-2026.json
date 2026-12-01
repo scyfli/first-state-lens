@@ -1,0 +1,1528 @@
+{
+  "contests": 77,
+  "method_version": "1.1",
+  "note": "Certified totals per contest, as the Department of Elections reports them (Results Type: OFFICIAL RESULTS).",
+  "precincts_reported": 530,
+  "report_time": "2026-11-10T13:49:42.721-05:00",
+  "results": {
+    "attorney-general": {
+      "candidates": [
+        {
+          "name": "KATHY JENNINGS",
+          "party": "Democratic Party",
+          "percent": 63.63,
+          "votes": 240626
+        },
+        {
+          "name": "DAVID C. \"DAVE\" GRAHAM",
+          "party": "Republican Party",
+          "percent": 36.37,
+          "votes": 137516
+        }
+      ],
+      "contest": "Attorney General",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 378142,
+      "year": 2026
+    },
+    "auditor": {
+      "candidates": [
+        {
+          "name": "LYDIA YORK",
+          "party": "Democratic Party",
+          "percent": 60.4,
+          "votes": 227685
+        },
+        {
+          "name": "APRIL CALLAWAY",
+          "party": "Republican Party",
+          "percent": 34.73,
+          "votes": 130928
+        },
+        {
+          "name": "AUSTIN CASSIDY",
+          "party": "Independent Party of Delaware",
+          "percent": 4.88,
+          "votes": 18380
+        }
+      ],
+      "contest": "Auditor of Accounts",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 376993,
+      "year": 2026
+    },
+    "kent-county-levy-court-at-large": {
+      "candidates": [
+        {
+          "name": "TERRY L. PEPPER",
+          "party": "Democratic Party",
+          "percent": 61.39,
+          "votes": 38882
+        },
+        {
+          "name": "FRANK E. COLEMAN",
+          "party": "Republican Party",
+          "percent": 38.61,
+          "votes": 24457
+        }
+      ],
+      "contest": "Kent County Levy Court At-Large",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 63339,
+      "year": 2026
+    },
+    "kent-county-levy-court-district-2": {
+      "candidates": [
+        {
+          "name": "JEFF HALL",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 6880
+        }
+      ],
+      "contest": "Kent County Levy Court District 2",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 6880,
+      "year": 2026
+    },
+    "kent-county-levy-court-district-4": {
+      "candidates": [
+        {
+          "name": "ROBERT \"BOBBY\" SCOTT",
+          "party": "Republican Party",
+          "percent": 100.0,
+          "votes": 7183
+        }
+      ],
+      "contest": "Kent County Levy Court District 4",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 7183,
+      "year": 2026
+    },
+    "kent-county-levy-court-district-6": {
+      "candidates": [
+        {
+          "name": "PAUL HERTZ",
+          "party": "Republican Party",
+          "percent": 100.0,
+          "votes": 7939
+        }
+      ],
+      "contest": "Kent County Levy Court District 6",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 7939,
+      "year": 2026
+    },
+    "kent-county-recorder-of-deeds": {
+      "candidates": [
+        {
+          "name": "RAMONA BRACY",
+          "party": "Democratic Party",
+          "percent": 57.39,
+          "votes": 36257
+        },
+        {
+          "name": "EUGENIA THORNTON",
+          "party": "Republican Party",
+          "percent": 42.61,
+          "votes": 26915
+        }
+      ],
+      "contest": "Kent County Recorder of Deeds",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 63172,
+      "year": 2026
+    },
+    "kent-county-sheriff": {
+      "candidates": [
+        {
+          "name": "NORMAN R. BARLOW",
+          "party": "Republican Party",
+          "percent": 100.0,
+          "votes": 35223
+        }
+      ],
+      "contest": "Kent County Sheriff",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 35223,
+      "year": 2026
+    },
+    "new-castle-county-council-district-1": {
+      "candidates": [
+        {
+          "name": "BRANDON TOOLE",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 10719
+        }
+      ],
+      "contest": "New Castle County Council District 1",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 10719,
+      "year": 2026
+    },
+    "new-castle-county-council-district-2": {
+      "candidates": [
+        {
+          "name": "DEE DURHAM",
+          "party": "Democratic Party",
+          "percent": 66.98,
+          "votes": 14228
+        },
+        {
+          "name": "JAMIE COLLINS",
+          "party": "Republican Party",
+          "percent": 33.02,
+          "votes": 7013
+        }
+      ],
+      "contest": "New Castle County Council District 2",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 21241,
+      "year": 2026
+    },
+    "new-castle-county-council-district-3": {
+      "candidates": [
+        {
+          "name": "KIRA ALEJANDRO",
+          "party": "Democratic Party",
+          "percent": 63.36,
+          "votes": 13121
+        },
+        {
+          "name": "MELISSA S. BRAYMAN",
+          "party": "Republican Party",
+          "percent": 36.64,
+          "votes": 7589
+        }
+      ],
+      "contest": "New Castle County Council District 3",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 20710,
+      "year": 2026
+    },
+    "new-castle-county-council-district-4": {
+      "candidates": [
+        {
+          "name": "JASON HOOVER",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 13562
+        }
+      ],
+      "contest": "New Castle County Council District 4",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 13562,
+      "year": 2026
+    },
+    "new-castle-county-council-district-5": {
+      "candidates": [
+        {
+          "name": "VALERIE GEORGE",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 10925
+        }
+      ],
+      "contest": "New Castle County Council District 5",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 10925,
+      "year": 2026
+    },
+    "new-castle-county-council-district-6": {
+      "candidates": [
+        {
+          "name": "DAVID CARTER",
+          "party": "Democratic Party",
+          "percent": 64.22,
+          "votes": 13024
+        },
+        {
+          "name": "ALISON T. GIBBS",
+          "party": "Republican Party",
+          "percent": 35.78,
+          "votes": 7255
+        }
+      ],
+      "contest": "New Castle County Council District 6",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 20279,
+      "year": 2026
+    },
+    "new-castle-county-recorder-of-deeds": {
+      "candidates": [
+        {
+          "name": "DAVID TACKETT",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 155696
+        }
+      ],
+      "contest": "New Castle County Recorder of Deeds",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 155696,
+      "year": 2026
+    },
+    "new-castle-county-register-of-wills": {
+      "candidates": [
+        {
+          "name": "CIRO POPPITI",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 156275
+        }
+      ],
+      "contest": "New Castle County Register of Wills",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 156275,
+      "year": 2026
+    },
+    "new-castle-county-sheriff": {
+      "candidates": [
+        {
+          "name": "SCOTT PHILLIPS",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 155459
+        }
+      ],
+      "contest": "New Castle County Sheriff",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 155459,
+      "year": 2026
+    },
+    "state-house-1": {
+      "candidates": [
+        {
+          "name": "NNAMDI O. CHUKWUOCHA",
+          "party": "Democratic Party",
+          "percent": 91.27,
+          "votes": 7150
+        },
+        {
+          "name": "LISA MCINNIS",
+          "party": "Republican Party",
+          "percent": 8.73,
+          "votes": 684
+        }
+      ],
+      "contest": "State Representative District 1",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 7834,
+      "year": 2026
+    },
+    "state-house-10": {
+      "candidates": [
+        {
+          "name": "MELANIE ROSS LEVIN",
+          "party": "Democratic Party",
+          "percent": 69.1,
+          "votes": 6826
+        },
+        {
+          "name": "DOLORES DUNLEAVY",
+          "party": "Republican Party",
+          "percent": 30.9,
+          "votes": 3052
+        }
+      ],
+      "contest": "State Representative District 10",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 9878,
+      "year": 2026
+    },
+    "state-house-11": {
+      "candidates": [
+        {
+          "name": "TORI PARKER",
+          "party": "Democratic Party",
+          "percent": 38.69,
+          "votes": 3447
+        },
+        {
+          "name": "JEFFREY N. SPIEGELMAN",
+          "party": "Republican Party",
+          "percent": 61.31,
+          "votes": 5463
+        }
+      ],
+      "contest": "State Representative District 11",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 8910,
+      "year": 2026
+    },
+    "state-house-12": {
+      "candidates": [
+        {
+          "name": "KRISTA GRIFFITH",
+          "party": "Democratic Party",
+          "percent": 69.36,
+          "votes": 8924
+        },
+        {
+          "name": "STEVE PICKERING",
+          "party": "Republican Party",
+          "percent": 30.64,
+          "votes": 3943
+        }
+      ],
+      "contest": "State Representative District 12",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 12867,
+      "year": 2026
+    },
+    "state-house-13": {
+      "candidates": [
+        {
+          "name": "DESHANNA U. NEAL",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 5227
+        }
+      ],
+      "contest": "State Representative District 13",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 5227,
+      "year": 2026
+    },
+    "state-house-14": {
+      "candidates": [
+        {
+          "name": "CLAIRE SNYDER-HALL",
+          "party": "Democratic Party",
+          "percent": 64.43,
+          "votes": 9566
+        },
+        {
+          "name": "MIKE SIMPLER",
+          "party": "Republican Party",
+          "percent": 35.57,
+          "votes": 5281
+        }
+      ],
+      "contest": "State Representative District 14",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 14847,
+      "year": 2026
+    },
+    "state-house-15": {
+      "candidates": [
+        {
+          "name": "KAMELA T. SMITH",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 7013
+        }
+      ],
+      "contest": "State Representative District 15",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 7013,
+      "year": 2026
+    },
+    "state-house-16": {
+      "candidates": [
+        {
+          "name": "PAMELA SALAAM",
+          "party": "Democratic Party",
+          "percent": 84.89,
+          "votes": 6027
+        },
+        {
+          "name": "ENALA A. MWASHITETE",
+          "party": "Republican Party",
+          "percent": 15.11,
+          "votes": 1073
+        }
+      ],
+      "contest": "State Representative District 16",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 7100,
+      "year": 2026
+    },
+    "state-house-17": {
+      "candidates": [
+        {
+          "name": "MELISSA MINOR BROWN",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 5965
+        }
+      ],
+      "contest": "State Representative District 17",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 5965,
+      "year": 2026
+    },
+    "state-house-18": {
+      "candidates": [
+        {
+          "name": "SOPHIE PHILLIPS",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 5889
+        }
+      ],
+      "contest": "State Representative District 18",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 5889,
+      "year": 2026
+    },
+    "state-house-19": {
+      "candidates": [
+        {
+          "name": "KIM WILLIAMS",
+          "party": "Democratic Party",
+          "percent": 68.54,
+          "votes": 5443
+        },
+        {
+          "name": "JANYCE COLMERY",
+          "party": "Republican Party",
+          "percent": 31.46,
+          "votes": 2498
+        }
+      ],
+      "contest": "State Representative District 19",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 7941,
+      "year": 2026
+    },
+    "state-house-2": {
+      "candidates": [
+        {
+          "name": "MICHELLE H. BOOKER",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 4910
+        }
+      ],
+      "contest": "State Representative District 2",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 4910,
+      "year": 2026
+    },
+    "state-house-20": {
+      "candidates": [
+        {
+          "name": "ALONNA BERRY",
+          "party": "Democratic Party",
+          "percent": 56.07,
+          "votes": 8398
+        },
+        {
+          "name": "GENE DVORNICK",
+          "party": "Republican Party",
+          "percent": 43.93,
+          "votes": 6580
+        }
+      ],
+      "contest": "State Representative District 20",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 14978,
+      "year": 2026
+    },
+    "state-house-21": {
+      "candidates": [
+        {
+          "name": "FRANK BURNS",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 6694
+        }
+      ],
+      "contest": "State Representative District 21",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 6694,
+      "year": 2026
+    },
+    "state-house-22": {
+      "candidates": [
+        {
+          "name": "ALEX GREEN",
+          "party": "Democratic Party",
+          "percent": 46.2,
+          "votes": 5497
+        },
+        {
+          "name": "MIKE SMITH",
+          "party": "Republican Party",
+          "percent": 53.8,
+          "votes": 6402
+        }
+      ],
+      "contest": "State Representative District 22",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 11899,
+      "year": 2026
+    },
+    "state-house-23": {
+      "candidates": [
+        {
+          "name": "DAVE REDLAWSK",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 6275
+        }
+      ],
+      "contest": "State Representative District 23",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 6275,
+      "year": 2026
+    },
+    "state-house-24": {
+      "candidates": [
+        {
+          "name": "ED OSIENSKI",
+          "party": "Democratic Party",
+          "percent": 75.55,
+          "votes": 5055
+        },
+        {
+          "name": "STEPHEN P. ONDICH",
+          "party": "Republican Party",
+          "percent": 24.45,
+          "votes": 1636
+        }
+      ],
+      "contest": "State Representative District 24",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 6691,
+      "year": 2026
+    },
+    "state-house-25": {
+      "candidates": [
+        {
+          "name": "CYNDIE ROMER",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 5282
+        }
+      ],
+      "contest": "State Representative District 25",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 5282,
+      "year": 2026
+    },
+    "state-house-26": {
+      "candidates": [
+        {
+          "name": "MADINAH WILSON-ANTON",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 5417
+        }
+      ],
+      "contest": "State Representative District 26",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 5417,
+      "year": 2026
+    },
+    "state-house-27": {
+      "candidates": [
+        {
+          "name": "ERIC MORRISON",
+          "party": "Democratic Party",
+          "percent": 61.84,
+          "votes": 6395
+        },
+        {
+          "name": "MARY \"PENNY\" KUBIN",
+          "party": "Republican Party",
+          "percent": 38.16,
+          "votes": 3947
+        }
+      ],
+      "contest": "State Representative District 27",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 10342,
+      "year": 2026
+    },
+    "state-house-28": {
+      "candidates": [
+        {
+          "name": "TYEISHA \"TYE\" GRIER",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 5690
+        }
+      ],
+      "contest": "State Representative District 28",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 5690,
+      "year": 2026
+    },
+    "state-house-29": {
+      "candidates": [
+        {
+          "name": "WILLIAM BUSH",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 8197
+        }
+      ],
+      "contest": "State Representative District 29",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 8197,
+      "year": 2026
+    },
+    "state-house-3": {
+      "candidates": [
+        {
+          "name": "BRANDEN FLETCHER-DOMINGUEZ",
+          "party": "Democratic Party",
+          "percent": 82.13,
+          "votes": 4363
+        },
+        {
+          "name": "SHAWN L. DOTTERY",
+          "party": "Republican Party",
+          "percent": 10.22,
+          "votes": 543
+        },
+        {
+          "name": "DEXTER \"DIZZY\" BLAND",
+          "party": "Independent Party of Delaware",
+          "percent": 7.64,
+          "votes": 406
+        }
+      ],
+      "contest": "State Representative District 3",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 5312,
+      "year": 2026
+    },
+    "state-house-30": {
+      "candidates": [
+        {
+          "name": "WM SHANNON MORRIS",
+          "party": "Republican Party",
+          "percent": 100.0,
+          "votes": 6280
+        }
+      ],
+      "contest": "State Representative District 30",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 6280,
+      "year": 2026
+    },
+    "state-house-31": {
+      "candidates": [
+        {
+          "name": "SEAN M. LYNN",
+          "party": "Democratic Party",
+          "percent": 76.87,
+          "votes": 5151
+        },
+        {
+          "name": "ANTON BROGDEN",
+          "party": "Republican Party",
+          "percent": 23.13,
+          "votes": 1550
+        }
+      ],
+      "contest": "State Representative District 31",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 6701,
+      "year": 2026
+    },
+    "state-house-32": {
+      "candidates": [
+        {
+          "name": "KERRI EVELYN HARRIS",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 4210
+        }
+      ],
+      "contest": "State Representative District 32",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 4210,
+      "year": 2026
+    },
+    "state-house-33": {
+      "candidates": [
+        {
+          "name": "JOSHUA PENNINGTON",
+          "party": "Democratic Party",
+          "percent": 45.49,
+          "votes": 4124
+        },
+        {
+          "name": "MORGAN HUDSON",
+          "party": "Republican Party",
+          "percent": 54.51,
+          "votes": 4942
+        }
+      ],
+      "contest": "State Representative District 33",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 9066,
+      "year": 2026
+    },
+    "state-house-34": {
+      "candidates": [
+        {
+          "name": "ANNIE NORMAN",
+          "party": "Democratic Party",
+          "percent": 50.78,
+          "votes": 4908
+        },
+        {
+          "name": "LYNDON D. YEARICK",
+          "party": "Republican Party",
+          "percent": 49.22,
+          "votes": 4758
+        }
+      ],
+      "contest": "State Representative District 34",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 9666,
+      "year": 2026
+    },
+    "state-house-35": {
+      "candidates": [
+        {
+          "name": "JESSE R. VANDERWENDE",
+          "party": "Republican Party",
+          "percent": 100.0,
+          "votes": 5450
+        }
+      ],
+      "contest": "State Representative District 35",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 5450,
+      "year": 2026
+    },
+    "state-house-36": {
+      "candidates": [
+        {
+          "name": "ANDREW \"ANDY\" GORLICH",
+          "party": "Democratic Party",
+          "percent": 46.12,
+          "votes": 4470
+        },
+        {
+          "name": "BRYAN WILLIAM SHUPE",
+          "party": "Republican Party",
+          "percent": 53.88,
+          "votes": 5223
+        }
+      ],
+      "contest": "State Representative District 36",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 9693,
+      "year": 2026
+    },
+    "state-house-37": {
+      "candidates": [
+        {
+          "name": "VALERIE JONES GILTNER",
+          "party": "Republican Party",
+          "percent": 100.0,
+          "votes": 5425
+        }
+      ],
+      "contest": "State Representative District 37",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 5425,
+      "year": 2026
+    },
+    "state-house-38": {
+      "candidates": [
+        {
+          "name": "MAUREEN MADDEN",
+          "party": "Democratic Party",
+          "percent": 45.15,
+          "votes": 8071
+        },
+        {
+          "name": "CARLIE CAREY",
+          "party": "Republican Party",
+          "percent": 54.85,
+          "votes": 9806
+        }
+      ],
+      "contest": "State Representative District 38",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 17877,
+      "year": 2026
+    },
+    "state-house-39": {
+      "candidates": [
+        {
+          "name": "DANIEL B. SHORT",
+          "party": "Republican Party",
+          "percent": 100.0,
+          "votes": 4400
+        }
+      ],
+      "contest": "State Representative District 39",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 4400,
+      "year": 2026
+    },
+    "state-house-4": {
+      "candidates": [
+        {
+          "name": "GREGG LINDNER",
+          "party": "Democratic Party",
+          "percent": 51.22,
+          "votes": 8044
+        },
+        {
+          "name": "DAN ZITOFSKY",
+          "party": "Republican Party",
+          "percent": 48.78,
+          "votes": 7661
+        }
+      ],
+      "contest": "State Representative District 4",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 15705,
+      "year": 2026
+    },
+    "state-house-40": {
+      "candidates": [
+        {
+          "name": "TIMOTHY DALE DUKES",
+          "party": "Republican Party",
+          "percent": 100.0,
+          "votes": 5350
+        }
+      ],
+      "contest": "State Representative District 40",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 5350,
+      "year": 2026
+    },
+    "state-house-41": {
+      "candidates": [
+        {
+          "name": "RYAN STUCKEY",
+          "party": "Democratic Party",
+          "percent": 46.85,
+          "votes": 5444
+        },
+        {
+          "name": "JOHN ATKINS",
+          "party": "Republican Party",
+          "percent": 53.15,
+          "votes": 6176
+        }
+      ],
+      "contest": "State Representative District 41",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 11620,
+      "year": 2026
+    },
+    "state-house-5": {
+      "candidates": [
+        {
+          "name": "KENDRA JOHNSON",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 6292
+        }
+      ],
+      "contest": "State Representative District 5",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 6292,
+      "year": 2026
+    },
+    "state-house-6": {
+      "candidates": [
+        {
+          "name": "RACHEL \"RAE\" KRANTZ",
+          "party": "Democratic Party",
+          "percent": 73.04,
+          "votes": 7459
+        },
+        {
+          "name": "TANYA HETTLER",
+          "party": "Republican Party",
+          "percent": 26.96,
+          "votes": 2753
+        }
+      ],
+      "contest": "State Representative District 6",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 10212,
+      "year": 2026
+    },
+    "state-house-7": {
+      "candidates": [
+        {
+          "name": "LARRY LAMBERT",
+          "party": "Democratic Party",
+          "percent": 77.99,
+          "votes": 5956
+        },
+        {
+          "name": "SHANE STONEMAN",
+          "party": "Republican Party",
+          "percent": 22.01,
+          "votes": 1681
+        }
+      ],
+      "contest": "State Representative District 7",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 7637,
+      "year": 2026
+    },
+    "state-house-8": {
+      "candidates": [
+        {
+          "name": "SHERAE'A \"RAE\" MOORE",
+          "party": "Democratic Party",
+          "percent": 66.11,
+          "votes": 6763
+        },
+        {
+          "name": "GARY TAYLOR",
+          "party": "Republican Party",
+          "percent": 33.89,
+          "votes": 3467
+        }
+      ],
+      "contest": "State Representative District 8",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 10230,
+      "year": 2026
+    },
+    "state-house-9": {
+      "candidates": [
+        {
+          "name": "AYANNA KHAN-FLOWERS",
+          "party": "Democratic Party",
+          "percent": 64.0,
+          "votes": 8453
+        },
+        {
+          "name": "JAMAR MONEY",
+          "party": "Republican Party",
+          "percent": 36.0,
+          "votes": 4754
+        }
+      ],
+      "contest": "State Representative District 9",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 13207,
+      "year": 2026
+    },
+    "state-senate-1": {
+      "candidates": [
+        {
+          "name": "DAN CRUCE",
+          "party": "Democratic Party",
+          "percent": 76.29,
+          "votes": 14567
+        },
+        {
+          "name": "HILDI BACHTLE",
+          "party": "Republican Party",
+          "percent": 18.64,
+          "votes": 3560
+        },
+        {
+          "name": "STEVEN WASHINGTON",
+          "party": "Independent Party of Delaware",
+          "percent": 5.06,
+          "votes": 967
+        }
+      ],
+      "contest": "State Senator District 1",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 19094,
+      "year": 2026
+    },
+    "state-senate-12": {
+      "candidates": [
+        {
+          "name": "NICOLE POORE",
+          "party": "Democratic Party",
+          "percent": 72.48,
+          "votes": 14514
+        },
+        {
+          "name": "MARK ESPOSITO",
+          "party": "Republican Party",
+          "percent": 27.52,
+          "votes": 5510
+        }
+      ],
+      "contest": "State Senator District 12",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 20024,
+      "year": 2026
+    },
+    "state-senate-13": {
+      "candidates": [
+        {
+          "name": "MARIE PINKNEY",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 12325
+        }
+      ],
+      "contest": "State Senator District 13",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 12325,
+      "year": 2026
+    },
+    "state-senate-14": {
+      "candidates": [
+        {
+          "name": "KYRA L. HOFFNER",
+          "party": "Democratic Party",
+          "percent": 62.17,
+          "votes": 12250
+        },
+        {
+          "name": "MARK PUGH",
+          "party": "Republican Party",
+          "percent": 37.83,
+          "votes": 7455
+        }
+      ],
+      "contest": "State Senator District 14",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 19705,
+      "year": 2026
+    },
+    "state-senate-15": {
+      "candidates": [
+        {
+          "name": "NISHA LODHAVIA",
+          "party": "Democratic Party",
+          "percent": 43.22,
+          "votes": 7828
+        },
+        {
+          "name": "EMILY A. THOMPSON",
+          "party": "Republican Party",
+          "percent": 56.78,
+          "votes": 10286
+        }
+      ],
+      "contest": "State Senator District 15",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 18114,
+      "year": 2026
+    },
+    "state-senate-19": {
+      "candidates": [
+        {
+          "name": "BRIAN G. PETTYJOHN",
+          "party": "Republican Party",
+          "percent": 100.0,
+          "votes": 13943
+        }
+      ],
+      "contest": "State Senator District 19",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 13943,
+      "year": 2026
+    },
+    "state-senate-20": {
+      "candidates": [
+        {
+          "name": "HARRY S. GOLD",
+          "party": "Democratic Party",
+          "percent": 43.52,
+          "votes": 12863
+        },
+        {
+          "name": "GERALD W. HOCKER",
+          "party": "Republican Party",
+          "percent": 56.48,
+          "votes": 16694
+        }
+      ],
+      "contest": "State Senator District 20",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 29557,
+      "year": 2026
+    },
+    "state-senate-5": {
+      "candidates": [
+        {
+          "name": "SHAY FRISBY",
+          "party": "Democratic Party",
+          "percent": 68.62,
+          "votes": 12280
+        },
+        {
+          "name": "BRENT BURDGE",
+          "party": "Republican Party",
+          "percent": 26.95,
+          "votes": 4823
+        },
+        {
+          "name": "CAROLYN FRANK",
+          "party": "Independent Party of Delaware",
+          "percent": 4.43,
+          "votes": 792
+        }
+      ],
+      "contest": "State Senator District 5",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 17895,
+      "year": 2026
+    },
+    "state-senate-7": {
+      "candidates": [
+        {
+          "name": "SPIROS MANTZAVINOS",
+          "party": "Democratic Party",
+          "percent": 67.27,
+          "votes": 10141
+        },
+        {
+          "name": "CHRIS ROWE",
+          "party": "Republican Party",
+          "percent": 32.73,
+          "votes": 4935
+        }
+      ],
+      "contest": "State Senator District 7",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 15076,
+      "year": 2026
+    },
+    "state-senate-8": {
+      "candidates": [
+        {
+          "name": "MARA GORMAN",
+          "party": "Democratic Party",
+          "percent": 66.4,
+          "votes": 9547
+        },
+        {
+          "name": "SHANE CAVANAUGH",
+          "party": "Republican Party",
+          "percent": 33.6,
+          "votes": 4831
+        }
+      ],
+      "contest": "State Senator District 8",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 14378,
+      "year": 2026
+    },
+    "state-senate-9": {
+      "candidates": [
+        {
+          "name": "JACK WALSH",
+          "party": "Democratic Party",
+          "percent": 100.0,
+          "votes": 10073
+        }
+      ],
+      "contest": "State Senator District 9",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 10073,
+      "year": 2026
+    },
+    "state-treasurer": {
+      "candidates": [
+        {
+          "name": "TED LAUZEN",
+          "party": "Democratic Party",
+          "percent": 62.44,
+          "votes": 235779
+        },
+        {
+          "name": "MICHAEL RAMONE",
+          "party": "Republican Party",
+          "percent": 37.56,
+          "votes": 141812
+        }
+      ],
+      "contest": "State Treasurer",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 377591,
+      "year": 2026
+    },
+    "sussex-county-council-district-4": {
+      "candidates": [
+        {
+          "name": "JUSTINE CUCCIA",
+          "party": "Democratic Party",
+          "percent": 44.5,
+          "votes": 12995
+        },
+        {
+          "name": "DOUGLAS B. HUDSON",
+          "party": "Republican Party",
+          "percent": 55.5,
+          "votes": 16206
+        }
+      ],
+      "contest": "Sussex County Council District 4",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 29201,
+      "year": 2026
+    },
+    "sussex-county-council-district-5": {
+      "candidates": [
+        {
+          "name": "JILL HICKS",
+          "party": "Democratic Party",
+          "percent": 51.36,
+          "votes": 11256
+        },
+        {
+          "name": "JOHN L. RIELEY",
+          "party": "Republican Party",
+          "percent": 48.64,
+          "votes": 10660
+        }
+      ],
+      "contest": "Sussex County Council District 5",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 21916,
+      "year": 2026
+    },
+    "sussex-county-recorder-of-deeds": {
+      "candidates": [
+        {
+          "name": "ALEXANDRA REED BAKER",
+          "party": "Republican Party",
+          "percent": 100.0,
+          "votes": 69521
+        }
+      ],
+      "contest": "Sussex County Recorder of Deeds",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 69521,
+      "year": 2026
+    },
+    "sussex-county-register-of-wills": {
+      "candidates": [
+        {
+          "name": "GREG FULLER",
+          "party": "Republican Party",
+          "percent": 100.0,
+          "votes": 69819
+        }
+      ],
+      "contest": "Sussex County Register of Wills",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 69819,
+      "year": 2026
+    },
+    "sussex-county-sheriff": {
+      "candidates": [
+        {
+          "name": "ROBERT T. LEE",
+          "party": "Republican Party",
+          "percent": 100.0,
+          "votes": 69433
+        }
+      ],
+      "contest": "Sussex County Sheriff",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 69433,
+      "year": 2026
+    },
+    "us-house": {
+      "candidates": [
+        {
+          "name": "SARAH MCBRIDE",
+          "party": "Democratic Party",
+          "percent": 64.35,
+          "votes": 243687
+        },
+        {
+          "name": "JOSEPH \"DR. JOE\" ARMINIO",
+          "party": "Republican Party",
+          "percent": 35.65,
+          "votes": 135016
+        }
+      ],
+      "contest": "Representative In Congress",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 378703,
+      "year": 2026
+    },
+    "us-senate": {
+      "candidates": [
+        {
+          "name": "CHRIS COONS",
+          "party": "Democratic Party",
+          "percent": 63.58,
+          "votes": 240587
+        },
+        {
+          "name": "MICHAEL \"DR. MIKE\" KATZ",
+          "party": "Republican Party",
+          "percent": 36.42,
+          "votes": 137837
+        }
+      ],
+      "contest": "U.S. Senator",
+      "report_time": "2026-11-10T13:49:42.721-05:00",
+      "results_type": "OFFICIAL RESULTS",
+      "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+      "total_votes": 378424,
+      "year": 2026
+    }
+  },
+  "results_type": "OFFICIAL RESULTS",
+  "retrieved_at": "2026-12-01T16:54:44Z",
+  "source_data": "https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE2026.json",
+  "source_page": "https://elections.delaware.gov/results/enr/GE2026.html",
+  "year": 2026
+}

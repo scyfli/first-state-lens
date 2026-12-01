@@ -1,12 +1,49 @@
 # First State Lens — Session Handoff
-**2026-07-09 · FirmSide AI Civic Analytics Lab · resume contract**
+**2026-07-09 · FirmSide AI Civic Analytics Lab · resume contract (latest entry 2026-12-01)**
 
 > Read this first, then `ISA.md` (project system of record, slug `fsl-civic-suite`).
 > Vault context (methodology/sessions) lives separately: `first-state-lens-vault/11-Sessions/CONTEXT.md`.
 
 ---
 
-## ▶ RESUME HERE (written 2026-10-14, end of session)
+## ▶ RESUME HERE (written 2026-12-01): post-election release + Clean Slate down, ON PREVIEW ONLY
+
+**Branch:** `fix/2026-12-post-election-and-clean-slate` (pushed to GitHub, NOT merged to `main`, NOT on production). Built from `origin/main` 78d4029. Work was done in a clone at `~/.cache/fsl-release/first-state-lens` because the agent sandbox cannot write to `Documents/`; the Documents working copy is untouched (still on `main`, 5 bot commits behind origin).
+**Preview (Cloudflare Worker version, not deployed to traffic):** https://edc68cd2-first-state-lens.mark-sanders3.workers.dev (alias https://post-election-dec1-first-state-lens.mark-sanders3.workers.dev), version `edc68cd2-4a1c-4fa5-92d2-339b90a5fa3f`, uploaded with `bunx wrangler@4 versions upload --preview-alias post-election-dec1` from a clean tree.
+
+**Mark's decisions (2026-12-01):** (1) `/clean-slate/`: "Take it down temporarily." (2) "Update state of pages to show post election results across page(s)."
+
+**What changed:**
+1. **FU-E5 done, with a source change.** The Department did not publish `/reports/GE2026.html` (404). 2026 results live on `https://elections.delaware.gov/results/enr/GE2026.html`, fed by `Election_StatewideResults_ID_GE2026.json`. `etl/sources/de_results.py --certified 2026` now reads that JSON and writes nothing unless every row says Results Type `OFFICIAL RESULTS`, 530 of 530 precincts are reported, machine + absentee + early = total, the election id is GE2026, and all 77 ballot races match exactly one contest with none left over. State report time 2026-11-10 13:49 ET; retrieved 2026-12-01T16:54:44Z (kept on reruns while the state data is unchanged). Data: `candidates/data/results-2026.json`. Fixture: `etl/tests/fixtures/de_results_GE2026_enr_statewide.json`.
+2. **Post-election mode in `etl/pages/candidate_pages.py`.** Switches on when `results-2026.json` exists: past tense ("Who ran for ..."), the dated deadline banner becomes a static strip ("The general election was held on Tuesday, November 3, 2026. The Department of Elections reports the results as official." + "Certified results" link) with no banner script, certified result first on every race page with the state's report time and our retrieval time, the 2024/2022 table relabelled "Previous general election for this seat", `/results/2026/` built (77 races). To go back to pre-election output, remove `results-2026.json` and rerun.
+3. **Hand-built pages** (`/vote/`, `/candidates/`, `/candidates/us-house/`, `/campaign-finance/`, `/`): same static strip, banner script removed, past tense where the text was about the 2026 dates; standing rules on `/vote/` (eligibility, ID, absentee reasons) left in the present. Homepage "How to Vote in 2026" card is now "2026 Election Results" (links `/results/2026/`). `/candidates/` FAQ correction: two qualified U.S. House candidates (McBride, Arminio), not "McBride is the only candidate". `llms.txt`, sitemap, page dates, a11y ROUTES (+ `/results/2026/`, workflow path `results/**`) updated. `assets/election-banner.js` and its test are kept but no page loads the script now.
+4. **Clean Slate down.** `clean-slate` added to `.assetsignore` (source kept in `clean-slate/index.html`), so the URL answers 404 (the site has no custom not-found page; unknown paths return an empty 404). `robots.txt` no longer names the path; `/clean-slate/` removed from a11y ROUTES; a CSS comment on `/dgi-food-access/` naming Clean Slate trimmed. `_headers` keeps its noindex rule for the day it returns. **Restore:** delete the clean-slate lines in `.assetsignore`, re-add the `Disallow: /clean-slate/` lines to `robots.txt` and `'/clean-slate/'` to `scripts/a11y-audit.js` ROUTES, or `git revert 70045d8`.
+
+**Commits:** `8a5c6ea` (results puller), `91f4420` (generator + 69 pages + /results/2026/), `5947a6f` (hand-built pages, llms, sitemap, page dates, a11y routes), `70045d8` (Clean Slate down), then this handoff commit.
+
+**Verification reached (rungs 1, 2, 3 on preview; 4 to 6 wait for production):**
+- Unit: `python3 -m pytest etl/tests -q` 552 passed / 12 skipped; `bun test worker/` 25 pass; `bun test scripts/` 10 pass.
+- Gates: JSON valid; PII gate 0 matches over `candidates/` + `results/`; em dash check 0 in added copy; HTML balance 76 changed/new pages, 0 unbalanced; no "registration closes", `data-election` or banner script on any election page.
+- a11y gate run locally (puppeteer 23 + axe 4 with the cached Playwright headless shell, because the sandbox blocks Chrome's socket): every route 0 serious/critical, last line `A11Y GATE: PASS — no serious/critical WCAG 2.2 AA violations.` CI a11y workflow dispatched on the branch (see the report for its result).
+- Preview: `/clean-slate/` 404, `/results/2026/` 200, every election page 200 with the new text; all 124 candidate rows in all 77 contests on the preview `/results/2026/` match a fresh download of the state file (2026-12-01T17:17:54Z). Production checked unchanged at the same time (`/clean-slate/` still 200, `/results/2026/` still 404).
+- Not reached: real-browser render (not required for this hand-off), production live checks, CI on `main`.
+
+**Production (Mark runs it; a push to `main` deploys through Workers Builds):**
+```
+cd /mnt/c/Users/mark/Documents/first-state-lens && git fetch origin && git checkout main && git pull --ff-only origin main && git merge --no-ff origin/fix/2026-12-post-election-and-clean-slate -m "Merge: 2026 post-election pages and certified results; Clean Slate down" && git push origin main
+```
+If the weekly bot touched `sitemap.xml` or `page-dates.json` in between and the merge stops on a conflict, rerun `python3 -m etl.pages.candidate_pages && python3 -m etl.pages.page_dates` on the merge, add those two files and finish the merge. Do NOT use `wrangler versions deploy edc68cd2...` for production: `main` would not carry the change and the next bot push would undo it.
+
+**After production (next session):** poll `https://firststatelens.com/results/2026/` (200) and `/clean-slate/` (404); read the a11y CI run on the merge commit; Search Console inspection of `/results/2026/` after 48 hours.
+
+**Still open / not done here:**
+- `/offices/` still lists 2026 as the next regular election for seats that were on the 2026 ballot, and "current holder" stays until swearing-in (federal Jan 3; state Jan 12 for the 154th). That is the planned roster roll (item 5 of the old FU-E5 runbook), not part of this release.
+- `/my-delaware/` and the `/candidates/` lookup still say "your 2026 ballot" (still accurate as a lookup of what was on it); not changed.
+- The `candidates-daily` job stopped itself after 2026-11-04, so nothing will regenerate these pages unattended. If it is ever run by hand, the generator stays in post-election mode because `results-2026.json` is committed.
+
+---
+
+## (previous) RESUME HERE (written 2026-10-14, end of session)
 
 **Commit:** latest handoff commit on `main` (pushed; tree clean; 0 ahead / 0 behind). Tests at handoff: `python3 -m pytest etl/tests -q` 447 passed / 12 skipped / 0 failed; `bun test worker/` 25 pass; `bun test scripts/election-banner.test.ts` 10 pass; a11y CI success on `5a333f7` (every 2026-10-14 commit green).
 **In flight:** nothing half-built. All work is on production and verified.
