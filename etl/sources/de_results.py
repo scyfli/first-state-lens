@@ -4,8 +4,10 @@ Source:  https://elections.delaware.gov/reports/GE<year>.html
          (Delaware Department of Elections, official general election results report)
 License: Public election records.
 Cadence: Past elections are fixed once certified, so 2020, 2022 and 2024 are pulled once
-         and committed. For 2026 the Department publishes GE2026.html after the Boards of
-         Canvass certify on Nov 5; run this puller with --years 2026 then (UPGRADE-PLAN E5).
+         and committed. 2026 (E5): the Department did not publish /reports/GE2026.html; its
+         results live on the ENR page https://elections.delaware.gov/results/enr/GE2026.html,
+         fed by Election_StatewideResults_ID_GE2026.json. `--certified 2026` reads that JSON
+         and writes nothing unless every row says Results Type "OFFICIAL RESULTS".
 Output:  <out>/results-history.json  +  <out>/results-manifest.json
 
 What it reads: only the first ("Statewide") tab of the report. Each contest there is an
@@ -28,6 +30,8 @@ them.
 Run standalone:
     python3 -m etl.sources.de_results --out candidates/data
     python3 -m etl.sources.de_results --out candidates/data --html-dir saved/   # offline, GE<year>.html files
+    python3 -m etl.sources.de_results --out candidates/data --certified 2026    # E5, ENR JSON (network)
+    python3 -m etl.sources.de_results --out candidates/data --certified 2026 --json saved.json  # offline
 """
 
 from __future__ import annotations
@@ -199,8 +203,101 @@ def build(ballot: dict, reports: dict[int, dict[str, dict]]) -> dict:
 
 OUT_CERTIFIED = "results-{year}.json"
 
+# 2026 onward: the Department publishes results through its election-night reporting page
+# (ENR). The page is a JavaScript shell; the numbers come from a JSON file beside it. The
+# old /reports/GE<year>.html report does not exist for 2026 (HTTP 404 on 2026-12-01).
+# Each JSON row carries the state's own "Results Type" ("OFFICIAL RESULTS" once the Boards
+# of Canvass have certified), the precinct count and a report time.
+ENR_PAGE = "https://elections.delaware.gov/results/enr/GE{year}.html"
+ENR_JSON = "https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE{year}.json"
+ENR_FIELDS = ("Election Id", "Results Type", "Total Precincts", "Precincts Reported", "Contest Sorting Order",
+              "Contest Title", "Candidate Name", "Party Name", "Pos", "Machine Votes", "Absentee Votes",
+              "Early Voting Votes", "Total Votes", "Percentage", "ReportTime")
+OFFICIAL = "OFFICIAL RESULTS"
 
-def certified(ballot: dict, report: dict[str, dict], year: int) -> dict:
+
+def _utc_now() -> str:
+    return datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+def fetch_enr(year: int, session: requests.Session) -> list[dict]:
+    url = ENR_JSON.format(year=year)
+    last = None
+    for attempt in range(4):
+        try:
+            r = session.get(url, headers={"User-Agent": UA}, timeout=60)
+            if r.status_code in (429, 500, 502, 503, 504):
+                last = f"HTTP {r.status_code}"
+                time.sleep(2 * (attempt + 1))
+                continue
+            r.raise_for_status()
+            return json.loads(r.content.decode("utf-8-sig"))
+        except (requests.RequestException, ValueError) as ex:
+            last = str(ex)
+            time.sleep(2 * (attempt + 1))
+    raise RuntimeError(f"could not fetch {url}: {last}")
+
+
+def _pct_value(v) -> float:
+    p = float(v) if isinstance(v, (int, float)) and not isinstance(v, bool) else _pct(str(v))
+    if not 0 <= p <= 100:
+        raise ValueError(f"percentage out of range: {v!r}")
+    return p
+
+
+def parse_enr(rows: list, year: int) -> tuple[dict[str, dict], dict]:
+    """Return ({canonical title: contest}, meta) from the ENR statewide JSON. Refuses anything not final.
+
+    Candidate order follows the state's ballot position ("Pos") within each contest.
+    """
+    if not isinstance(rows, list) or not rows:
+        raise RuntimeError(f"GE{year} ENR file is empty or not a list")
+    for r in rows:
+        missing = [f for f in ENR_FIELDS if f not in r]
+        if missing:
+            raise RuntimeError(f"GE{year} ENR row lacks fields {missing}; layout changed")
+    ids = {r["Election Id"] for r in rows}
+    if ids != {f"GE{year}"}:
+        raise RuntimeError(f"GE{year} ENR file carries election ids {sorted(ids)}")
+    types = {str(r["Results Type"]).strip().upper() for r in rows}
+    if types != {OFFICIAL}:
+        raise RuntimeError(f"GE{year} is not marked OFFICIAL RESULTS yet ({sorted(types)}); publish only after the Boards of Canvass certify")
+    for r in rows:
+        if _num(str(r["Precincts Reported"])) != _num(str(r["Total Precincts"])):
+            raise RuntimeError(f"GE{year} contest {r['Contest Title']!r}: {r['Precincts Reported']} of {r['Total Precincts']} precincts reported")
+    times = sorted({str(r["ReportTime"]) for r in rows})
+    out: dict[str, dict] = {}
+    titles: dict[str, str] = {}
+    for r in sorted(rows, key=lambda r: (int(r["Contest Sorting Order"]), str(r["Contest Title"]), int(r["Pos"]))):
+        title = re.sub(r"\s+", " ", str(r["Contest Title"])).strip()
+        key = canon(title)
+        if key in titles and titles[key] != title:
+            raise RuntimeError(f"GE{year}: two contests normalize to {key!r}")
+        titles[key] = title
+        name = re.sub(r"\s+", " ", str(r["Candidate Name"])).strip()
+        if not name:
+            raise RuntimeError(f"GE{year} contest {title!r}: blank candidate name")
+        votes = _num(str(r["Total Votes"]))
+        parts = sum(_num(str(r[f])) for f in ("Machine Votes", "Absentee Votes", "Early Voting Votes"))
+        if parts != votes:
+            raise RuntimeError(f"GE{year} contest {title!r}, {name}: vote types add to {parts}, total says {votes}")
+        c = out.setdefault(key, {"title": title, "candidates": [], "total_votes": 0, "_pos": set()})
+        pos = int(r["Pos"])
+        if pos in c["_pos"]:
+            raise RuntimeError(f"GE{year} contest {title!r}: ballot position {pos} appears twice")
+        c["_pos"].add(pos)
+        c["candidates"].append({"name": name, "party": str(r["Party Name"]).strip(), "votes": votes, "percent": _pct_value(r["Percentage"])})
+        c["total_votes"] += votes
+    for c in out.values():
+        del c["_pos"]
+    if len(out) < MIN_CONTESTS.get(year, 60):
+        raise RuntimeError(f"GE{year}: only {len(out)} contests in the ENR file; refusing to write")
+    meta = {"results_type": OFFICIAL, "report_time": times[-1], "precincts": _num(str(rows[0]["Total Precincts"])),
+            "contests": len(out), "rows": len(rows)}
+    return out, meta
+
+
+def certified(ballot: dict, report: dict[str, dict], year: int, source: str | None = None) -> dict:
     """Map every race on the ballot to its contest in that year's (certified) report. All must match."""
     out = {}
     for race in ballot["races"]:
@@ -208,22 +305,44 @@ def certified(ballot: dict, report: dict[str, dict], year: int) -> dict:
         c = report.get(canon(title))
         if c is None:
             raise RuntimeError(f"GE{year}: no contest for race {race['id']} ({title!r}); refusing to publish a partial result")
-        out[race["id"]] = {"year": year, "contest": c["title"], "source": REPORT_URL.format(year=year),
+        out[race["id"]] = {"year": year, "contest": c["title"], "source": source or REPORT_URL.format(year=year),
                            "candidates": c["candidates"], "total_votes": c["total_votes"]}
     return out
 
 
-def main_certified(year: int, out: Path, ballot: dict, html: str | None) -> int:
-    text = Path(html).read_text(encoding="utf-8-sig", errors="replace") if html else fetch(year, requests.Session())
-    up = text.upper()
-    if "UNOFFICIAL" in up or not re.search(r"(?<!UN)OFFICIAL RESULTS", up):
-        raise RuntimeError(f"GE{year} is not marked OFFICIAL RESULTS yet; publish only after the Boards of Canvass certify")
-    res = certified(ballot, parse_report(text, year), year)
-    body = {"method_version": "1.0", "year": year, "note": "Certified statewide totals per contest, as the Department of Elections reports them.",
-            "results": dict(sorted(res.items()))}
+def main_certified(year: int, out: Path, ballot: dict, html: str | None, enr_json: str | None = None) -> int:
+    f = out / OUT_CERTIFIED.format(year=year)
+    if html:  # legacy report layout (GE2024 and earlier)
+        text = Path(html).read_text(encoding="utf-8-sig", errors="replace")
+        up = text.upper()
+        if "UNOFFICIAL" in up or not re.search(r"(?<!UN)OFFICIAL RESULTS", up):
+            raise RuntimeError(f"GE{year} is not marked OFFICIAL RESULTS yet; publish only after the Boards of Canvass certify")
+        res = certified(ballot, parse_report(text, year), year)
+        body = {"method_version": "1.0", "year": year, "note": "Certified statewide totals per contest, as the Department of Elections reports them.",
+                "results": dict(sorted(res.items()))}
+    else:
+        rows = json.loads(Path(enr_json).read_text(encoding="utf-8-sig")) if enr_json else fetch_enr(year, requests.Session())
+        retrieved = _utc_now()
+        report, meta = parse_enr(rows, year)
+        res = certified(ballot, report, year, source=ENR_PAGE.format(year=year))
+        extra = set(report) - {canon(target_for(r)[1]) for r in ballot["races"]}
+        if extra:
+            raise RuntimeError(f"GE{year}: contests in the state file match no race on the ballot: {sorted(extra)}")
+        for v in res.values():
+            v.update({"results_type": meta["results_type"], "report_time": meta["report_time"]})
+        body = {"method_version": "1.1", "year": year,
+                "note": "Certified totals per contest, as the Department of Elections reports them (Results Type: OFFICIAL RESULTS).",
+                "source_page": ENR_PAGE.format(year=year), "source_data": ENR_JSON.format(year=year),
+                "results_type": meta["results_type"], "report_time": meta["report_time"],
+                "precincts_reported": meta["precincts"], "contests": meta["contests"], "retrieved_at": retrieved,
+                "results": dict(sorted(res.items()))}
+        if f.exists():  # keep the first retrieval time when nothing the state published has changed
+            old = json.loads(f.read_text(encoding="utf-8"))
+            if old.get("results") == body["results"] and old.get("report_time") == body["report_time"] and old.get("retrieved_at"):
+                body["retrieved_at"] = old["retrieved_at"]
     out.mkdir(parents=True, exist_ok=True)
-    (out / OUT_CERTIFIED.format(year=year)).write_text(json.dumps(body, indent=2, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"certified GE{year}: {len(res)} races written to {out / OUT_CERTIFIED.format(year=year)}")
+    f.write_text(json.dumps(body, indent=2, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"certified GE{year}: {len(res)} races written to {f}")
     return 0
 
 
@@ -233,12 +352,13 @@ def main(argv=None) -> int:
     ap.add_argument("--html-dir", help="read GE<year>.html from this folder instead of the network")
     ap.add_argument("--ballot", help="path to ballot-2026.json (default: <out>/ballot-2026.json)")
     ap.add_argument("--certified", type=int, metavar="YEAR", help="E5: write results-<YEAR>.json from the official GE<YEAR> report for every race on the ballot")
-    ap.add_argument("--html", help="with --certified: read the report from this file instead of the network")
+    ap.add_argument("--html", help="with --certified: read a legacy GE<YEAR>.html report from this file instead of the network")
+    ap.add_argument("--json", help="with --certified: read the ENR statewide JSON from this file instead of the network")
     a = ap.parse_args(argv)
     out = Path(a.out)
     ballot = json.loads(Path(a.ballot or out / BALLOT_FILE).read_text(encoding="utf-8"))
     if a.certified:
-        return main_certified(a.certified, out, ballot, a.html)
+        return main_certified(a.certified, out, ballot, a.html, a.json)
     s = requests.Session()
     reports = {}
     for i, y in enumerate(YEARS):
