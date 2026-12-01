@@ -16,6 +16,11 @@ RESULT and USHOUSE-JSONLD blocks are generated. The ItemList uses candidates/dat
 Every race page also shows the last general election result for its seat (E3), read from
 candidates/data/results-history.json (etl/sources/de_results.py).
 
+Post-election mode (E5): once candidates/data/results-2026.json exists (written by
+`de_results --certified 2026`), every page is generated in the past tense, the deadline
+banner and its script are left out, each race shows its certified 2026 result with the
+state's report time and our retrieval time, and /results/2026/ is built.
+
 Run:  python3 -m etl.pages.candidate_pages            (after etl.sources.de_candidates)
 """
 
@@ -61,18 +66,34 @@ def sentence(s: str) -> str:
 
 
 def lastmod(b: dict) -> str:
+    if post_election():
+        return certified_meta()["retrieved_at"][:10]
     s = b["source"].get("last_updated")
     if not s:
         raise RuntimeError("source last_updated missing; refusing to stamp the sitemap with today's date")
     return s[:10]
 
 
-BANNER = """  <div class="deadline-banner" data-election-banner role="region" aria-label="2026 election deadline">
+_BANNER = """  <div class="deadline-banner" data-election-banner role="region" aria-label="2026 election deadline">
     <span class="db-label">2026 election</span>
     <span class="db-text" data-election-text>Voter registration for the November 3 general election closes Saturday, October 10, at 11:59 p.m.</span>
     <a href="/vote/#register" data-election-link>How to vote</a>
   </div>
 """
+
+
+# After certification: a static strip in the same style, no script, pointing to the results.
+RESULTS_BANNER = """  <div class="deadline-banner" role="region" aria-label="2026 election results">
+    <span class="db-label">2026 election</span>
+    <span class="db-text">The general election was held on Tuesday, November 3, 2026. The Department of Elections reports the results as official.</span>
+    <a href="/results/2026/">Certified results</a>
+  </div>
+"""
+
+
+def banner() -> str:
+    """The dated deadline banner before certification; the static results strip after it."""
+    return RESULTS_BANNER if post_election() else _BANNER
 
 STYLE = """<style>
   :root { --accent-primary: var(--violet-400); }
@@ -190,22 +211,26 @@ NEUTRALITY = """  <p class="neutrality">
 
 
 def foot(b: dict) -> str:
+    if post_election():
+        links = '      <a href="/results/2026/">2026 certified results</a>\n      <a href="/vote/">2026 voting dates and rules</a>'
+        script = ""
+    else:
+        links = '      <a href="/vote/">How to vote in 2026</a>'
+        script = '\n<script src="/assets/election-banner.js"></script>\n'
     return f"""  </main>
 
   <footer class="site-footer">
     <div class="footer-build">CANDIDATE RECORD · 2026 GENERAL ELECTION · SOURCE: DELAWARE DEPARTMENT OF ELECTIONS · METHOD v{e(b['method_version'])}</div>
     <div class="footer-links">
       <a href="/candidates/">Who's on the Delaware ballot</a>
-      <a href="/vote/">How to vote in 2026</a>
+{links}
       <a href="/">First State Lens home</a>
     </div>
     <div>First State Lens is a FirmSide AI Civic Analytics Lab project. Nonpartisan. Every figure is sourced to a public record. We show you the data; you decide.</div>
   </footer>
 
 </div>
-
-<script src="/assets/election-banner.js"></script>
-</body>
+{script}</body>
 </html>
 """
 
@@ -228,7 +253,10 @@ def slate_table(race: dict, caption: str) -> str:
           <td data-k="Website">{web}</td>
         </tr>""")
     n = len(q)
-    count = ("One qualified candidate is listed for this office." if n == 1 else f"{n} qualified candidates are listed for this office.")
+    if post_election():
+        count = ("One qualified candidate was on the ballot for this office." if n == 1 else f"{n} qualified candidates were on the ballot for this office.")
+    else:
+        count = ("One qualified candidate is listed for this office." if n == 1 else f"{n} qualified candidates are listed for this office.")
     wd = ""
     if race.get("withdrawals"):
         items = "; ".join(f"{e(w['name'])} (withdrew {e(nice_date(w['withdrawn_on']))})" if w.get("withdrawn_on") else e(w["name"]) for w in race["withdrawals"])
@@ -254,17 +282,19 @@ def holder_block(race: dict, office_name: str) -> str:
     if "candidates" not in race:
         status = ""
     elif running:
-        status = f" {e(h['name'])} is a candidate for this office in 2026."
+        status = f" {e(h['name'])} {'was' if post_election() else 'is'} a candidate for this office in 2026."
     elif withdrew:
         when = f" on {e(nice_date(withdrew['withdrawn_on']))}" if withdrew.get("withdrawn_on") else ""
         status = f" {e(h['name'])} withdrew from this race{when}, according to the state list."
     else:
-        status = f" {e(h['name'])} does not appear on the 2026 candidate list for this office."
+        status = f" {e(h['name'])} {'did' if post_election() else 'does'} not appear on the 2026 candidate list for this office."
     if race["level"] in ("state-house", "state-senate"):
         src = f'<a href="/votes/">Voting record on First State Lens</a> (Open States)'
     else:
         src = f'<a href="{e(h["source"])}" rel="noopener">{e(h["source_label"])}</a>'
     lead = f"The current officeholder is <strong>{e(h['name'])}</strong>{party}." + status
+    if post_election() and race.get("id") in certified():
+        lead += " A new term for this office starts after the 2026 election, so the officeholder shown here can change when that term begins."
     return f"""  <section class="section" aria-labelledby="holder-title">
     <div class="section-head"><h2 class="section-title" id="holder-title">Who holds this office now</h2></div>
     <p class="fact">{lead}</p>
@@ -302,10 +332,34 @@ _cert_cache: dict | None = None
 
 
 def certified() -> dict:
+    return certified_meta().get("results", {})
+
+
+def certified_meta() -> dict:
     global _cert_cache
     if _cert_cache is None:
-        _cert_cache = json.loads(CERTIFIED.read_text(encoding="utf-8"))["results"] if CERTIFIED.exists() else {}
+        _cert_cache = json.loads(CERTIFIED.read_text(encoding="utf-8")) if CERTIFIED.exists() else {}
     return _cert_cache
+
+
+def post_election() -> bool:
+    """True once the certified 2026 results file exists: pages switch to the past tense."""
+    return bool(certified())
+
+
+def eastern(iso: str) -> str:
+    """'2026-11-10T13:49:42.721-05:00' -> 'November 10, 2026, at 1:49 p.m. Eastern'."""
+    from zoneinfo import ZoneInfo
+    d = datetime.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York"))
+    hm = d.strftime("%I:%M %p").lstrip("0").replace("AM", "a.m.").replace("PM", "p.m.")
+    return f"{d.strftime('%B')} {d.day}, {d.year}, at {hm} Eastern"
+
+
+def certified_source_line(r: dict) -> str:
+    m = certified_meta()
+    return (f'    <p class="src">Source: <a href="{e(r["source"])}" rel="noopener">Delaware Department of Elections, {r["year"]} General Election results</a>, '
+            f'contest "{e(r["contest"])}". The state marks these totals {e(r["results_type"])} (state report time {e(eastern(r["report_time"]))}). '
+            f'Retrieved by First State Lens {e(eastern(m["retrieved_at"]))}.</p>')
 
 
 def result_table(rid: str, caption: str, r: dict | None = None) -> str:
@@ -319,6 +373,12 @@ def result_table(rid: str, caption: str, r: dict | None = None) -> str:
           <td data-k="Percentage" class="num">{c['percent']:g}%</td>
         </tr>""" for c in r["candidates"])
     one = " One candidate was on that ballot for this seat." if len(r["candidates"]) == 1 else ""
+    lead = "Statewide totals"
+    if r.get("report_time"):
+        src = certified_source_line(r)
+        lead = "Totals"
+    else:
+        src = f'''    <p class="src">Source: <a href="{e(r['source'])}" rel="noopener">Delaware Department of Elections, {r['year']} General Election Report (official results)</a>, contest "{e(r['contest'])}".</p>'''
     return f"""    <table class="slate">
       <caption class="sr-only">{e(caption)}</caption>
       <thead><tr><th scope="col">Candidate, as listed</th><th scope="col">Party</th><th scope="col">Total votes</th><th scope="col">Percentage</th></tr></thead>
@@ -326,8 +386,8 @@ def result_table(rid: str, caption: str, r: dict | None = None) -> str:
 {rows}
       </tbody>
     </table>
-    <p class="fact">Statewide totals for the {r['year']} general election, in the state's order and spelling. Votes counted for all candidates: {r['total_votes']:,}.{one}</p>
-    <p class="src">Source: <a href="{e(r['source'])}" rel="noopener">Delaware Department of Elections, {r['year']} General Election Report (official results)</a>, contest "{e(r['contest'])}".</p>"""
+    <p class="fact">{lead} for the {r['year']} general election, in the state's order and spelling. Votes counted for all candidates: {r['total_votes']:,}.{one}</p>
+{src}"""
 
 
 def last_result_block(race: dict, holder_note: bool = True) -> str:
@@ -335,10 +395,14 @@ def last_result_block(race: dict, holder_note: bool = True) -> str:
     if not r:
         return ""
     tail = " See who holds the office now below." if holder_note and race.get("current_holder") else ""
+    if race["id"] in certified():
+        label, text = "Previous general election for this seat", "This was the general election for this seat before 2026."
+    else:
+        label, text = "Last general election for this seat", "This is the most recent general election for this seat. The officeholder can change between general elections, for example after a resignation and a special election."
     return f"""  <section class="section" aria-labelledby="result-title">
-    <div class="section-head"><h2 class="section-title" id="result-title">Last general election for this seat: {r['year']}</h2></div>
+    <div class="section-head"><h2 class="section-title" id="result-title">{label}: {r['year']}</h2></div>
 {result_table(race['id'], f"{r['year']} general election result, {race['display']}")}
-    <p class="fact">This is the most recent general election for this seat. The officeholder can change between general elections, for example after a resignation and a special election.{tail}</p>
+    <p class="fact">{text}{tail}</p>
   </section>
 
 """
@@ -389,6 +453,7 @@ def results_page(b: dict) -> str:
     <p class="title-sub">{e(desc)}</p>
   </div>
 
+  <p class="fact">Delaware held its general election on Tuesday, November 3, 2026. The Department of Elections publishes the results on its <a href="{e(certified_meta()["source_page"])}" rel="noopener">2026 General Election results page</a> and marks them {e(certified_meta()["results_type"])}, with a state report time of {e(eastern(certified_meta()["report_time"]))}. First State Lens copied every contest from the state's results file on {e(eastern(certified_meta()["retrieved_at"]))}. All {certified_meta()["precincts_reported"]} precincts are reported.</p>
   <p class="neutrality"><strong>How to read this.</strong> Each table copies the Department of Elections' certified statewide totals for one contest: the candidates as the state lists them, their party, total votes and the state's percentage. We add no winner labels, margins or rankings. The Department of Elections is the authority; if this page and the state differ, the state is right and we fix this page.</p>
   <section class="section">
 {chr(10).join(parts)}
@@ -400,7 +465,8 @@ def county_result(race: dict) -> str:
     r = results().get(race["id"])
     if not r:
         return ""
-    return f"""    <h3 class="sub-h3">Last general election for this office: {r['year']}</h3>
+    label = "Previous general election for this office" if race["id"] in certified() else "Last general election for this office"
+    return f"""    <h3 class="sub-h3">{label}: {r['year']}</h3>
 {result_table(race['id'], f"{r['year']} general election result, {race['display']}")}
 """
 
@@ -517,7 +583,7 @@ def race_page(b: dict, race: dict, title: str, h1: str, desc: str, crumbs, pager
     <p class="title-sub">{e(desc)}</p>
   </div>
 
-{BANNER}
+{banner()}
 {NEUTRALITY}
 {certified_block(race)}  <section class="section" aria-labelledby="slate-title">
     <div class="section-head"><h2 class="section-title" id="slate-title">Candidates on the November 3, 2026 ballot</h2></div>
@@ -531,20 +597,21 @@ def race_page(b: dict, race: dict, title: str, h1: str, desc: str, crumbs, pager
 
 def off_ballot_page(b: dict, r: dict, pager: str) -> str:
     n = r["district"]
+    was = "was" if post_election() else "is"
     title = f"Delaware State Senate District {n}: not on the 2026 ballot"
-    desc = f"Delaware State Senate District {n} is not on the November 3, 2026 general election ballot. It was on the 2024 ballot; its next regular election is in 2028."
+    desc = f"Delaware State Senate District {n} {was} not on the November 3, 2026 general election ballot. It was on the 2024 ballot; its next regular election is in 2028."
     crumbs = [("Home", "/"), ("Who's on the ballot", "/candidates/"), ("State Senate", "/candidates/#state-senate"), (f"District {n}", r["path"])]
     h = holder_block({**r, "level": "state-senate"}, r["display"])
     return (head(title, desc, r["path"], crumbs) + f"""  <div class="title-block">
     <span class="title-eyebrow">2026 General Election · Delaware</span>
-    <h1 class="title-h1">State Senate District <span class="highlight">{n}</span> is not on the 2026 ballot</h1>
+    <h1 class="title-h1">State Senate District <span class="highlight">{n}</span> {was} not on the 2026 ballot</h1>
     <p class="title-sub">{e(desc)}</p>
   </div>
 
-{BANNER}
+{banner()}
   <section class="section" aria-labelledby="cycle-title">
-    <div class="section-head"><h2 class="section-title" id="cycle-title">Why there is no race here this year</h2></div>
-    <div class="note">This seat is not on the 2026 general election ballot. It was on the <a href="{e(r['last_election_source'])}">2024 general election ballot</a>, and its next regular election is in 2028. Delaware elects its 21 state senators in staggered groups, so about half the Senate is on the ballot in a given general election.</div>
+    <div class="section-head"><h2 class="section-title" id="cycle-title">{"Why there was no race here in 2026" if post_election() else "Why there is no race here this year"}</h2></div>
+    <div class="note">This seat {was} not on the 2026 general election ballot. It was on the <a href="{e(r['last_election_source'])}">2024 general election ballot</a>, and its next regular election is in 2028. Delaware elects its 21 state senators in staggered groups, so about half the Senate is on the ballot in a given general election.</div>
     <p class="src">Source: <a href="{STATE_LIST}">2026 candidate list</a> (District {n} not listed) and <a href="{e(r['last_election_source'])}">2024 candidate list</a> (District {n} listed), Delaware Department of Elections.</p>
   </section>
 
@@ -554,9 +621,15 @@ def off_ballot_page(b: dict, r: dict, pager: str) -> str:
 
 def county_page(b: dict, county: str, slug: str, races: list[dict]) -> str:
     path = f"/candidates/{slug}/"
-    title = f"Who is running for {county} County offices in 2026"
     names = ", ".join(r["display"].replace(f"{county} County ", "") for r in races)
-    desc = f"Every candidate for {county} County offices on Delaware's November 3, 2026 general election ballot: {names}."
+    if post_election():
+        title = f"Who ran for {county} County offices in 2026, with certified results"
+        desc = f"Every candidate for {county} County offices on Delaware's November 3, 2026 general election ballot, with the certified result for each office: {names}."
+        h1 = f"Who ran for <span class=\"highlight\">{e(county)} County</span> offices"
+    else:
+        title = f"Who is running for {county} County offices in 2026"
+        desc = f"Every candidate for {county} County offices on Delaware's November 3, 2026 general election ballot: {names}."
+        h1 = f"Who's running for <span class=\"highlight\">{e(county)} County</span> offices"
     crumbs = [("Home", "/"), ("Who's on the ballot", "/candidates/"), (f"{county} County", path)]
     sections = []
     for r in races:
@@ -568,11 +641,11 @@ def county_page(b: dict, county: str, slug: str, races: list[dict]) -> str:
 """)
     return (head(title, desc, path, crumbs) + f"""  <div class="title-block">
     <span class="title-eyebrow">2026 General Election · {e(county)} County</span>
-    <h1 class="title-h1">Who's running for <span class="highlight">{e(county)} County</span> offices</h1>
+    <h1 class="title-h1">{h1}</h1>
     <p class="title-sub">{e(desc)}</p>
   </div>
 
-{BANNER}
+{banner()}
 {NEUTRALITY}
 {''.join(sections)}  <p class="src">Source: <a href="{STATE_LIST}">Delaware Department of Elections, Filed Candidates by Office</a>, checked against {e(sentence(stamp_text(b)))}</p>
 {find_district_block()}  <nav class="pager" aria-label="More races"><a href="/candidates/">Every race on the 2026 ballot</a></nav>
@@ -590,11 +663,12 @@ def pager_links(prefix: str, n: int, lo: int, hi: int, label: str) -> str:
 
 def index_block(b: dict) -> str:
     by = {r["id"]: r for r in b["races"]}
+    status = "Candidates and result" if post_election() else "Candidate list"
 
     def card(rid: str, label: str, href: str) -> str:
         r = by[rid]
         n = r["qualified_count"]
-        return f'      <a class="race live" href="{href}"><div class="race-office">{e(label)}</div><div class="race-desc">{n} qualified candidate{"s" if n != 1 else ""}</div><span class="race-status">● Candidate list</span></a>'
+        return f'      <a class="race live" href="{href}"><div class="race-office">{e(label)}</div><div class="race-desc">{n} qualified candidate{"s" if n != 1 else ""}</div><span class="race-status">● {status}</span></a>'
 
     fed = [card("us-senate", "U.S. Senate", "/candidates/us-senate/"),
            card("us-house", "U.S. House, At-Large", "/candidates/us-house/"),
@@ -609,14 +683,20 @@ def index_block(b: dict) -> str:
     cty = []
     for county, slug in COUNTIES:
         rs = [r for r in b["races"] if r["level"] == "county" and r["county"] == county]
-        cty.append(f'      <a class="race live" href="/candidates/{slug}/"><div class="race-office">{e(county)} County</div><div class="race-desc">{len(rs)} race{"s" if len(rs) != 1 else ""} on the ballot</div><span class="race-status">● Candidate list</span></a>')
+        cty.append(f'      <a class="race live" href="/candidates/{slug}/"><div class="race-office">{e(county)} County</div><div class="race-desc">{len(rs)} race{"s" if len(rs) != 1 else ""} on the ballot</div><span class="race-status">● {status}</span></a>')
     c = b["counts"]
+    results_line = ""
+    if post_election():
+        m = certified_meta()
+        results_line = (f'\n    <p class="fact"><strong>The election was held on November 3, 2026.</strong> Each race page below now shows its certified result. '
+                        f'<a href="/results/2026/">See every certified 2026 result on one page</a>, copied from the Department of Elections '
+                        f'(marked {e(m["results_type"])}, state report time {e(eastern(m["report_time"]))}).</p>')
     return f"""<!-- BALLOT:START (generated by etl/pages/candidate_pages.py; edits here are overwritten) -->
   <section class="section" aria-labelledby="races-title">
     <div class="section-head">
       <h2 class="section-title" id="races-title">Every race on the 2026 ballot</h2>
       <span class="section-meta">{c['qualified']} QUALIFIED CANDIDATES · {c['races']} RACES</span>
-    </div>
+    </div>{results_line}
     <p class="fact">From {e(sentence(stamp_text(b)))} Not sure which districts you live in? Check <a href="{IVOTE}">ivote.de.gov</a> or the state's <a href="{STATE_MAPS}">district maps</a>.</p>
     <h3 class="sub-h" id="federal">Federal and statewide</h3>
     <div class="race-grid">
@@ -688,6 +768,17 @@ def write_if_changed(path: Path, text: str) -> bool:
     return True
 
 
+def district_copy(chamber: str, n: int) -> tuple[str, str, str]:
+    """Title, description and h1 for a State Senate or State House district page."""
+    if post_election():
+        return (f"Who ran for Delaware {chamber} District {n} in 2026, and the certified result",
+                f"Every qualified candidate for Delaware {chamber} District {n} on the November 3, 2026 general election ballot and the certified result, from the Department of Elections: party, filing date, campaign website and votes.",
+                f"Who ran for {chamber} District <span class=\"highlight\">{n}</span>")
+    return (f"Who is running for Delaware {chamber} District {n} in 2026",
+            f"Every qualified candidate for Delaware {chamber} District {n} on the November 3, 2026 general election ballot, from the Department of Elections list: party, filing date and campaign website.",
+            f"Who's running for {chamber} District <span class=\"highlight\">{n}</span>")
+
+
 def build_all(b: dict) -> dict:
     pages: dict[str, str] = {}
     by = {r["id"]: r for r in b["races"]}
@@ -702,22 +793,24 @@ def build_all(b: dict) -> dict:
         short, title = statewide_titles[rid]
         desc = f"Every qualified candidate for Delaware {short} on the November 3, 2026 general election ballot, from the Department of Elections list: party, filing date and campaign website."
         h1 = f"Who's running for Delaware <span class=\"highlight\">{e(short)}</span>"
+        if post_election():
+            title = title.replace("Who is running for", "Who ran for") + ", and the certified result"
+            desc = f"Every qualified candidate for Delaware {short} on the November 3, 2026 general election ballot and the certified result, from the Department of Elections: party, filing date, campaign website and votes."
+            h1 = f"Who ran for Delaware <span class=\"highlight\">{e(short)}</span>"
         crumbs = [("Home", "/"), ("Who's on the ballot", "/candidates/"), (short, r["path"])]
         pages[r["path"]] = race_page(b, r, title, h1, desc, crumbs)
     for r in (x for x in b["races"] if x["level"] == "state-senate"):
         n = r["district"]
-        title = f"Who is running for Delaware State Senate District {n} in 2026"
-        desc = f"Every qualified candidate for Delaware State Senate District {n} on the November 3, 2026 general election ballot, from the Department of Elections list: party, filing date and campaign website."
+        title, desc, h1 = district_copy("State Senate", n)
         crumbs = [("Home", "/"), ("Who's on the ballot", "/candidates/"), ("State Senate", "/candidates/#state-senate"), (f"District {n}", r["path"])]
-        pages[r["path"]] = race_page(b, r, title, f"Who's running for State Senate District <span class=\"highlight\">{n}</span>", desc, crumbs, pager_links("/candidates/state-senate/", n, 1, 21, "Senate"))
+        pages[r["path"]] = race_page(b, r, title, h1, desc, crumbs, pager_links("/candidates/state-senate/", n, 1, 21, "Senate"))
     for r in b["senate_not_on_2026_ballot"]:
         pages[r["path"]] = off_ballot_page(b, r, pager_links("/candidates/state-senate/", r["district"], 1, 21, "Senate"))
     for r in (x for x in b["races"] if x["level"] == "state-house"):
         n = r["district"]
-        title = f"Who is running for Delaware State House District {n} in 2026"
-        desc = f"Every qualified candidate for Delaware State House District {n} on the November 3, 2026 general election ballot, from the Department of Elections list: party, filing date and campaign website."
+        title, desc, h1 = district_copy("State House", n)
         crumbs = [("Home", "/"), ("Who's on the ballot", "/candidates/"), ("State House", "/candidates/#state-house"), (f"District {n}", r["path"])]
-        pages[r["path"]] = race_page(b, r, title, f"Who's running for State House District <span class=\"highlight\">{n}</span>", desc, crumbs, pager_links("/candidates/state-house/", n, 1, 41, "House"))
+        pages[r["path"]] = race_page(b, r, title, h1, desc, crumbs, pager_links("/candidates/state-house/", n, 1, 41, "House"))
     for county, slug in COUNTIES:
         rs = [r for r in b["races"] if r["level"] == "county" and r["county"] == county]
         if not rs:
