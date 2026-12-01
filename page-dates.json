@@ -1,23 +1,23 @@
 {
   "/": {
-    "date": "2026-11-08",
-    "hash": "7b5ac865869cfe5454aed31f998de2c89ffc3a7d2720c56832964be76cb9cbfb"
+    "date": "2026-12-01",
+    "hash": "db295d0c9a91ccc3e42db50b4887b2577cb19fd12435cb569ed6d629f36f6de9"
   },
   "/bill-tracker/": {
     "date": "2026-11-03",
     "hash": "b71c3299f639318fe03500b1b202ec6f773a7c51c3ab9a4abf88deacdaa9624c"
   },
   "/campaign-finance/": {
-    "date": "2026-11-30",
-    "hash": "c713f93ba36461ff4e106b7b63c52660e288831099a9ea1fb164bf8081211281"
+    "date": "2026-12-01",
+    "hash": "b3878200d115a3c348a07f350466cad47fe9b906f9fe473fb176edcda894104b"
   },
   "/candidates/": {
-    "date": "2026-10-31",
-    "hash": "981531110d76e1e97c0c6a82c65ac6f828381c2205c605c62801960d5e041021"
+    "date": "2026-12-01",
+    "hash": "6bcf2249b6b4d732b07010887cda7a12ecc8c9116d665a43bd90b3a0a2caab5d"
   },
   "/candidates/us-house/": {
-    "date": "2026-10-14",
-    "hash": "3f8df301baaa2351da452a8d0b6af3dcb19582b1fc0e1644e0cbd6a3b40365d9"
+    "date": "2026-12-01",
+    "hash": "6349c8683f5313611f3233bfbac77e048e67a33e353d53adfc6ac0a8a24a82e3"
   },
   "/childcare/": {
     "date": "2026-11-30",
@@ -60,8 +60,8 @@
     "hash": "e509f10f7267211e0f172f7671fcae057fb43d7eb01b31f2d48ee0430500d007"
   },
   "/vote/": {
-    "date": "2026-10-05",
-    "hash": "9bf2a11a2abd03681b30c7836a24c35075115edee47fb52a2b0795803c76f786"
+    "date": "2026-12-01",
+    "hash": "c7d4fbeb5a754e8f6f93b4e661211ef08dc9d0b6193f8484699374b6842ecb3d"
   },
   "/votes/": {
     "date": "2026-11-02",
