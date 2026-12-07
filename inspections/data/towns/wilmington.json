@@ -879,6 +879,62 @@
    "id": "ba63f7f5be",
    "inspections": [
     {
+     "date": "2026-11-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
+    {
      "date": "2025-08-21",
      "type": "Follow-up",
      "violations": []
@@ -974,32 +1030,7 @@
     {
      "date": "2026-11-24",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "2-103.11",
-       "description": "Person-In-Charge-Duties"
-      },
-      {
-       "code": "3-302.12",
-       "description": "Food Storage Containers Identified with Common Name of Food"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "4-204.112",
-       "description": "Temperature Measuring Devices-Functionality"
-      },
-      {
-       "code": "4-903.11",
-       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
-      },
-      {
-       "code": "5-202.12",
-       "description": "Handwashing Sinks, Installation"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-11-10",
@@ -1176,26 +1207,6 @@
    "mobile": false,
    "name": "Abessinio Stadium Concessions",
    "zip": "19802"
-  },
-  {
-   "address": "310 Kiamensi Road",
-   "city": "Wilmington",
-   "id": "24551f519c",
-   "inspections": [
-    {
-     "date": "2024-11-20",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Absalom Jones Senior Center",
-   "zip": "19804"
   },
   {
    "address": "1401 N Dupont St",
@@ -1403,24 +1414,6 @@
       {
        "code": "5-205.15",
        "description": "System Maintained in Good Repair"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-19",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "3-701.11",
-       "description": "Discarding or Reconditioning Unsafe, Adulterated, or Contaminated Food"
-      },
-      {
-       "code": "4-903.11",
-       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
       }
      ]
     }
@@ -2381,20 +2374,6 @@
        "description": "Toilet Room Receptacle, Covered"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "7-101.11",
-       "description": "Identifying Information, Prominence-Original Containers"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -2827,6 +2806,72 @@
    "id": "95aa7b8145",
    "inspections": [
     {
+     "date": "2026-11-20",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-501.11",
+       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-201.11",
+       "description": "Compliance with Food Law"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "6-501.11",
+       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-02",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-402.11",
+       "description": "Effectiveness-Hair Restraints"
+      },
+      {
+       "code": "3-201.11",
+       "description": "Compliance with Food Law"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "4-904.11",
+       "description": "Kitchenware and Tableware-Preventing Contamination"
+      },
+      {
+       "code": "6-501.11",
+       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
+      },
+      {
+       "code": "6-501.16",
+       "description": "Drying Mops"
+      },
+      {
+       "code": "8-301.11",
+       "description": "Prerequisite for Operation"
+      }
+     ]
+    },
+    {
      "date": "2026-03-04",
      "type": "Routine",
      "violations": [
@@ -2888,6 +2933,39 @@
    "mobile": false,
    "name": "Auntie Annes Inc (Closed)",
    "zip": "19803"
+  },
+  {
+   "address": "3214 Kirkwood Hwy",
+   "city": "Wilmington",
+   "id": "f74c04b2f3",
+   "inspections": [
+    {
+     "date": "2026-11-20",
+     "type": "Routine",
+     "violations": []
+    },
+    {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Auntie Annes Pretzels",
+   "zip": "19808"
   },
   {
    "address": "707 S Union St Suite A",
@@ -3034,7 +3112,7 @@
   {
    "address": "4723 B Kirkwood Hwy",
    "city": "Wilmington",
-   "id": "2f6c42c7fd",
+   "id": "57e158b325",
    "inspections": [
     {
      "date": "2026-07-10",
@@ -3075,42 +3153,10 @@
        "description": "System Maintained in Good Repair"
       }
      ]
-    },
-    {
-     "date": "2024-11-25",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "6-202.15",
-       "description": "Outer Openings, Protected"
-      },
-      {
-       "code": "6-501.11",
-       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-21",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "6-202.15",
-       "description": "Outer Openings, Protected"
-      },
-      {
-       "code": "6-501.11",
-       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
-      }
-     ]
     }
    ],
    "mobile": false,
-   "name": "Bachetti Bros",
+   "name": "Bachetti Bros (FE)",
    "zip": "19808"
   },
   {
@@ -3216,22 +3262,6 @@
       {
        "code": "3-304.12",
        "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-501.111",
-       "description": "Controlling Pests"
-      },
-      {
-       "code": "8-301.11",
-       "description": "Prerequisite for Operation"
       }
      ]
     },
@@ -4140,34 +4170,6 @@
        "description": "Toilet Room Receptacle, Covered"
       }
      ]
-    },
-    {
-     "date": "2024-11-25",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -4179,6 +4181,28 @@
    "city": "Wilmington",
    "id": "2621dd8f7b",
    "inspections": [
+    {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      },
+      {
+       "code": "8-301.11",
+       "description": "Prerequisite for Operation"
+      },
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
     {
      "date": "2026-04-14",
      "type": "Routine",
@@ -6798,6 +6822,50 @@
    "id": "3199e61b7a",
    "inspections": [
     {
+     "date": "2026-12-02",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "5-205.15",
+       "description": "System Maintained in Good Repair"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "5-205.15",
+       "description": "System Maintained in Good Repair"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      }
+     ]
+    },
+    {
      "date": "2025-04-03",
      "type": "Routine",
      "violations": [
@@ -7493,7 +7561,7 @@
   {
    "address": "418 Newport Gap Pike",
    "city": "Wilmington",
-   "id": "7ca8641e35",
+   "id": "3b381c7eb0",
    "inspections": [
     {
      "date": "2026-08-14",
@@ -7581,7 +7649,7 @@
     }
    ],
    "mobile": false,
-   "name": "Carniceria Camargo Inc (CLOSED)",
+   "name": "Carniceria Camargo Inc (FE) (CLOSED)",
    "zip": "19804"
   },
   {
@@ -8280,6 +8348,26 @@
    "mobile": false,
    "name": "Chick N Slice LLC",
    "zip": "19805"
+  },
+  {
+   "address": "3260 Kirkwood Highway",
+   "city": "Wilmington",
+   "id": "2e7f00ae82",
+   "inspections": [
+    {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Chick-fil-A",
+   "zip": "19808"
   },
   {
    "address": "4737 Concord Pike Ste 760",
@@ -9122,20 +9210,6 @@
        "description": "Temperature Measuring Devices-Functionality"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "6-202.15",
-       "description": "Outer Openings, Protected"
-      },
-      {
-       "code": "6-501.111",
-       "description": "Controlling Pests"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -9311,6 +9385,30 @@
    "mobile": false,
    "name": "Chuck E Cheese - CEC Entertainment LLC - #954",
    "zip": "19810"
+  },
+  {
+   "address": "4500 New Linden Hill Road",
+   "city": "Wilmington",
+   "id": "3c76cf86c3",
+   "inspections": [
+    {
+     "date": "2026-11-20",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Chuck Lager Americas Tavern",
+   "zip": "19808"
   },
   {
    "address": "3218 Kirkwood Hwy",
@@ -10033,7 +10131,7 @@
   {
    "address": "2216 Pennsylvania Avenue",
    "city": "Wilmington",
-   "id": "80309b697b",
+   "id": "2900df0c12",
    "inspections": [
     {
      "date": "2026-09-04",
@@ -10111,7 +10209,7 @@
     }
    ],
    "mobile": false,
-   "name": "Columbus Inn - Columbus Inn Managment Inc",
+   "name": "Columbus Inn - Columbus Inn Managment Inc (FE)",
    "zip": "19806"
   },
   {
@@ -11029,6 +11127,24 @@
    "id": "cb7a22d593",
    "inspections": [
     {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      },
+      {
+       "code": "5-205.15",
+       "description": "System Maintained in Good Repair"
+      }
+     ]
+    },
+    {
      "date": "2025-06-17",
      "type": "Routine",
      "violations": [
@@ -11595,6 +11711,50 @@
    "city": "Wilmington",
    "id": "65f594e259",
    "inspections": [
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "6-201.11",
+       "description": "Floors, Walls and Ceilings-Cleanability"
+      },
+      {
+       "code": "6-501.16",
+       "description": "Drying Mops"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "6-201.11",
+       "description": "Floors, Walls and Ceilings-Cleanability"
+      },
+      {
+       "code": "6-501.16",
+       "description": "Drying Mops"
+      }
+     ]
+    },
     {
      "date": "2025-04-15",
      "type": "Follow-up",
@@ -12359,40 +12519,7 @@
     {
      "date": "2026-11-18",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "2-103.11",
-       "description": "Person-In-Charge-Duties"
-      },
-      {
-       "code": "3-302.12",
-       "description": "Food Storage Containers Identified with Common Name of Food"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-204.112",
-       "description": "Temperature Measuring Devices-Functionality"
-      },
-      {
-       "code": "5-501.17",
-       "description": "Toilet Room Receptacle, Covered"
-      },
-      {
-       "code": "8-301.11",
-       "description": "Prerequisite for Operation"
-      },
-      {
-       "code": "8-304.11",
-       "description": "Responsibilities of the Permit Holder"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-11-04",
@@ -12922,14 +13049,6 @@
       {
        "code": "2-103.11",
        "description": "Person-In-Charge-Duties"
-      },
-      {
-       "code": "3-302.12",
-       "description": "Food Storage Containers Identified with Common Name of Food"
-      },
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
       }
      ]
     },
@@ -12981,7 +13100,7 @@
   {
    "address": "201 North Dupont Road",
    "city": "Wilmington",
-   "id": "44b370de43",
+   "id": "b6b61b1bdf",
    "inspections": [
     {
      "date": "2025-08-18",
@@ -13038,60 +13157,10 @@
        "description": "Drying Mops"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      },
-      {
-       "code": "6-201.11",
-       "description": "Floors, Walls and Ceilings-Cleanability"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      },
-      {
-       "code": "6-501.114",
-       "description": "Maintaining Premises, Unnecessary Items and Litter"
-      },
-      {
-       "code": "6-501.16",
-       "description": "Drying Mops"
-      },
-      {
-       "code": "7-202.12",
-       "description": "Conditions of Use"
-      }
-     ]
     }
    ],
    "mobile": false,
-   "name": "Dona Maco Restaurant LLC",
+   "name": "Dona Maco Restaurant LLC (Closed)",
    "zip": "19804"
   },
   {
@@ -13401,6 +13470,16 @@
    "id": "464773cc1a",
    "inspections": [
     {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      }
+     ]
+    },
+    {
      "date": "2026-03-16",
      "type": "Routine",
      "violations": []
@@ -13666,26 +13745,6 @@
    "zip": "19801"
   },
   {
-   "address": "Tally Ho Shopping Center/3448 Naama",
-   "city": "Wilmington",
-   "id": "6d9e5fd003",
-   "inspections": [
-    {
-     "date": "2026-01-14",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Dunkin",
-   "zip": "19810"
-  },
-  {
    "address": "301 Maryland Ave",
    "city": "Wilmington",
    "id": "3b9eb151fb",
@@ -13886,7 +13945,7 @@
   {
    "address": "701 Philadelphia Pike",
    "city": "Wilmington",
-   "id": "b7bd17f85a",
+   "id": "ecf6c4d164",
    "inspections": [
     {
      "date": "2026-01-14",
@@ -13900,8 +13959,56 @@
     }
    ],
    "mobile": false,
-   "name": "Dunkin Donuts",
+   "name": "Dunkin - Shreeji Donuts Inc - #PC 300501",
    "zip": "19809"
+  },
+  {
+   "address": "Tally Ho Shopping Center/3448 Naama",
+   "city": "Wilmington",
+   "id": "d14ce643bb",
+   "inspections": [
+    {
+     "date": "2026-01-14",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Dunkin - Shreeji Donuts Inc - #PC 357707",
+   "zip": "19810"
+  },
+  {
+   "address": "800 West 4th Street",
+   "city": "Wilmington",
+   "id": "a55e66550b",
+   "inspections": [
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Dunkin -800 West 4th St",
+   "zip": "19803"
   },
   {
    "address": "3804 Kirkwood Highway",
@@ -15071,28 +15178,7 @@
     {
      "date": "2026-11-23",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "2-103.11",
-       "description": "Person-In-Charge-Duties"
-      },
-      {
-       "code": "2-501.11",
-       "description": "Clean-up of Vomiting and Diarrheal Events"
-      },
-      {
-       "code": "4-204.112",
-       "description": "Temperature Measuring Devices-Functionality"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-11-09",
@@ -15271,33 +15357,9 @@
    "id": "dc24c23128",
    "inspections": [
     {
-     "date": "2026-11-16",
+     "date": "2026-11-18",
      "type": "Routine",
      "violations": [
-      {
-       "code": "3-302.12",
-       "description": "Food Storage Containers Identified with Common Name of Food"
-      },
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "3-501.11",
-       "description": "Frozen Food"
-      },
-      {
-       "code": "3-501.18",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Disposition"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-904.11",
-       "description": "Kitchenware and Tableware-Preventing Contamination"
-      },
       {
        "code": "6-501.12",
        "description": "Cleaning, Frequency and Restrictions"
@@ -15872,36 +15934,12 @@
    "id": "7523fdabbe",
    "inspections": [
     {
-     "date": "2026-11-14",
+     "date": "2026-11-17",
      "type": "Routine",
      "violations": [
       {
        "code": "2-102.12",
        "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "4-302.12",
-       "description": "Food Temperature Measuring Devices"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-501.111",
-       "description": "Controlling Pests"
-      },
-      {
-       "code": "8-304.11",
-       "description": "Responsibilities of the Permit Holder"
       }
      ]
     },
@@ -19735,7 +19773,7 @@
   {
    "address": "4553 Linden Hill Rd",
    "city": "Wilmington",
-   "id": "1acdc7c1c5",
+   "id": "09713353c5",
    "inspections": [
     {
      "date": "2025-04-11",
@@ -19774,7 +19812,45 @@
     }
    ],
    "mobile": false,
-   "name": "Great Wall",
+   "name": "Great Wall (Closed)",
+   "zip": "19808"
+  },
+  {
+   "address": "4553 New Linden Hill Road",
+   "city": "Wilmington",
+   "id": "a1e42269b2",
+   "inspections": [
+    {
+     "date": "2026-12-02",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Great Wall CK Inc (FE)",
    "zip": "19808"
   },
   {
@@ -19889,7 +19965,7 @@
   {
    "address": "201 Owls Nest Rd",
    "city": "Wilmington",
-   "id": "f406b5c644",
+   "id": "1aecb56b67",
    "inspections": [
     {
      "date": "2025-07-01",
@@ -19907,33 +19983,13 @@
     }
    ],
    "mobile": false,
-   "name": "Greenville Cc Food Stand",
+   "name": "Greenville CC Food Stand - Greenville Country Club",
    "zip": "19807"
   },
   {
    "address": "201 Owls Nest Rd",
    "city": "Wilmington",
-   "id": "2f2b115721",
-   "inspections": [
-    {
-     "date": "2026-07-23",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Greenville Country Club Paddle Hut",
-   "zip": "19807"
-  },
-  {
-   "address": "201 Owls Nest Rd",
-   "city": "Wilmington",
-   "id": "ac006a07c6",
+   "id": "fdc70b907d",
    "inspections": [
     {
      "date": "2026-04-09",
@@ -20007,7 +20063,27 @@
     }
    ],
    "mobile": false,
-   "name": "Greenville Ctry Club Main Ktchn",
+   "name": "Greenville Country Club Main Ktchn - Greenville Co",
+   "zip": "19807"
+  },
+  {
+   "address": "201 Owls Nest Rd",
+   "city": "Wilmington",
+   "id": "bcdb22186a",
+   "inspections": [
+    {
+     "date": "2026-07-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Greenville Country Club Paddle Hut - Greenville Co",
    "zip": "19807"
   },
   {
@@ -21946,60 +22022,6 @@
      "date": "2024-12-09",
      "type": "Follow-up",
      "violations": []
-    },
-    {
-     "date": "2024-11-25",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-103.11",
-       "description": "Person-In-Charge-Duties"
-      },
-      {
-       "code": "2-301.14",
-       "description": "When to Wash"
-      },
-      {
-       "code": "2-501.11",
-       "description": "Clean-up of Vomiting and Diarrheal Events"
-      },
-      {
-       "code": "3-302.12",
-       "description": "Food Storage Containers Identified with Common Name of Food"
-      },
-      {
-       "code": "3-304.11",
-       "description": "Food Contact with Equipment, Utensils, and Linens"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "3-501.19",
-       "description": "Time as a Public Health Control"
-      },
-      {
-       "code": "4-204.112",
-       "description": "Temperature Measuring Devices-Functionality"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      },
-      {
-       "code": "4-602.12",
-       "description": "Cooking and Baking Equipment"
-      },
-      {
-       "code": "4-602.13",
-       "description": "Nonfood Contact Surfaces"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -22044,6 +22066,16 @@
    "city": "Wilmington",
    "id": "503fe8640e",
    "inspections": [
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      }
+     ]
+    },
     {
      "date": "2026-03-26",
      "type": "Routine",
@@ -22438,6 +22470,86 @@
    "city": "Wilmington",
    "id": "b970a97506",
    "inspections": [
+    {
+     "date": "2026-11-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "5-202.12",
+       "description": "Handwashing Sinks, Installation"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      },
+      {
+       "code": "6-501.16",
+       "description": "Drying Mops"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "5-202.12",
+       "description": "Handwashing Sinks, Installation"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      },
+      {
+       "code": "6-501.16",
+       "description": "Drying Mops"
+      }
+     ]
+    },
     {
      "date": "2025-09-17",
      "type": "Follow-up",
@@ -23309,6 +23421,24 @@
    "id": "f6c5043491",
    "inspections": [
     {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "2-402.11",
+       "description": "Effectiveness-Hair Restraints"
+      },
+      {
+       "code": "3-305.14",
+       "description": "Food Preparation"
+      }
+     ]
+    },
+    {
      "date": "2026-09-29",
      "type": "Complaint",
      "violations": []
@@ -24132,32 +24262,7 @@
     {
      "date": "2026-11-23",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "5-501.17",
-       "description": "Toilet Room Receptacle, Covered"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "8-301.11",
-       "description": "Prerequisite for Operation"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-11-12",
@@ -25930,9 +26035,48 @@
    "id": "1c27193e6c",
    "inspections": [
     {
-     "date": "2024-11-20",
-     "type": "Follow-up",
-     "violations": []
+     "date": "2026-12-01",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "5-501.17",
+       "description": "Toilet Room Receptacle, Covered"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "5-501.17",
+       "description": "Toilet Room Receptacle, Covered"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      }
+     ]
     }
    ],
    "mobile": false,
@@ -26494,32 +26638,7 @@
     {
      "date": "2026-11-16",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "2-103.11",
-       "description": "Person-In-Charge-Duties"
-      },
-      {
-       "code": "3-302.12",
-       "description": "Food Storage Containers Identified with Common Name of Food"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "3-602.11",
-       "description": "Food Labels"
-      },
-      {
-       "code": "6-201.11",
-       "description": "Floors, Walls and Ceilings-Cleanability"
-      },
-      {
-       "code": "6-501.111",
-       "description": "Controlling Pests"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-11-06",
@@ -27136,6 +27255,28 @@
    "city": "Wilmington",
    "id": "8757e4a8e3",
    "inspections": [
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      }
+     ]
+    },
     {
      "date": "2026-10-07",
      "type": "Routine",
@@ -30616,46 +30757,6 @@
    "zip": "19808"
   },
   {
-   "address": "5311 Brandywine Parkway",
-   "city": "Wilmington",
-   "id": "33e8c18d27",
-   "inspections": [
-    {
-     "date": "2024-11-22",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      },
-      {
-       "code": "5-501.16",
-       "description": "Storage Areas, Rooms and Receptacles, Capacity and Availability"
-      },
-      {
-       "code": "6-501.114",
-       "description": "Maintaining Premises, Unnecessary Items and Litter"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      },
-      {
-       "code": "6-501.16",
-       "description": "Drying Mops"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Moes Southwest Grill #520-001 (Closed)",
-   "zip": "19803"
-  },
-  {
    "address": "4717 Kirkwood Hwy",
    "city": "Wilmington",
    "id": "f24f5f8e25",
@@ -30826,7 +30927,7 @@
   {
    "address": null,
    "city": "Wilmington",
-   "id": "e38894af9a",
+   "id": "a58756a68c",
    "inspections": [
     {
      "date": "2025-03-18",
@@ -30844,7 +30945,7 @@
     }
    ],
    "mobile": true,
-   "name": "Mr Churros (MOB)",
+   "name": "Mr Churros (MOB) (Closed)",
    "zip": null
   },
   {
@@ -31917,6 +32018,36 @@
    "mobile": false,
    "name": "NOODLE BAR - Delaware Racing Association",
    "zip": "19804"
+  },
+  {
+   "address": "3905 N Market Street",
+   "city": "Wilmington",
+   "id": "fabf8bd00b",
+   "inspections": [
+    {
+     "date": "2026-11-27",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "North Wilmington Library Campus Hub - Teaching Pa",
+   "zip": "19801"
   },
   {
    "address": "401 7th Avenue",
@@ -33132,20 +33263,12 @@
        "description": "Food Storage-Preventing Contamination from the Premises"
       },
       {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
        "code": "4-101.19",
        "description": "Nonfood-Contact Surfaces"
       },
       {
        "code": "4-204.112",
        "description": "Temperature Measuring Devices-Functionality"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
       },
       {
        "code": "5-501.17",
@@ -33337,56 +33460,6 @@
       {
        "code": "3-305.11",
        "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "6-501.111",
-       "description": "Controlling Pests"
-      },
-      {
-       "code": "6-501.114",
-       "description": "Maintaining Premises, Unnecessary Items and Litter"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-301.15",
-       "description": "Where to Wash"
-      },
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
-      },
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
       },
       {
        "code": "6-501.111",
@@ -33617,6 +33690,30 @@
    "mobile": false,
    "name": "Pats Pizzeria",
    "zip": "19803"
+  },
+  {
+   "address": "5603 Kirkwood Hwy",
+   "city": "Wilmington",
+   "id": "3e42de6933",
+   "inspections": [
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "5-501.16",
+       "description": "Storage Areas, Rooms and Receptacles, Capacity and Availability"
+      },
+      {
+       "code": "6-501.16",
+       "description": "Drying Mops"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Pats Pizzeria",
+   "zip": "19808"
   },
   {
    "address": "2008 W Newport Pk",
@@ -33869,30 +33966,6 @@
    "zip": "19809"
   },
   {
-   "address": "3317-d Old Capital Trail",
-   "city": "Wilmington",
-   "id": "edecda9f6c",
-   "inspections": [
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "3-501.18",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Disposition"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Philippine Restaurant (Closed)",
-   "zip": "19808"
-  },
-  {
    "address": "1718 Naamans Road",
    "city": "Wilmington",
    "id": "b7793323b9",
@@ -34072,20 +34145,6 @@
       {
        "code": "6-501.19",
        "description": "Closing Toilet Room Doors"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-21",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-603.16",
-       "description": "Rinsing Procedures"
-      },
-      {
-       "code": "6-501.112",
-       "description": "Removing Dead or Trapped Birds, Insects, Rodents and other Pest"
       }
      ]
     }
@@ -36563,16 +36622,12 @@
    "id": "c6d4da2c7d",
    "inspections": [
     {
-     "date": "2026-11-16",
+     "date": "2026-11-18",
      "type": "Routine",
      "violations": [
       {
        "code": "2-102.12",
        "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
       },
       {
        "code": "6-403.11",
@@ -36642,6 +36697,16 @@
    "city": "Wilmington",
    "id": "81c95aeda4",
    "inspections": [
+    {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      }
+     ]
+    },
     {
      "date": "2026-04-20",
      "type": "Routine",
@@ -37635,11 +37700,6 @@
        "description": "Food Storage Containers Identified with Common Name of Food"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Follow-up",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -37946,6 +38006,102 @@
    "city": "Wilmington",
    "id": "3eeb565b7c",
    "inspections": [
+    {
+     "date": "2026-12-01",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      },
+      {
+       "code": "3-402.12",
+       "description": "Records, Creation, & Retention"
+      },
+      {
+       "code": "3-501.13",
+       "description": "Thawing"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "5-501.17",
+       "description": "Toilet Room Receptacle, Covered"
+      },
+      {
+       "code": "6-201.11",
+       "description": "Floors, Walls and Ceilings-Cleanability"
+      },
+      {
+       "code": "6-501.115",
+       "description": "Prohibiting Animals"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      },
+      {
+       "code": "3-402.12",
+       "description": "Records, Creation, & Retention"
+      },
+      {
+       "code": "3-501.13",
+       "description": "Thawing"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "5-501.17",
+       "description": "Toilet Room Receptacle, Covered"
+      },
+      {
+       "code": "6-201.11",
+       "description": "Floors, Walls and Ceilings-Cleanability"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      },
+      {
+       "code": "6-501.115",
+       "description": "Prohibiting Animals"
+      }
+     ]
+    },
     {
      "date": "2025-04-11",
      "type": "Follow-up",
@@ -38279,6 +38435,16 @@
    "city": "Wilmington",
    "id": "093b2baec4",
    "inspections": [
+    {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      }
+     ]
+    },
     {
      "date": "2026-04-06",
      "type": "Routine",
@@ -41226,24 +41392,6 @@
        "description": "Cleaning, Frequency and Restrictions"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "3-305.14",
-       "description": "Food Preparation"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -42270,6 +42418,68 @@
    "zip": "19810"
   },
   {
+   "address": "4708 Limestone Rd",
+   "city": "Wilmington",
+   "id": "a1e63bc421",
+   "inspections": [
+    {
+     "date": "2026-11-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "3-402.11",
+       "description": "Parasite Destruction"
+      },
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      },
+      {
+       "code": "6-303.11",
+       "description": "Intensity-Lighting"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "3-402.11",
+       "description": "Parasite Destruction"
+      },
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      },
+      {
+       "code": "6-303.11",
+       "description": "Intensity-Lighting"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Sushi Xtreme LLC",
+   "zip": "19808"
+  },
+  {
    "address": "3806 Governor Printz Blvd",
    "city": "Wilmington",
    "id": "30d00041b1",
@@ -42417,6 +42627,38 @@
    "zip": "19803"
   },
   {
+   "address": "3901 Concord Pike",
+   "city": "Wilmington",
+   "id": "781cb9d5fc",
+   "inspections": [
+    {
+     "date": "2026-11-13",
+     "type": "Complaint",
+     "violations": [
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      },
+      {
+       "code": "6-501.112",
+       "description": "Removing Dead or Trapped Birds, Insects, Rodents and other Pest"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Sweet Nels Concord Pike",
+   "zip": "19803"
+  },
+  {
    "address": "3200 Silverside Road",
    "city": "Wilmington",
    "id": "826c865905",
@@ -42489,6 +42731,30 @@
    "mobile": false,
    "name": "Taco Bell #002035 - Delaware Restaurants LLC",
    "zip": "19803"
+  },
+  {
+   "address": "4302 Kirkwood Highway",
+   "city": "Wilmington",
+   "id": "ee5a348482",
+   "inspections": [
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      },
+      {
+       "code": "5-205.15",
+       "description": "System Maintained in Good Repair"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Taco Bell #002170 - Delaware Restaurants LLC",
+   "zip": "19808"
   },
   {
    "address": "1059 South Market Street",
@@ -43024,6 +43290,16 @@
    "city": "Wilmington",
    "id": "72c94ec1ae",
    "inspections": [
+    {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      }
+     ]
+    },
     {
      "date": "2026-04-06",
      "type": "Routine",
@@ -44387,6 +44663,36 @@
    "zip": "19801"
   },
   {
+   "address": "4700 Limestone Road",
+   "city": "Wilmington",
+   "id": "57a33adca3",
+   "inspections": [
+    {
+     "date": "2026-11-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "The Edge Fitness Club",
+   "zip": "19808"
+  },
+  {
    "address": "719 Shipley St",
    "city": "Wilmington",
    "id": "8495901c7f",
@@ -45658,6 +45964,94 @@
    "id": "79bb63fae1",
    "inspections": [
     {
+     "date": "2026-12-02",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      },
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      },
+      {
+       "code": "3-304.14",
+       "description": "Wiping Cloths, Use Limitation"
+      },
+      {
+       "code": "3-501.13",
+       "description": "Thawing"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "3-501.19",
+       "description": "Time as a Public Health Control"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "6-202.15",
+       "description": "Outer Openings, Protected"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      },
+      {
+       "code": "3-301.11",
+       "description": "Preventing Contamination from Hands"
+      },
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      },
+      {
+       "code": "3-304.14",
+       "description": "Wiping Cloths, Use Limitation"
+      },
+      {
+       "code": "3-501.13",
+       "description": "Thawing"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "3-501.19",
+       "description": "Time as a Public Health Control"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "6-202.15",
+       "description": "Outer Openings, Protected"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      }
+     ]
+    },
+    {
      "date": "2025-04-02",
      "type": "Routine",
      "violations": [
@@ -45783,6 +46177,38 @@
    "city": "Wilmington",
    "id": "a3701a938b",
    "inspections": [
+    {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-12",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "3-501.16",
+       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      }
+     ]
+    },
     {
      "date": "2025-08-06",
      "type": "Follow-up",
@@ -46023,20 +46449,6 @@
        "description": "Toilet Room Receptacle, Covered"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "6-301.14",
-       "description": "Handwashing Signage"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -46230,6 +46642,76 @@
    "zip": null
   },
   {
+   "address": "4569 New Linden Hill Road",
+   "city": "Wilmington",
+   "id": "9a7f7f92d6",
+   "inspections": [
+    {
+     "date": "2026-12-01",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "3-501.19",
+       "description": "Time as a Public Health Control"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "5-205.15",
+       "description": "System Maintained in Good Repair"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "3-501.19",
+       "description": "Time as a Public Health Control"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "5-205.15",
+       "description": "System Maintained in Good Repair"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "TwistsD Tomato LLC",
+   "zip": "19808"
+  },
+  {
    "address": "2510 A Foulk Road",
    "city": "Wilmington",
    "id": "2ea2fbc9a3",
@@ -46282,56 +46764,6 @@
      "date": "2024-12-10",
      "type": "Follow-up",
      "violations": []
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-103.11",
-       "description": "Person-In-Charge-Duties"
-      },
-      {
-       "code": "2-301.14",
-       "description": "When to Wash"
-      },
-      {
-       "code": "2-501.11",
-       "description": "Clean-up of Vomiting and Diarrheal Events"
-      },
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
-      },
-      {
-       "code": "3-302.12",
-       "description": "Food Storage Containers Identified with Common Name of Food"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-204.112",
-       "description": "Temperature Measuring Devices-Functionality"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-501.16",
-       "description": "Drying Mops"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -46762,16 +47194,6 @@
       {
        "code": "5-205.11",
        "description": "Using a Handwashing Sink-Operation and Maintenance"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-27",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
       }
      ]
     }
@@ -48001,6 +48423,26 @@
    "mobile": false,
    "name": "Wegmans Store#119",
    "zip": "19807"
+  },
+  {
+   "address": "4004 Concord Pike",
+   "city": "Wilmington",
+   "id": "25ad5093c7",
+   "inspections": [
+    {
+     "date": "2026-11-25",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-501.112",
+       "description": "Mechanical Warewashing Equipment, Hot Water Sanitization Temperatures"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Wendys #15012 (FE)",
+   "zip": "19803"
   },
   {
    "address": "4300 Kirkwood Hwy",
@@ -49451,48 +49893,7 @@
     {
      "date": "2026-11-02",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "2-201.11",
-       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
-      },
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-204.112",
-       "description": "Temperature Measuring Devices-Functionality"
-      },
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-303.11",
-       "description": "Intensity-Lighting"
-      },
-      {
-       "code": "8-103.12",
-       "description": "Conformance with Approved Procedures"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-10-27",
@@ -49736,6 +50137,6 @@
   }
  ],
  "slug": "wilmington",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Wilmington"
 }

@@ -427,7 +427,7 @@
   {
    "address": "125 Mckinley Street",
    "city": "Dewey Beach",
-   "id": "bbbc9f0e14",
+   "id": "451709a24d",
    "inspections": [
     {
      "date": "2025-07-11",
@@ -496,7 +496,7 @@
     }
    ],
    "mobile": false,
-   "name": "Northbeach Restaurant",
+   "name": "Northbeach Restaurant (FE)",
    "zip": "19971"
   },
   {
@@ -549,7 +549,7 @@
   {
    "address": "Dickinson St & Hwy 1",
    "city": "Dewey Beach",
-   "id": "93d542e116",
+   "id": "31f9c068bd",
    "inspections": [
     {
      "date": "2026-06-11",
@@ -607,7 +607,7 @@
     }
    ],
    "mobile": false,
-   "name": "Rusty Rudder Restaurant",
+   "name": "Rusty Rudder Restaurant (FE)",
    "zip": "19971"
   },
   {
@@ -926,7 +926,7 @@
   {
    "address": "1818 Coastal Highway",
    "city": "Dewey Beach",
-   "id": "acf556f6a2",
+   "id": "0194c3ce9c",
    "inspections": [
     {
      "date": "2026-04-16",
@@ -956,13 +956,13 @@
     }
    ],
    "mobile": false,
-   "name": "Starboard Claw - Starboard & Blues Group",
+   "name": "Starboard Claw - Dewey - Starboard & Blues Group (",
    "zip": "19971"
   },
   {
    "address": "2000 Coastal Hwy",
    "city": "Dewey Beach",
-   "id": "82123e7fca",
+   "id": "5e779986fb",
    "inspections": [
     {
      "date": "2026-04-16",
@@ -976,13 +976,13 @@
     }
    ],
    "mobile": false,
-   "name": "Starboard RAW - Starboard & Blues Group",
+   "name": "Starboard RAW - Dewey - Starboard & Blues Group (F",
    "zip": "19971"
   },
   {
    "address": "2001 Coastal Highway",
    "city": "Dewey Beach",
-   "id": "41244106ce",
+   "id": "0629180d42",
    "inspections": [
     {
      "date": "2026-04-16",
@@ -996,13 +996,13 @@
     }
    ],
    "mobile": false,
-   "name": "Starboard Sauced - Starboard & Blues Group",
+   "name": "Starboard Sauced - Dewey - Starboard & Blues Group",
    "zip": "19971"
   },
   {
    "address": "2009 Highway One",
    "city": "Dewey Beach",
-   "id": "ee47a9b9ed",
+   "id": "7bca5aa6d9",
    "inspections": [
     {
      "date": "2026-04-16",
@@ -1030,7 +1030,7 @@
     }
    ],
    "mobile": false,
-   "name": "Starboard The - Starboard & Blues Group",
+   "name": "Starboard The - Dewey - Starboard & Blues Group (",
    "zip": "19971"
   },
   {
@@ -1370,6 +1370,6 @@
   }
  ],
  "slug": "dewey-beach",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Dewey Beach"
 }

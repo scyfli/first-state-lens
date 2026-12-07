@@ -713,6 +713,16 @@
    "id": "366bcbcaa3",
    "inspections": [
     {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "8-301.11",
+       "description": "Prerequisite for Operation"
+      }
+     ]
+    },
+    {
      "date": "2025-10-01",
      "type": "Routine",
      "violations": [
@@ -2315,6 +2325,45 @@
    "id": "5e1f04c11f",
    "inspections": [
     {
+     "date": "2026-11-20",
+     "type": "Routine",
+     "violations": []
+    },
+    {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "3-501.13",
+       "description": "Thawing"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      },
+      {
+       "code": "5-501.17",
+       "description": "Toilet Room Receptacle, Covered"
+      },
+      {
+       "code": "6-202.15",
+       "description": "Outer Openings, Protected"
+      }
+     ]
+    },
+    {
      "date": "2025-09-16",
      "type": "Routine",
      "violations": [
@@ -2991,20 +3040,6 @@
        "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
       }
      ]
-    },
-    {
-     "date": "2024-11-27",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -3016,6 +3051,11 @@
    "city": "Bear",
    "id": "bd314201fc",
    "inspections": [
+    {
+     "date": "2026-11-24",
+     "type": "Complaint",
+     "violations": []
+    },
     {
      "date": "2026-02-10",
      "type": "Routine",
@@ -3049,16 +3089,6 @@
     {
      "date": "2024-12-12",
      "type": "Follow-up",
-     "violations": [
-      {
-       "code": "4-501.112",
-       "description": "Mechanical Warewashing Equipment, Hot Water Sanitization Temperatures"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-21",
-     "type": "Routine",
      "violations": [
       {
        "code": "4-501.112",
@@ -3398,6 +3428,34 @@
    ],
    "mobile": false,
    "name": "Royal Farms #161",
+   "zip": "19701"
+  },
+  {
+   "address": "613 Pulaski Highway",
+   "city": "Bear",
+   "id": "6d65c3f8f6",
+   "inspections": [
+    {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      },
+      {
+       "code": "6-501.11",
+       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Royal Farms Store #369",
    "zip": "19701"
   },
   {
@@ -4089,7 +4147,7 @@
   {
    "address": "250 Buckley Blvd",
    "city": "Bear",
-   "id": "0ae4944a57",
+   "id": "d8beb71224",
    "inspections": [
     {
      "date": "2026-01-20",
@@ -4156,7 +4214,7 @@
     }
    ],
    "mobile": false,
-   "name": "Texas Road House #90",
+   "name": "Texas Road House #90 (FE)",
    "zip": "19701"
   },
   {
@@ -4587,6 +4645,6 @@
   }
  ],
  "slug": "bear",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Bear"
 }

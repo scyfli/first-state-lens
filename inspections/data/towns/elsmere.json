@@ -31,20 +31,6 @@
        "description": "Hand Drying Provision"
       }
      ]
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -159,6 +145,6 @@
   }
  ],
  "slug": "elsmere",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Elsmere"
 }

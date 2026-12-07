@@ -521,7 +521,7 @@
   {
    "address": "9843 Seashore Hwy",
    "city": "Bridgeville",
-   "id": "9706b981df",
+   "id": "865f4f1a7b",
    "inspections": [
     {
      "date": "2026-01-16",
@@ -545,7 +545,7 @@
     }
    ],
    "mobile": false,
-   "name": "The Frozen Farmer - The Frozen Farmer LLC",
+   "name": "The Frozen Farmer - The Frozen Farmer LLC (FE)",
    "zip": "19933"
   },
   {
@@ -666,6 +666,6 @@
   }
  ],
  "slug": "bridgeville",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Bridgeville"
 }

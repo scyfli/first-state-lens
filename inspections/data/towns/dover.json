@@ -18,20 +18,6 @@
        "description": "Conditions of Use"
       }
      ]
-    },
-    {
-     "date": "2024-11-21",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "7-202.12",
-       "description": "Conditions of Use"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -1038,7 +1024,7 @@
   {
    "address": "1030 Forrest Avenue Suite 107",
    "city": "Dover",
-   "id": "00578928e9",
+   "id": "fe1d10e722",
    "inspections": [
     {
      "date": "2026-11-12",
@@ -1252,7 +1238,7 @@
     }
    ],
    "mobile": false,
-   "name": "Aunt Marys Kitchen",
+   "name": "Aunt Marys Kitchen (FE)",
    "zip": "19904"
   },
   {
@@ -2014,60 +2000,6 @@
        "description": "Designated Areas-Employee Accommodations for eating / drinking/smoking"
       }
      ]
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-201.11",
-       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-101.19",
-       "description": "Nonfood-Contact Surfaces"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      },
-      {
-       "code": "5-501.113",
-       "description": "Covering Receptacles"
-      },
-      {
-       "code": "6-202.15",
-       "description": "Outer Openings, Protected"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      },
-      {
-       "code": "6-303.11",
-       "description": "Intensity-Lighting"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -2285,6 +2217,24 @@
    "id": "821c313575",
    "inspections": [
     {
+     "date": "2026-11-24",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
+    {
      "date": "2026-05-20",
      "type": "Routine",
      "violations": [
@@ -2309,24 +2259,6 @@
       {
        "code": "4-602.12",
        "description": "Cooking and Baking Equipment"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
-      },
-      {
-       "code": "4-502.11",
-       "description": "Good Repair and Calibration"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
       }
      ]
     }
@@ -2612,6 +2544,54 @@
    "city": "Dover",
    "id": "bebd0d78d0",
    "inspections": [
+    {
+     "date": "2026-12-01",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "5-501.113",
+       "description": "Covering Receptacles"
+      },
+      {
+       "code": "5-501.114",
+       "description": "Using Drain Plugs"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "5-501.113",
+       "description": "Covering Receptacles"
+      },
+      {
+       "code": "5-501.114",
+       "description": "Using Drain Plugs"
+      }
+     ]
+    },
     {
      "date": "2026-05-26",
      "type": "Routine",
@@ -3048,6 +3028,42 @@
    "zip": "19904"
   },
   {
+   "address": "1237 North Dupont Highway",
+   "city": "Dover",
+   "id": "f98985d0fe",
+   "inspections": [
+    {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "6-403.11",
+       "description": "Designated Areas-Employee Accommodations for eating / drinking/smoking"
+      },
+      {
+       "code": "6-501.16",
+       "description": "Drying Mops"
+      },
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Bowl and Noodles",
+   "zip": "19901"
+  },
+  {
    "address": "108 East Sheldrake Circle",
    "city": "Dover",
    "id": "594ec67640",
@@ -3084,6 +3100,36 @@
    "city": "Dover",
    "id": "a120d18d0b",
    "inspections": [
+    {
+     "date": "2026-12-04",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "3-602.11",
+       "description": "Food Labels"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      },
+      {
+       "code": "6-501.114",
+       "description": "Maintaining Premises, Unnecessary Items and Litter"
+      }
+     ]
+    },
     {
      "date": "2026-11-04",
      "type": "Routine",
@@ -3859,6 +3905,28 @@
    "city": "Dover",
    "id": "134d3ff263",
    "inspections": [
+    {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      }
+     ]
+    },
     {
      "date": "2026-05-20",
      "type": "Routine",
@@ -5103,6 +5171,16 @@
    "id": "790bfb6df6",
    "inspections": [
     {
+     "date": "2026-11-24",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      }
+     ]
+    },
+    {
      "date": "2026-05-07",
      "type": "Routine",
      "violations": [
@@ -5308,6 +5386,64 @@
    "city": "Dover",
    "id": "5c5a2b32bc",
    "inspections": [
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-301.14",
+       "description": "When to Wash"
+      },
+      {
+       "code": "2-402.11",
+       "description": "Effectiveness-Hair Restraints"
+      },
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "3-304.15",
+       "description": "Gloves, Use Limitation"
+      },
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "4-702.11",
+       "description": "Before Use After Cleaning"
+      },
+      {
+       "code": "4-903.11",
+       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "6-202.15",
+       "description": "Outer Openings, Protected"
+      },
+      {
+       "code": "7-206.11",
+       "description": "Restricted Use Pesticides, Criteria"
+      }
+     ]
+    },
     {
      "date": "2026-04-29",
      "type": "Routine",
@@ -6624,6 +6760,26 @@
    "zip": "19901"
   },
   {
+   "address": "1131 North Dupont Highway",
+   "city": "Dover",
+   "id": "217974d82c",
+   "inspections": [
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Circulo (Ballys Casino)",
+   "zip": "19901"
+  },
+  {
    "address": "1128 Forrest Avenue",
    "city": "Dover",
    "id": "a5e00333fb",
@@ -7054,10 +7210,6 @@
      "date": "2026-11-16",
      "type": "Routine",
      "violations": [
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
       {
        "code": "8-304.11",
        "description": "Responsibilities of the Permit Holder"
@@ -7811,20 +7963,6 @@
        "description": "System Maintained in Good Repair"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -7836,6 +7974,62 @@
    "city": "Dover",
    "id": "06ed30d0f4",
    "inspections": [
+    {
+     "date": "2026-11-27",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "5-501.114",
+       "description": "Using Drain Plugs"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      },
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "5-501.114",
+       "description": "Using Drain Plugs"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      }
+     ]
+    },
     {
      "date": "2025-10-29",
      "type": "Routine",
@@ -8253,6 +8447,84 @@
    "id": "79231f61ff",
    "inspections": [
     {
+     "date": "2026-11-27",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "6-202.14",
+       "description": "Toilet Rooms, Enclosed"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      },
+      {
+       "code": "6-501.19",
+       "description": "Closing Toilet Room Doors"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "6-202.14",
+       "description": "Toilet Rooms, Enclosed"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      },
+      {
+       "code": "6-501.19",
+       "description": "Closing Toilet Room Doors"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "6-202.14",
+       "description": "Toilet Rooms, Enclosed"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      },
+      {
+       "code": "6-501.19",
+       "description": "Closing Toilet Room Doors"
+      }
+     ]
+    },
+    {
      "date": "2026-07-30",
      "type": "Routine",
      "violations": [
@@ -8400,6 +8672,30 @@
    "mobile": false,
    "name": "Dela Dash 266",
    "zip": "19901"
+  },
+  {
+   "address": "1453 N Dupont Hwy",
+   "city": "Dover",
+   "id": "595f97f204",
+   "inspections": [
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      },
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Delaware State Police Training Academy",
+   "zip": "19903"
   },
   {
    "address": "50 North Dupont Highway UNIT#15",
@@ -8689,6 +8985,16 @@
    "id": "b151a2a2d2",
    "inspections": [
     {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      }
+     ]
+    },
+    {
      "date": "2026-06-03",
      "type": "Routine",
      "violations": [
@@ -8752,6 +9058,20 @@
    "city": "Dover",
    "id": "fbff1d1b62",
    "inspections": [
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      },
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
     {
      "date": "2026-06-03",
      "type": "Routine",
@@ -9081,6 +9401,30 @@
    ],
    "mobile": false,
    "name": "Dover Downs-Best Odds",
+   "zip": "19901"
+  },
+  {
+   "address": "1131 N DuPont Hwy",
+   "city": "Dover",
+   "id": "8314fd5e50",
+   "inspections": [
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-303.11",
+       "description": "Intensity-Lighting"
+      },
+      {
+       "code": "6-404.11",
+       "description": "Segregation and Location-Distressed Merchandise"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Dover Downs-Buffet Kitchen",
    "zip": "19901"
   },
   {
@@ -9909,20 +10253,12 @@
      "type": "Routine",
      "violations": [
       {
-       "code": "2-201.11",
-       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
-      },
-      {
        "code": "2-402.11",
        "description": "Effectiveness-Hair Restraints"
       },
       {
        "code": "4-603.16",
        "description": "Rinsing Procedures"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
       }
      ]
     },
@@ -11364,6 +11700,32 @@
    "id": "9e62f4d9c2",
    "inspections": [
     {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "4-903.11",
+       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
+      },
+      {
+       "code": "6-202.12",
+       "description": "Heating, Ventilation, Air Conditioning System Vents"
+      }
+     ]
+    },
+    {
      "date": "2026-02-05",
      "type": "Routine",
      "violations": [
@@ -11653,16 +12015,6 @@
        "description": "Hand Drying Provision"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -11943,6 +12295,24 @@
    "city": "Dover",
    "id": "653f7b122f",
    "inspections": [
+    {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-501.18",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Disposition"
+      },
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "6-303.11",
+       "description": "Intensity-Lighting"
+      }
+     ]
+    },
     {
      "date": "2026-05-13",
      "type": "Routine",
@@ -12753,6 +13123,28 @@
    "id": "9fca3fa160",
    "inspections": [
     {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-602.11",
+       "description": "Equipment Food-Contact Surfaces and Utensils-Frequency"
+      },
+      {
+       "code": "4-903.11",
+       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
+      },
+      {
+       "code": "5-501.113",
+       "description": "Covering Receptacles"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      }
+     ]
+    },
+    {
      "date": "2026-06-02",
      "type": "Routine",
      "violations": [
@@ -13542,6 +13934,16 @@
    "city": "Dover",
    "id": "b7d87fac92",
    "inspections": [
+    {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      }
+     ]
+    },
     {
      "date": "2026-05-04",
      "type": "Routine",
@@ -14337,6 +14739,10 @@
       {
        "code": "6-501.112",
        "description": "Removing Dead or Trapped Birds, Insects, Rodents and other Pest"
+      },
+      {
+       "code": "8-301.11",
+       "description": "Prerequisite for Operation"
       }
      ]
     },
@@ -14383,6 +14789,10 @@
       {
        "code": "7-206.11",
        "description": "Restricted Use Pesticides, Criteria"
+      },
+      {
+       "code": "8-301.11",
+       "description": "Prerequisite for Operation"
       }
      ]
     },
@@ -15330,7 +15740,7 @@
   {
    "address": "1706 North Dupont Highway",
    "city": "Dover",
-   "id": "327805bfee",
+   "id": "1cf44e073d",
    "inspections": [
     {
      "date": "2026-06-15",
@@ -15387,7 +15797,7 @@
     }
    ],
    "mobile": false,
-   "name": "Hilton Garden Inn",
+   "name": "Hilton Garden Inn - Quintasian LLC (FE)",
    "zip": "19901"
   },
   {
@@ -15662,6 +16072,90 @@
    "id": "4e42d1f8ca",
    "inspections": [
     {
+     "date": "2026-11-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      },
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "4-204.115",
+       "description": "Warewashing Machines, Temperature Measuring Devices"
+      },
+      {
+       "code": "4-204.117",
+       "description": "Warewashing Machines, Automatic Dispensing of Detergents and Sanitizers"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "4-501.110",
+       "description": "Mechanical Warewashing Equipment, Wash Solution Temperature"
+      },
+      {
+       "code": "4-501.112",
+       "description": "Mechanical Warewashing Equipment, Hot Water Sanitization Temperatures"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "5-202.13",
+       "description": "Backflow Prevention, Air Gap"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      },
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "4-204.115",
+       "description": "Warewashing Machines, Temperature Measuring Devices"
+      },
+      {
+       "code": "4-204.117",
+       "description": "Warewashing Machines, Automatic Dispensing of Detergents and Sanitizers"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "4-501.110",
+       "description": "Mechanical Warewashing Equipment, Wash Solution Temperature"
+      },
+      {
+       "code": "4-501.112",
+       "description": "Mechanical Warewashing Equipment, Hot Water Sanitization Temperatures"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "5-202.13",
+       "description": "Backflow Prevention, Air Gap"
+      }
+     ]
+    },
+    {
      "date": "2025-11-18",
      "type": "Routine",
      "violations": [
@@ -15672,16 +16166,6 @@
       {
        "code": "4-601.11",
        "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-19",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
       }
      ]
     }
@@ -15725,6 +16209,28 @@
    "city": "Dover",
    "id": "70afd482aa",
    "inspections": [
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      },
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      },
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      },
+      {
+       "code": "5-501.113",
+       "description": "Covering Receptacles"
+      }
+     ]
+    },
     {
      "date": "2026-06-24",
      "type": "Routine",
@@ -19028,11 +19534,6 @@
      "date": "2024-12-03",
      "type": "Follow-up",
      "violations": []
-    },
-    {
-     "date": "2024-11-19",
-     "type": "Complaint",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -19748,7 +20249,7 @@
   {
    "address": "365 N Dupont Hwy",
    "city": "Dover",
-   "id": "71ff132662",
+   "id": "2446b84460",
    "inspections": [
     {
      "date": "2026-10-05",
@@ -19837,7 +20338,7 @@
     }
    ],
    "mobile": false,
-   "name": "MISSION BBQ - MISSION BBQ Inc - #Dover",
+   "name": "MISSION BBQ - MISSION BBQ Inc - #Dover (FE)",
    "zip": "19901"
   },
   {
@@ -20479,32 +20980,6 @@
        "description": "Designated Areas-Employee Accommodations for eating / drinking/smoking"
       }
      ]
-    },
-    {
-     "date": "2024-11-27",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-403.11",
-       "description": "Designated Areas-Employee Accommodations for eating / drinking/smoking"
-      },
-      {
-       "code": "7-207.11",
-       "description": "Restriction and Storage-Medicines"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -20584,6 +21059,48 @@
    "city": "Dover",
    "id": "6af4fa2cde",
    "inspections": [
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "4-603.16",
+       "description": "Rinsing Procedures"
+      },
+      {
+       "code": "4-903.11",
+       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "6-202.14",
+       "description": "Toilet Rooms, Enclosed"
+      },
+      {
+       "code": "6-501.19",
+       "description": "Closing Toilet Room Doors"
+      }
+     ]
+    },
     {
      "date": "2026-04-13",
      "type": "Routine",
@@ -21019,6 +21536,36 @@
    "id": "0c7ade2f6b",
    "inspections": [
     {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      },
+      {
+       "code": "3-501.13",
+       "description": "Thawing"
+      },
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "4-702.11",
+       "description": "Before Use After Cleaning"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      }
+     ]
+    },
+    {
      "date": "2026-05-01",
      "type": "Routine",
      "violations": [
@@ -21305,24 +21852,6 @@
       {
        "code": "4-601.11",
        "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-27",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-201.11",
-       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "8-301.11",
-       "description": "Prerequisite for Operation"
       }
      ]
     }
@@ -21747,28 +22276,6 @@
       {
        "code": "6-501.19",
        "description": "Closing Toilet Room Doors"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "4-204.112",
-       "description": "Temperature Measuring Devices-Functionality"
-      },
-      {
-       "code": "5-302.16",
-       "description": "Hose, Construction and Identification"
       }
      ]
     }
@@ -24542,6 +25049,86 @@
    "id": "818aa73311",
    "inspections": [
     {
+     "date": "2026-11-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "2-401.11",
+       "description": "Eating, Drinking, or Using Tobacco"
+      },
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "5-202.13",
+       "description": "Backflow Prevention, Air Gap"
+      },
+      {
+       "code": "6-202.11",
+       "description": "Light Bulbs, Protective Shielding"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-12",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "2-301.14",
+       "description": "When to Wash"
+      },
+      {
+       "code": "2-401.11",
+       "description": "Eating, Drinking, or Using Tobacco"
+      },
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "3-501.19",
+       "description": "Time as a Public Health Control"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "5-202.13",
+       "description": "Backflow Prevention, Air Gap"
+      },
+      {
+       "code": "6-202.11",
+       "description": "Light Bulbs, Protective Shielding"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      }
+     ]
+    },
+    {
      "date": "2026-05-13",
      "type": "Routine",
      "violations": [
@@ -25068,28 +25655,6 @@
        "description": "Prerequisite for Operation"
       }
      ]
-    },
-    {
-     "date": "2024-11-27",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.18",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Disposition"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      },
-      {
-       "code": "6-301.14",
-       "description": "Handwashing Signage"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -25099,7 +25664,7 @@
   {
    "address": "92 North West Street",
    "city": "Dover",
-   "id": "24dec215de",
+   "id": "72cb42ebb9",
    "inspections": [
     {
      "date": "2026-05-15",
@@ -25194,7 +25759,7 @@
     }
    ],
    "mobile": false,
-   "name": "Rail Haus-Beer Garden",
+   "name": "Rail Haus-Beer Garden (FE)",
    "zip": "19904"
   },
   {
@@ -25274,6 +25839,64 @@
    "city": "Dover",
    "id": "968ef95a5e",
    "inspections": [
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-501.18",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Disposition"
+      },
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "4-702.11",
+       "description": "Before Use After Cleaning"
+      },
+      {
+       "code": "4-903.11",
+       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
+      },
+      {
+       "code": "4-904.11",
+       "description": "Kitchenware and Tableware-Preventing Contamination"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "6-201.11",
+       "description": "Floors, Walls and Ceilings-Cleanability"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      },
+      {
+       "code": "6-303.11",
+       "description": "Intensity-Lighting"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      },
+      {
+       "code": "7-102.11",
+       "description": "Common Name-Working Containers"
+      }
+     ]
+    },
     {
      "date": "2026-03-27",
      "type": "Routine",
@@ -27486,44 +28109,6 @@
        "description": "Controlling Pests"
       }
      ]
-    },
-    {
-     "date": "2024-11-21",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-201.11",
-       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
-      },
-      {
-       "code": "3-302.12",
-       "description": "Food Storage Containers Identified with Common Name of Food"
-      },
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-602.12",
-       "description": "Cooking and Baking Equipment"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      },
-      {
-       "code": "6-301.14",
-       "description": "Handwashing Signage"
-      },
-      {
-       "code": "6-501.111",
-       "description": "Controlling Pests"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -27842,7 +28427,7 @@
   {
    "address": "1211 N Dupont Hwy",
    "city": "Dover",
-   "id": "1abd01551e",
+   "id": "e024cdffbe",
    "inspections": [
     {
      "date": "2026-05-14",
@@ -27946,7 +28531,7 @@
     }
    ],
    "mobile": false,
-   "name": "Saladworks",
+   "name": "Saladworks (Closed)",
    "zip": "19901"
   },
   {
@@ -27954,6 +28539,24 @@
    "city": "Dover",
    "id": "39d8d5cdab",
    "inspections": [
+    {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      }
+     ]
+    },
     {
      "date": "2026-09-29",
      "type": "Routine",
@@ -28029,11 +28632,6 @@
        "description": "Handwashing Signage"
       }
      ]
-    },
-    {
-     "date": "2024-11-27",
-     "type": "Complaint",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -28095,6 +28693,24 @@
    "city": "Dover",
    "id": "083527300a",
    "inspections": [
+    {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      }
+     ]
+    },
     {
      "date": "2026-04-18",
      "type": "Routine",
@@ -28798,52 +29414,6 @@
        "description": "Sanitizing Solutions, Testing Devices"
       }
      ]
-    },
-    {
-     "date": "2024-11-25",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-201.11",
-       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
-      },
-      {
-       "code": "3-304.14",
-       "description": "Wiping Cloths, Use Limitation"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "4-301.12",
-       "description": "Manual Warewashing, Sink Compartment Requirements"
-      },
-      {
-       "code": "4-302.12",
-       "description": "Food Temperature Measuring Devices"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-301.14",
-       "description": "Handwashing Signage"
-      },
-      {
-       "code": "7-201.11",
-       "description": "Separation-Storage"
-      },
-      {
-       "code": "8-301.11",
-       "description": "Prerequisite for Operation"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -28901,6 +29471,24 @@
    "city": "Dover",
    "id": "83e63399e2",
    "inspections": [
+    {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      }
+     ]
+    },
     {
      "date": "2026-05-12",
      "type": "Routine",
@@ -29181,6 +29769,122 @@
    "city": "Dover",
    "id": "d87186aed9",
    "inspections": [
+    {
+     "date": "2026-12-03",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "3-305.15",
+       "description": "Food Preparation Sink"
+      },
+      {
+       "code": "3-501.13",
+       "description": "Thawing"
+      },
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "4-702.11",
+       "description": "Before Use After Cleaning"
+      },
+      {
+       "code": "5-501.13",
+       "description": "Receptacles"
+      },
+      {
+       "code": "6-301.14",
+       "description": "Handwashing Signage"
+      },
+      {
+       "code": "6-501.11",
+       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      },
+      {
+       "code": "7-202.12",
+       "description": "Conditions of Use"
+      },
+      {
+       "code": "7-203.11",
+       "description": "Poisonous or Toxic Material Containers-Container Prohibitions"
+      },
+      {
+       "code": "7-206.11",
+       "description": "Restricted Use Pesticides, Criteria"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      },
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "3-501.16",
+       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "4-602.11",
+       "description": "Equipment Food-Contact Surfaces and Utensils-Frequency"
+      },
+      {
+       "code": "5-501.13",
+       "description": "Receptacles"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      },
+      {
+       "code": "6-501.11",
+       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
+      },
+      {
+       "code": "7-202.12",
+       "description": "Conditions of Use"
+      },
+      {
+       "code": "7-203.11",
+       "description": "Poisonous or Toxic Material Containers-Container Prohibitions"
+      },
+      {
+       "code": "7-206.11",
+       "description": "Restricted Use Pesticides, Criteria"
+      }
+     ]
+    },
     {
      "date": "2026-08-14",
      "type": "Routine",
@@ -29640,44 +30344,6 @@
       {
        "code": "5-501.17",
        "description": "Toilet Room Receptacle, Covered"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-201.11",
-       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "5-202.12",
-       "description": "Handwashing Sinks, Installation"
-      },
-      {
-       "code": "5-501.17",
-       "description": "Toilet Room Receptacle, Covered"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      },
-      {
-       "code": "6-501.16",
-       "description": "Drying Mops"
       }
      ]
     }
@@ -30666,24 +31332,16 @@
    "id": "f45cc1fb20",
    "inspections": [
     {
-     "date": "2026-11-13",
+     "date": "2026-11-23",
      "type": "Routine",
      "violations": [
-      {
-       "code": "3-302.12",
-       "description": "Food Storage Containers Identified with Common Name of Food"
-      },
       {
        "code": "3-304.12",
        "description": "In-Use Utensils, Between-Use Storage"
       },
       {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
       },
       {
        "code": "4-501.17",
@@ -30692,10 +31350,6 @@
       {
        "code": "4-602.12",
        "description": "Cooking and Baking Equipment"
-      },
-      {
-       "code": "4-603.16",
-       "description": "Rinsing Procedures"
       },
       {
        "code": "4-903.11",
@@ -31539,8 +32193,34 @@
   {
    "address": "150 Gateway South Boulevard",
    "city": "Dover",
-   "id": "3b127c6649",
+   "id": "6bd7d3100f",
    "inspections": [
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "3-304.14",
+       "description": "Wiping Cloths, Use Limitation"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "6-403.11",
+       "description": "Designated Areas-Employee Accommodations for eating / drinking/smoking"
+      },
+      {
+       "code": "7-207.11",
+       "description": "Restriction and Storage-Medicines"
+      }
+     ]
+    },
     {
      "date": "2026-04-01",
      "type": "Routine",
@@ -31675,7 +32355,7 @@
     }
    ],
    "mobile": false,
-   "name": "The Brick-Wood Fries Eats",
+   "name": "The Brick-Wood Fired Eats (FE)",
    "zip": "19901"
   },
   {
@@ -31867,6 +32547,74 @@
    "city": "Dover",
    "id": "c34f99d900",
    "inspections": [
+    {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "5-501.114",
+       "description": "Using Drain Plugs"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-301.14",
+       "description": "When to Wash"
+      },
+      {
+       "code": "2-303.11",
+       "description": "Prohibition-Jewelry"
+      },
+      {
+       "code": "3-304.14",
+       "description": "Wiping Cloths, Use Limitation"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "5-202.12",
+       "description": "Handwashing Sinks, Installation"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "5-205.15",
+       "description": "System Maintained in Good Repair"
+      },
+      {
+       "code": "5-501.113",
+       "description": "Covering Receptacles"
+      },
+      {
+       "code": "5-501.114",
+       "description": "Using Drain Plugs"
+      },
+      {
+       "code": "5-501.12",
+       "description": "Outdoor Enclosure"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      },
+      {
+       "code": "7-102.11",
+       "description": "Common Name-Working Containers"
+      }
+     ]
+    },
     {
      "date": "2026-05-07",
      "type": "Routine",
@@ -32277,28 +33025,6 @@
        "description": "Good Repair and Proper Adjustment-Equipment"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      },
-      {
-       "code": "6-501.16",
-       "description": "Drying Mops"
-      },
-      {
-       "code": "8-301.11",
-       "description": "Prerequisite for Operation"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -32554,42 +33280,6 @@
    "zip": "19901"
   },
   {
-   "address": "1011 Walker Road",
-   "city": "Dover",
-   "id": "a7f5b2d783",
-   "inspections": [
-    {
-     "date": "2024-11-19",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "2-302.11",
-       "description": "Maintenance-Fingernails"
-      },
-      {
-       "code": "2-402.11",
-       "description": "Effectiveness-Hair Restraints"
-      },
-      {
-       "code": "3-602.11",
-       "description": "Food Labels"
-      },
-      {
-       "code": "6-202.14",
-       "description": "Toilet Rooms, Enclosed"
-      },
-      {
-       "code": "6-501.16",
-       "description": "Drying Mops"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Tiffanee & Co Bakery",
-   "zip": "19904"
-  },
-  {
    "address": "1466 East Lebanon Road",
    "city": "Dover",
    "id": "95c7619719",
@@ -32669,24 +33359,6 @@
       {
        "code": "6-303.11",
        "description": "Intensity-Lighting"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-21",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "2-201.11",
-       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
-      },
-      {
-       "code": "2-401.11",
-       "description": "Eating, Drinking, or Using Tobacco"
       }
      ]
     }
@@ -33029,24 +33701,12 @@
    "id": "6e21880f66",
    "inspections": [
     {
-     "date": "2026-11-16",
+     "date": "2026-11-17",
      "type": "Routine",
      "violations": [
       {
-       "code": "4-204.117",
-       "description": "Warewashing Machines, Automatic Dispensing of Detergents and Sanitizers"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-501.110",
-       "description": "Mechanical Warewashing Equipment, Wash Solution Temperature"
-      },
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+       "code": "6-101.11",
+       "description": "Surface Characteristics-Indoor Areas"
       },
       {
        "code": "6-501.11",
@@ -33715,14 +34375,9 @@
    "id": "bff3ea1740",
    "inspections": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-19",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "8-301.11",
-       "description": "Prerequisite for Operation"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-11-12",
@@ -33863,7 +34518,7 @@
    "id": "d27bf76df9",
    "inspections": [
     {
-     "date": "2026-11-16",
+     "date": "2026-11-30",
      "type": "Routine",
      "violations": [
       {
@@ -33913,6 +34568,48 @@
       {
        "code": "6-501.114",
        "description": "Maintaining Premises, Unnecessary Items and Litter"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "3-602.12",
+       "description": "Other Forms of Information"
+      },
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      },
+      {
+       "code": "5-204.11",
+       "description": "Handwashing Sinks-Location and Placement"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      },
+      {
+       "code": "6-501.112",
+       "description": "Removing Dead or Trapped Birds, Insects, Rodents and other Pest"
+      },
+      {
+       "code": "6-501.114",
+       "description": "Maintaining Premises, Unnecessary Items and Litter"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
       },
       {
        "code": "7-102.11",
@@ -34893,6 +35590,20 @@
    "id": "e94385f8e2",
    "inspections": [
     {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-201.11",
+       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
+      },
+      {
+       "code": "4-501.12",
+       "description": "Cutting Surfaces"
+      }
+     ]
+    },
+    {
      "date": "2026-05-20",
      "type": "Routine",
      "violations": [
@@ -35460,6 +36171,20 @@
    "city": "Dover",
    "id": "c29ee9b549",
    "inspections": [
+    {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
     {
      "date": "2026-06-01",
      "type": "Routine",
@@ -37055,24 +37780,94 @@
    "id": "8169608dfd",
    "inspections": [
     {
-     "date": "2026-04-06",
+     "date": "2026-11-19",
      "type": "Routine",
      "violations": [
       {
+       "code": "2-401.11",
+       "description": "Eating, Drinking, or Using Tobacco"
+      },
+      {
        "code": "3-304.12",
        "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "6-202.15",
+       "description": "Outer Openings, Protected"
+      },
+      {
+       "code": "6-501.11",
+       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-301.15",
+       "description": "Where to Wash"
+      },
+      {
+       "code": "2-401.11",
+       "description": "Eating, Drinking, or Using Tobacco"
+      },
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "3-304.15",
+       "description": "Gloves, Use Limitation"
       },
       {
        "code": "3-305.12",
        "description": "Food Storage, Prohibited Areas"
       },
       {
+       "code": "3-501.19",
+       "description": "Time as a Public Health Control"
+      },
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "4-101.19",
+       "description": "Nonfood-Contact Surfaces"
+      },
+      {
+       "code": "4-202.18",
+       "description": "Ventilation Hood Systems, Filters"
+      },
+      {
        "code": "4-501.114",
        "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
       },
       {
-       "code": "4-501.19",
-       "description": "Manual Warewashing Equipment, Wash Solution Temperature"
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
       },
       {
        "code": "4-601.11",
@@ -37087,10 +37882,6 @@
        "description": "Cooking and Baking Equipment"
       },
       {
-       "code": "4-603.16",
-       "description": "Rinsing Procedures"
-      },
-      {
        "code": "4-702.11",
        "description": "Before Use After Cleaning"
       },
@@ -37099,8 +37890,24 @@
        "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
       },
       {
+       "code": "4-903.11",
+       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
+      },
+      {
        "code": "5-205.11",
        "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "6-202.15",
+       "description": "Outer Openings, Protected"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
       },
       {
        "code": "6-301.12",
@@ -37223,6 +38030,6 @@
   }
  ],
  "slug": "dover",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Dover"
 }

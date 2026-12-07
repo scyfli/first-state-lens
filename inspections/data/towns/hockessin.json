@@ -232,7 +232,7 @@
   {
    "address": "144 Lantana Dr",
    "city": "Hockessin",
-   "id": "a47dd8d914",
+   "id": "967bd62e34",
    "inspections": [
     {
      "date": "2026-06-03",
@@ -283,7 +283,7 @@
     }
    ],
    "mobile": false,
-   "name": "Drip Cafe- Hockessin - Drip Cafe LLC",
+   "name": "Drip Cafe- Hockessin - Drip Cafe LLC (FE)",
    "zip": "19707"
   },
   {
@@ -644,28 +644,7 @@
     {
      "date": "2026-11-12",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "2-201.11",
-       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
-      },
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-101.19",
-       "description": "Nonfood-Contact Surfaces"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-10-28",
@@ -830,34 +809,6 @@
    ],
    "mobile": false,
    "name": "Mar y Tierra LLC",
-   "zip": "19707"
-  },
-  {
-   "address": "7288 Lancaster Pike Unit 2B",
-   "city": "Hockessin",
-   "id": "df6f40142c",
-   "inspections": [
-    {
-     "date": "2026-06-10",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-101.11",
-       "description": "Characteristics-Materials for Construction and Repair"
-      },
-      {
-       "code": "4-903.11",
-       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Mexican Table the",
    "zip": "19707"
   },
   {
@@ -1366,7 +1317,7 @@
   {
    "address": "128 Lantana Drive",
    "city": "Hockessin",
-   "id": "20f23c4326",
+   "id": "e424c04282",
    "inspections": [
     {
      "date": "2026-06-16",
@@ -1418,7 +1369,35 @@
     }
    ],
    "mobile": false,
-   "name": "Sushi Maru Express (Closed)",
+   "name": "Sushi Maru Express - Lantana Drive Hockessin (Clos",
+   "zip": "19707"
+  },
+  {
+   "address": "7288 Lancaster Pike Unit 2B",
+   "city": "Hockessin",
+   "id": "f591a4dd6d",
+   "inspections": [
+    {
+     "date": "2026-06-10",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-101.11",
+       "description": "Characteristics-Materials for Construction and Repair"
+      },
+      {
+       "code": "4-903.11",
+       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
+      },
+      {
+       "code": "5-205.15",
+       "description": "System Maintained in Good Repair"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "The Mexican Table",
    "zip": "19707"
   },
   {
@@ -1664,6 +1643,6 @@
   }
  ],
  "slug": "hockessin",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Hockessin"
 }

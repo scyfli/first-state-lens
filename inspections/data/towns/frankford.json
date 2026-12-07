@@ -409,40 +409,6 @@
        "description": "Cleaning, Frequency and Restrictions"
       }
      ]
-    },
-    {
-     "date": "2024-11-25",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
-      },
-      {
-       "code": "3-603.11",
-       "description": "Consumption of Animal Foods that are Raw, Undercooked, or Not Otherwise Processed to Eliminate Pathogens"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      },
-      {
-       "code": "5-501.113",
-       "description": "Covering Receptacles"
-      },
-      {
-       "code": "6-301.14",
-       "description": "Handwashing Signage"
-      },
-      {
-       "code": "6-501.110",
-       "description": "Using Dressing Rooms and Lockers"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -604,29 +570,9 @@
    "mobile": false,
    "name": "Pyle State Service Center",
    "zip": "19945"
-  },
-  {
-   "address": "35914 Zion Church Rd",
-   "city": "Frankford",
-   "id": "8e66548133",
-   "inspections": [
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Roxana UMC",
-   "zip": "19945"
   }
  ],
  "slug": "frankford",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Frankford"
 }

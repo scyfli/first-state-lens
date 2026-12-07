@@ -169,6 +169,24 @@
    "id": "57f3da2a58",
    "inspections": [
     {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "4-602.13",
+       "description": "Nonfood Contact Surfaces"
+      }
+     ]
+    },
+    {
      "date": "2026-04-10",
      "type": "Routine",
      "violations": [
@@ -680,6 +698,16 @@
    "id": "6ab6ac3aff",
    "inspections": [
     {
+     "date": "2026-11-25",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
+    {
      "date": "2026-10-26",
      "type": "Routine",
      "violations": [
@@ -1120,6 +1148,16 @@
    "city": "Harrington",
    "id": "d1c9a3bf34",
    "inspections": [
+    {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      }
+     ]
+    },
     {
      "date": "2026-06-01",
      "type": "Routine",
@@ -2979,6 +3017,30 @@
    "zip": "19952"
   },
   {
+   "address": "195 Tadpole Lane",
+   "city": "Harrington",
+   "id": "e971446fab",
+   "inspections": [
+    {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-205.10",
+       "description": "Food Equipment, Certification and Classification"
+      },
+      {
+       "code": "4-501.16",
+       "description": "Warewashing Sinks, Use Limitation"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Tammys Pickles (CWOP)",
+   "zip": "19952"
+  },
+  {
    "address": "101 W Center St",
    "city": "Harrington",
    "id": "d343474c36",
@@ -3014,6 +3076,6 @@
   }
  ],
  "slug": "harrington",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Harrington"
 }

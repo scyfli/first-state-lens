@@ -8,21 +8,21 @@
   },
   "totals": {
     "parcels_total": 84022,
-    "parcels_valued": 81332,
-    "total_assessed": 29714664100.0,
-    "land_assessed": 9174192600.0,
-    "improvement_assessed": 20540471500.0,
-    "mean_assessed": 365350.22,
+    "parcels_valued": 81330,
+    "total_assessed": 29714192300.0,
+    "land_assessed": 9174065600.0,
+    "improvement_assessed": 20540126700.0,
+    "mean_assessed": 365353.4,
     "median_assessed": 285200.0
   },
   "residential_medians": {
     "Single Family Dwelling": {
-      "parcels": 54712,
+      "parcels": 54736,
       "median_assessed": 330500.0
     },
     "Mobile Home": {
-      "parcels": 4949,
-      "median_assessed": 196400.0
+      "parcels": 4948,
+      "median_assessed": 196450.0
     },
     "Multi Family Dwelling": {
       "parcels": 461,
@@ -32,21 +32,21 @@
   "by_property_use": [
     {
       "use": "Single Family Dwelling",
-      "parcels": 54712,
-      "total_assessed": 18768574500.0,
-      "mean_assessed": 343043.11
+      "parcels": 54736,
+      "total_assessed": 18769075100.0,
+      "mean_assessed": 342901.84
     },
     {
       "use": "Residential - Vacant Land",
-      "parcels": 14168,
-      "total_assessed": 573667000.0,
-      "mean_assessed": 40490.33
+      "parcels": 14144,
+      "total_assessed": 572812700.0,
+      "mean_assessed": 40498.64
     },
     {
       "use": "Mobile Home",
-      "parcels": 4949,
-      "total_assessed": 969311500.0,
-      "mean_assessed": 195860.07
+      "parcels": 4948,
+      "total_assessed": 969223500.0,
+      "mean_assessed": 195881.87
     },
     {
       "use": "Agricultural w/ Residential",
@@ -146,9 +146,9 @@
     },
     {
       "use": "Agricultural - Vacant Land",
-      "parcels": 113,
-      "total_assessed": 22110800.0,
-      "mean_assessed": 195670.8
+      "parcels": 112,
+      "total_assessed": 22080700.0,
+      "mean_assessed": 197149.11
     },
     {
       "use": "Educational",
@@ -325,10 +325,10 @@
       "mean_assessed": 232405.88
     },
     {
-      "use": "Motel",
+      "use": "Car Wash",
       "parcels": 16,
-      "total_assessed": 23777000.0,
-      "mean_assessed": 1486062.5
+      "total_assessed": 14386500.0,
+      "mean_assessed": 899156.25
     },
     {
       "use": "Apartment - Vacant Land",
@@ -337,10 +337,10 @@
       "mean_assessed": 220700.0
     },
     {
-      "use": "Car Wash",
+      "use": "Motel",
       "parcels": 16,
-      "total_assessed": 14386500.0,
-      "mean_assessed": 899156.25
+      "total_assessed": 23777000.0,
+      "mean_assessed": 1486062.5
     },
     {
       "use": "Residential - Condo Amenities",
@@ -349,16 +349,16 @@
       "mean_assessed": 134180.0
     },
     {
-      "use": "Funeral Services",
-      "parcels": 14,
-      "total_assessed": 11655200.0,
-      "mean_assessed": 832514.29
-    },
-    {
       "use": "Tavern/Bar",
       "parcels": 14,
       "total_assessed": 5378500.0,
       "mean_assessed": 384178.57
+    },
+    {
+      "use": "Funeral Services",
+      "parcels": 14,
+      "total_assessed": 11655200.0,
+      "mean_assessed": 832514.29
     },
     {
       "use": "Club House",
@@ -385,22 +385,28 @@
       "mean_assessed": 216941.67
     },
     {
-      "use": "Industrial - Distribution",
-      "parcels": 12,
-      "total_assessed": 104611100.0,
-      "mean_assessed": 8717591.67
-    },
-    {
       "use": "Office - Ancillary Use",
       "parcels": 12,
       "total_assessed": 6820700.0,
       "mean_assessed": 568391.67
     },
     {
+      "use": "Industrial - Distribution",
+      "parcels": 12,
+      "total_assessed": 104611100.0,
+      "mean_assessed": 8717591.67
+    },
+    {
       "use": "Industrial - Ancillary Use",
       "parcels": 10,
       "total_assessed": 3208200.0,
       "mean_assessed": 320820.0
+    },
+    {
+      "use": "Health Facility",
+      "parcels": 9,
+      "total_assessed": 20463100.0,
+      "mean_assessed": 2273677.78
     },
     {
       "use": "Gas Station",
@@ -415,22 +421,16 @@
       "mean_assessed": 381933.33
     },
     {
-      "use": "Health Facility",
-      "parcels": 9,
-      "total_assessed": 20463100.0,
-      "mean_assessed": 2273677.78
+      "use": "Supermarket",
+      "parcels": 8,
+      "total_assessed": 30491400.0,
+      "mean_assessed": 3811425.0
     },
     {
       "use": "Boarding/Rooming House",
       "parcels": 8,
       "total_assessed": 5994300.0,
       "mean_assessed": 749287.5
-    },
-    {
-      "use": "Supermarket",
-      "parcels": 8,
-      "total_assessed": 30491400.0,
-      "mean_assessed": 3811425.0
     },
     {
       "use": "Nursing Home",
@@ -445,16 +445,16 @@
       "mean_assessed": 7062071.43
     },
     {
-      "use": "Office - Condo",
-      "parcels": 6,
-      "total_assessed": 4407000.0,
-      "mean_assessed": 734500.0
-    },
-    {
       "use": "Assisted Living",
       "parcels": 6,
       "total_assessed": 70440900.0,
       "mean_assessed": 11740150.0
+    },
+    {
+      "use": "Office - Condo",
+      "parcels": 6,
+      "total_assessed": 4407000.0,
+      "mean_assessed": 734500.0
     },
     {
       "use": "Agricultural - Farms - Poultry",
@@ -463,22 +463,22 @@
       "mean_assessed": 1919733.33
     },
     {
-      "use": "Golf Course - Fairways",
-      "parcels": 5,
-      "total_assessed": 33213700.0,
-      "mean_assessed": 6642740.0
-    },
-    {
       "use": "Sports Complex",
       "parcels": 5,
       "total_assessed": 10825000.0,
       "mean_assessed": 2165000.0
     },
     {
-      "use": "Shopping Mall",
+      "use": "Golf Course - Fairways",
+      "parcels": 5,
+      "total_assessed": 33213700.0,
+      "mean_assessed": 6642740.0
+    },
+    {
+      "use": "Airport",
       "parcels": 4,
-      "total_assessed": 34232800.0,
-      "mean_assessed": 8558200.0
+      "total_assessed": 20580200.0,
+      "mean_assessed": 5145050.0
     },
     {
       "use": "Entertainment Venue",
@@ -487,10 +487,10 @@
       "mean_assessed": 2193550.0
     },
     {
-      "use": "Airport",
+      "use": "Shopping Mall",
       "parcels": 4,
-      "total_assessed": 20580200.0,
-      "mean_assessed": 5145050.0
+      "total_assessed": 34232800.0,
+      "mean_assessed": 8558200.0
     },
     {
       "use": "Hospital",
@@ -505,10 +505,10 @@
       "mean_assessed": 62400.0
     },
     {
-      "use": "Apartment - Ancillary Use",
+      "use": "Recreational Center",
       "parcels": 3,
-      "total_assessed": 261400.0,
-      "mean_assessed": 87133.33
+      "total_assessed": 5243800.0,
+      "mean_assessed": 1747933.33
     },
     {
       "use": "Billboard",
@@ -517,34 +517,10 @@
       "mean_assessed": 137066.67
     },
     {
-      "use": "Recreational Center",
+      "use": "Apartment - Ancillary Use",
       "parcels": 3,
-      "total_assessed": 5243800.0,
-      "mean_assessed": 1747933.33
-    },
-    {
-      "use": "Race Track",
-      "parcels": 2,
-      "total_assessed": 57318600.0,
-      "mean_assessed": 28659300.0
-    },
-    {
-      "use": "Conv Market",
-      "parcels": 2,
-      "total_assessed": 1278600.0,
-      "mean_assessed": 639300.0
-    },
-    {
-      "use": "Industrial - Refinery",
-      "parcels": 2,
-      "total_assessed": 1405800.0,
-      "mean_assessed": 702900.0
-    },
-    {
-      "use": "Telecommunications",
-      "parcels": 2,
-      "total_assessed": 1815900.0,
-      "mean_assessed": 907950.0
+      "total_assessed": 261400.0,
+      "mean_assessed": 87133.33
     },
     {
       "use": "Swim Club",
@@ -553,10 +529,34 @@
       "mean_assessed": 805000.0
     },
     {
+      "use": "Race Track",
+      "parcels": 2,
+      "total_assessed": 57318600.0,
+      "mean_assessed": 28659300.0
+    },
+    {
+      "use": "Industrial - Refinery",
+      "parcels": 2,
+      "total_assessed": 1405800.0,
+      "mean_assessed": 702900.0
+    },
+    {
       "use": "Cell Tower",
       "parcels": 2,
       "total_assessed": 427800.0,
       "mean_assessed": 213900.0
+    },
+    {
+      "use": "Telecommunications",
+      "parcels": 2,
+      "total_assessed": 1815900.0,
+      "mean_assessed": 907950.0
+    },
+    {
+      "use": "Conv Market",
+      "parcels": 2,
+      "total_assessed": 1278600.0,
+      "mean_assessed": 639300.0
     },
     {
       "use": "Movie Theatre",
@@ -571,22 +571,10 @@
       "mean_assessed": 202700.0
     },
     {
-      "use": "Department Store",
-      "parcels": 1,
-      "total_assessed": 11184400.0,
-      "mean_assessed": 11184400.0
-    },
-    {
       "use": "Casino",
       "parcels": 1,
       "total_assessed": 132397600.0,
       "mean_assessed": 132397600.0
-    },
-    {
-      "use": "Discount Department Store",
-      "parcels": 1,
-      "total_assessed": 1130000.0,
-      "mean_assessed": 1130000.0
     },
     {
       "use": "Kennel",
@@ -595,11 +583,23 @@
       "mean_assessed": 243100.0
     },
     {
+      "use": "Department Store",
+      "parcels": 1,
+      "total_assessed": 11184400.0,
+      "mean_assessed": 11184400.0
+    },
+    {
+      "use": "Discount Department Store",
+      "parcels": 1,
+      "total_assessed": 1130000.0,
+      "mean_assessed": 1130000.0
+    },
+    {
       "use": "Student Housing",
       "parcels": 1,
       "total_assessed": 189400.0,
       "mean_assessed": 189400.0
     }
   ],
-  "generated_at": "2026-11-30T22:15:18Z"
+  "generated_at": "2026-12-07T22:41:26Z"
 }

@@ -108,6 +108,26 @@
    "id": "44e7ff97ff",
    "inspections": [
     {
+     "date": "2026-11-25",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
+    {
      "date": "2026-09-22",
      "type": "Routine",
      "violations": [
@@ -965,6 +985,16 @@
    "id": "a658423e39",
    "inspections": [
     {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
+    {
      "date": "2026-06-10",
      "type": "Routine",
      "violations": [
@@ -1459,6 +1489,32 @@
    "id": "72fba8d6aa",
    "inspections": [
     {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "4-501.114",
+       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "4-602.13",
+       "description": "Nonfood Contact Surfaces"
+      },
+      {
+       "code": "5-501.113",
+       "description": "Covering Receptacles"
+      }
+     ]
+    },
+    {
      "date": "2026-05-04",
      "type": "Routine",
      "violations": [
@@ -1637,6 +1693,6 @@
   }
  ],
  "slug": "felton",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Felton"
 }

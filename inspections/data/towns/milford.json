@@ -507,6 +507,11 @@
    "id": "35c93935a9",
    "inspections": [
     {
+     "date": "2026-11-23",
+     "type": "Complaint",
+     "violations": []
+    },
+    {
      "date": "2025-09-04",
      "type": "Follow-up",
      "violations": [
@@ -649,7 +654,22 @@
    "id": "1471235dfb",
    "inspections": [
     {
-     "date": "2026-10-26",
+     "date": "2026-11-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "type": "Complaint",
+     "violations": []
+    },
+    {
+     "date": "2026-11-16",
      "type": "Routine",
      "violations": [
       {
@@ -874,7 +894,7 @@
   {
    "address": "6152 South Rehoboth Boulevard",
    "city": "Milford",
-   "id": "6a07665017",
+   "id": "4ffdc8c7b0",
    "inspections": [
     {
      "date": "2026-07-02",
@@ -1034,7 +1054,7 @@
     }
    ],
    "mobile": false,
-   "name": "Big Oyster Brewery - Milford",
+   "name": "Big Oyster Brewery - Milford (FE)",
    "zip": "19963"
   },
   {
@@ -1103,20 +1123,6 @@
       {
        "code": "2-402.11",
        "description": "Effectiveness-Hair Restraints"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-402.11",
-       "description": "Effectiveness-Hair Restraints"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
       }
      ]
     }
@@ -1372,56 +1378,6 @@
       {
        "code": "6-501.110",
        "description": "Using Dressing Rooms and Lockers"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-25",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "3-305.15",
-       "description": "Food Preparation Sink"
-      },
-      {
-       "code": "4-101.19",
-       "description": "Nonfood-Contact Surfaces"
-      },
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "4-501.12",
-       "description": "Cutting Surfaces"
-      },
-      {
-       "code": "5-202.13",
-       "description": "Backflow Prevention, Air Gap"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      },
-      {
-       "code": "6-303.11",
-       "description": "Intensity-Lighting"
-      },
-      {
-       "code": "6-501.11",
-       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
-      },
-      {
-       "code": "6-501.113",
-       "description": "Storing Maintenance Tools"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
       }
      ]
     }
@@ -3089,7 +3045,7 @@
    "id": "fa2b5c158d",
    "inspections": [
     {
-     "date": "2025-12-05",
+     "date": "2026-11-16",
      "type": "Routine",
      "violations": [
       {
@@ -4719,11 +4675,6 @@
        "description": "Drying Mops"
       }
      ]
-    },
-    {
-     "date": "2024-11-25",
-     "type": "Follow-up",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -5413,56 +5364,6 @@
       {
        "code": "5-205.15",
        "description": "System Maintained in Good Repair"
-      },
-      {
-       "code": "6-501.11",
-       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "4-101.19",
-       "description": "Nonfood-Contact Surfaces"
-      },
-      {
-       "code": "4-202.18",
-       "description": "Ventilation Hood Systems, Filters"
-      },
-      {
-       "code": "4-204.11",
-       "description": "Ventilation Hood Systems, Drip Prevention"
-      },
-      {
-       "code": "4-702.11",
-       "description": "Before Use After Cleaning"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
       },
       {
        "code": "6-501.11",
@@ -6247,6 +6148,11 @@
    "city": "Milford",
    "id": "2fa478a7d6",
    "inspections": [
+    {
+     "date": "2026-11-24",
+     "type": "Complaint",
+     "violations": []
+    },
     {
      "date": "2026-09-04",
      "type": "Routine",
@@ -7806,9 +7712,9 @@
    "zip": "19963"
   },
   {
-   "address": "10 Sw Front St",
+   "address": "10 Southwest Front Street",
    "city": "Milford",
-   "id": "ea3a141549",
+   "id": "326b429f00",
    "inspections": [
     {
      "date": "2026-09-08",
@@ -7864,7 +7770,7 @@
     }
    ],
    "mobile": false,
-   "name": "My Sisters Fault",
+   "name": "My Sisters Fault (FE)",
    "zip": "19963"
   },
   {
@@ -8231,44 +8137,6 @@
        "description": "Closing Toilet Room Doors"
       }
      ]
-    },
-    {
-     "date": "2024-11-25",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "2-401.11",
-       "description": "Eating, Drinking, or Using Tobacco"
-      },
-      {
-       "code": "5-202.12",
-       "description": "Handwashing Sinks, Installation"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      },
-      {
-       "code": "5-501.17",
-       "description": "Toilet Room Receptacle, Covered"
-      },
-      {
-       "code": "6-501.11",
-       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      },
-      {
-       "code": "6-501.19",
-       "description": "Closing Toilet Room Doors"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -8472,6 +8340,26 @@
    "city": "Milford",
    "id": "5cd29ac74c",
    "inspections": [
+    {
+     "date": "2026-11-25",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
     {
      "date": "2026-09-21",
      "type": "Routine",
@@ -9007,52 +8895,6 @@
       {
        "code": "4-903.11",
        "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
-      },
-      {
-       "code": "5-502.11",
-       "description": "Frequency-Removal"
-      },
-      {
-       "code": "6-202.11",
-       "description": "Light Bulbs, Protective Shielding"
-      },
-      {
-       "code": "6-501.11",
-       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-27",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "2-402.11",
-       "description": "Effectiveness-Hair Restraints"
-      },
-      {
-       "code": "4-602.13",
-       "description": "Nonfood Contact Surfaces"
-      },
-      {
-       "code": "4-603.16",
-       "description": "Rinsing Procedures"
-      },
-      {
-       "code": "4-903.11",
-       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
-      },
-      {
-       "code": "5-205.12",
-       "description": "Prohibiting a Cross Connection"
-      },
-      {
-       "code": "5-302.16",
-       "description": "Hose, Construction and Identification"
       },
       {
        "code": "5-502.11",
@@ -10100,48 +9942,6 @@
        "description": "Handwashing Cleanser, Availability"
       }
      ]
-    },
-    {
-     "date": "2024-11-27",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-401.11",
-       "description": "Eating, Drinking, or Using Tobacco"
-      },
-      {
-       "code": "2-402.11",
-       "description": "Effectiveness-Hair Restraints"
-      },
-      {
-       "code": "4-501.12",
-       "description": "Cutting Surfaces"
-      },
-      {
-       "code": "4-602.11",
-       "description": "Equipment Food-Contact Surfaces and Utensils-Frequency"
-      },
-      {
-       "code": "4-602.13",
-       "description": "Nonfood Contact Surfaces"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      },
-      {
-       "code": "6-303.11",
-       "description": "Intensity-Lighting"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -10629,6 +10429,16 @@
    "id": "28eefd4df6",
    "inspections": [
     {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-403.11",
+       "description": "Reheating for Hot Holding"
+      }
+     ]
+    },
+    {
      "date": "2025-12-05",
      "type": "Routine",
      "violations": [
@@ -10683,11 +10493,6 @@
        "description": "Common Name-Working Containers"
       }
      ]
-    },
-    {
-     "date": "2024-11-25",
-     "type": "Follow-up",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -13062,16 +12867,6 @@
        "description": "Drying Mops"
       }
      ]
-    },
-    {
-     "date": "2024-11-27",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -13340,6 +13135,6 @@
   }
  ],
  "slug": "milford",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Milford"
 }

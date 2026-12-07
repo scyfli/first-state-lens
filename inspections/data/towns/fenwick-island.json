@@ -524,6 +524,16 @@
    "id": "454d1066d5",
    "inspections": [
     {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
+    {
      "date": "2025-04-24",
      "type": "Routine",
      "violations": [
@@ -1416,7 +1426,7 @@
   {
    "address": "1500 Coastal Hwy #1",
    "city": "Fenwick Island",
-   "id": "fdfc3da782",
+   "id": "7a2682459f",
    "inspections": [
     {
      "date": "2025-12-19",
@@ -1457,32 +1467,10 @@
        "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
       }
      ]
-    },
-    {
-     "date": "2024-11-25",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "6-501.11",
-       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      },
-      {
-       "code": "7-102.11",
-       "description": "Common Name-Working Containers"
-      }
-     ]
     }
    ],
    "mobile": false,
-   "name": "JRs Seafood Shack - Fenwick",
+   "name": "JRs Seafood Shack - Fenwick (FE)",
    "zip": "19944"
   },
   {
@@ -1921,24 +1909,6 @@
        "description": "Drying Mops"
       }
      ]
-    },
-    {
-     "date": "2024-11-19",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "5-203.12",
-       "description": "Toilets and Urinals"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -2241,6 +2211,6 @@
   }
  ],
  "slug": "fenwick-island",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Fenwick Island"
 }

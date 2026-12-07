@@ -151,7 +151,7 @@
   {
    "address": "33550 Marketplace Suite #2c",
    "city": "Bethany Beach",
-   "id": "aa9aebcf69",
+   "id": "918ff7172f",
    "inspections": [
     {
      "date": "2025-08-21",
@@ -233,7 +233,7 @@
     }
    ],
    "mobile": false,
-   "name": "Ba Roos Ice Cream",
+   "name": "Ba Roos Ice Cream - Matts Ice Cream",
    "zip": "19930"
   },
   {
@@ -339,7 +339,7 @@
   {
    "address": "6 N Pennsylvania Ave",
    "city": "Bethany Beach",
-   "id": "2048c60c54",
+   "id": "c146445439",
    "inspections": [
     {
      "date": "2026-04-24",
@@ -479,7 +479,7 @@
     }
    ],
    "mobile": false,
-   "name": "Bethany Blues - Starboard & Blues Group",
+   "name": "Bethany Blues - Bethany Beach - Starboard & Blues",
    "zip": "19930"
   },
   {
@@ -893,7 +893,7 @@
   {
    "address": "210 Garfield Parkway",
    "city": "Bethany Beach",
-   "id": "d66d38d817",
+   "id": "4e756f384c",
    "inspections": [
     {
      "date": "2026-03-13",
@@ -915,7 +915,7 @@
     }
    ],
    "mobile": false,
-   "name": "Claws Seafood House - Bethany",
+   "name": "Claws Seafood House - Bethany (FE)",
    "zip": "19930"
   },
   {
@@ -945,26 +945,6 @@
    "mobile": false,
    "name": "Clove & Cedar Coffeebar",
    "zip": "19930"
-  },
-  {
-   "address": null,
-   "city": "Bethany Beach",
-   "id": "e50644e888",
-   "inspections": [
-    {
-     "date": "2026-05-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      }
-     ]
-    }
-   ],
-   "mobile": true,
-   "name": "Coastal Freeze (MOB)",
-   "zip": null
   },
   {
    "address": "776 Garfield Parkway 776 Garfield",
@@ -1547,7 +1527,7 @@
   {
    "address": "33544 Market Place",
    "city": "Bethany Beach",
-   "id": "15efddfaf1",
+   "id": "a0e35171ff",
    "inspections": [
     {
      "date": "2025-10-08",
@@ -1595,7 +1575,7 @@
     }
    ],
    "mobile": false,
-   "name": "Fins Ale House - Bethany",
+   "name": "Fins Ale House - Bethany (FE)",
    "zip": "19930"
   },
   {
@@ -4067,7 +4047,7 @@
   {
    "address": "97 Garfield Pkwy #7",
    "city": "Bethany Beach",
-   "id": "312c9fa05e",
+   "id": "915e39d059",
    "inspections": [
     {
      "date": "2026-08-05",
@@ -4155,7 +4135,7 @@
     }
    ],
    "mobile": false,
-   "name": "Tropical Treats",
+   "name": "Tropical Treats - Matts Ice Cream",
    "zip": "19930"
   },
   {
@@ -4342,6 +4322,6 @@
   }
  ],
  "slug": "bethany-beach",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Bethany Beach"
 }

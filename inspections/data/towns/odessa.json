@@ -98,6 +98,24 @@
    "id": "eebd8ba8e1",
    "inspections": [
     {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "3-501.18",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Disposition"
+      },
+      {
+       "code": "3-501.19",
+       "description": "Time as a Public Health Control"
+      }
+     ]
+    },
+    {
      "date": "2025-09-26",
      "type": "Follow-up",
      "violations": []
@@ -195,6 +213,6 @@
   }
  ],
  "slug": "odessa",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Odessa"
 }

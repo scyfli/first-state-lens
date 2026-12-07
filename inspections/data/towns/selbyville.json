@@ -1026,7 +1026,7 @@
   {
    "address": "37234 Lighthouse Road",
    "city": "Selbyville",
-   "id": "9b4d148ed2",
+   "id": "83f2dffdca",
    "inspections": [
     {
      "date": "2025-10-20",
@@ -1092,7 +1092,7 @@
     }
    ],
    "mobile": false,
-   "name": "Fins Ale House - Selbyville",
+   "name": "Fins Ale House - Selbyville (FE)",
    "zip": "19975"
   },
   {
@@ -1509,7 +1509,7 @@
    "id": "09c589cbaa",
    "inspections": [
     {
-     "date": "2026-11-12",
+     "date": "2026-11-16",
      "type": "Routine",
      "violations": [
       {
@@ -1523,10 +1523,6 @@
       {
        "code": "4-101.11",
        "description": "Characteristics-Materials for Construction and Repair"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
       }
      ]
     },
@@ -2727,20 +2723,6 @@
        "description": "Covering Receptacles"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      },
-      {
-       "code": "6-305.11",
-       "description": "Designation-Dressing Areas and Lockers"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -3541,6 +3523,6 @@
   }
  ],
  "slug": "selbyville",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Selbyville"
 }

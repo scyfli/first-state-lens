@@ -1225,7 +1225,7 @@
    "id": "4702caa275",
    "inspections": [
     {
-     "date": "2026-11-13",
+     "date": "2026-11-18",
      "type": "Routine",
      "violations": [
       {
@@ -1235,10 +1235,6 @@
       {
        "code": "6-501.11",
        "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
-      },
-      {
-       "code": "6-501.111",
-       "description": "Controlling Pests"
       }
      ]
     },
@@ -1629,11 +1625,6 @@
        "description": "Using a Handwashing Sink-Operation and Maintenance"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Follow-up",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -2296,20 +2287,6 @@
       {
        "code": "4-101.19",
        "description": "Nonfood-Contact Surfaces"
-      },
-      {
-       "code": "4-602.13",
-       "description": "Nonfood Contact Surfaces"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-21",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
       },
       {
        "code": "4-602.13",
@@ -4330,11 +4307,6 @@
        "description": "Responsibilities of the Permit Holder"
       }
      ]
-    },
-    {
-     "date": "2024-11-21",
-     "type": "Follow-up",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -4530,7 +4502,7 @@
   {
    "address": "30181 Commerce Dr",
    "city": "Millsboro",
-   "id": "382e427c4f",
+   "id": "3187d97d0a",
    "inspections": [
     {
      "date": "2026-06-10",
@@ -4596,7 +4568,7 @@
     }
    ],
    "mobile": false,
-   "name": "Texas Roadhouse #708",
+   "name": "Texas Roadhouse #708 (FE)",
    "zip": "19966"
   },
   {
@@ -5332,17 +5304,7 @@
    "id": "c39b447ae8",
    "inspections": [
     {
-     "date": "2026-11-12",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      }
-     ]
-    },
-    {
-     "date": "2026-09-30",
+     "date": "2026-11-23",
      "type": "Routine",
      "violations": [
       {
@@ -5350,20 +5312,42 @@
        "description": "Demonstration of Knowledge"
       },
       {
-       "code": "4-602.13",
-       "description": "Nonfood Contact Surfaces"
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
       },
       {
        "code": "6-304.11",
        "description": "Mechanical-Ventilation"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-12",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.11",
+       "description": "Demonstration of Knowledge"
       },
       {
-       "code": "6-501.11",
-       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
       },
       {
-       "code": "8-405.11",
-       "description": "Timely Correction"
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      },
+      {
+       "code": "6-304.11",
+       "description": "Mechanical-Ventilation"
       }
      ]
     },
@@ -5976,16 +5960,6 @@
        "description": "Timely Correction"
       }
      ]
-    },
-    {
-     "date": "2024-11-21",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "6-304.11",
-       "description": "Mechanical-Ventilation"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -5994,6 +5968,6 @@
   }
  ],
  "slug": "millsboro",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Millsboro"
 }

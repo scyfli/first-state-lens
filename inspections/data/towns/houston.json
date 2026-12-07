@@ -26,6 +26,40 @@
    "id": "29b53f7737",
    "inspections": [
     {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-402.11",
+       "description": "Effectiveness-Hair Restraints"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      },
+      {
+       "code": "4-602.13",
+       "description": "Nonfood Contact Surfaces"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "5-501.114",
+       "description": "Using Drain Plugs"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      }
+     ]
+    },
+    {
      "date": "2026-05-26",
      "type": "Routine",
      "violations": [
@@ -194,6 +228,6 @@
   }
  ],
  "slug": "houston",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Houston"
 }

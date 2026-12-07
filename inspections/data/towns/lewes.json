@@ -18,36 +18,6 @@
        "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "3-403.11",
-       "description": "Reheating for Hot Holding"
-      },
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      },
-      {
-       "code": "8-405.11",
-       "description": "Timely Correction"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -512,7 +482,7 @@
   {
    "address": "18385 Coastal Hwy",
    "city": "Lewes",
-   "id": "59f14cf89b",
+   "id": "0e0f627709",
    "inspections": [
     {
      "date": "2026-08-31",
@@ -546,13 +516,13 @@
     }
    ],
    "mobile": false,
-   "name": "Bethany Blues - Starboard & Blues Group",
+   "name": "Bethany Blues - Lewes - Starboard & Blues Group (F",
    "zip": "19958"
   },
   {
    "address": "1007 Kings Hwy",
    "city": "Lewes",
-   "id": "276e587d9e",
+   "id": "12d94079b0",
    "inspections": [
     {
      "date": "2026-09-08",
@@ -703,7 +673,7 @@
     }
    ],
    "mobile": false,
-   "name": "Big Oyster Brewery - Lewes",
+   "name": "Big Oyster Brewery - Lewes (FE)",
    "zip": "19958"
   },
   {
@@ -1107,6 +1077,16 @@
    "id": "d4ef639b7d",
    "inspections": [
     {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      }
+     ]
+    },
+    {
      "date": "2025-03-18",
      "type": "Routine",
      "violations": [
@@ -1119,6 +1099,26 @@
    ],
    "mobile": false,
    "name": "Cape Henlopen High School Cafeteria",
+   "zip": "19958"
+  },
+  {
+   "address": "1250 Kings Hwy",
+   "city": "Lewes",
+   "id": "01e57bc889",
+   "inspections": [
+    {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-501.11",
+       "description": "Repairing-Premises, Structures, Attachments, and Fixtures-Methods"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Cape Henlopen High School Culinary Classroom",
    "zip": "19958"
   },
   {
@@ -1765,7 +1765,7 @@
   {
    "address": "109 West Market Street",
    "city": "Lewes",
-   "id": "c9f2865e8d",
+   "id": "e4fbddeba5",
    "inspections": [
     {
      "date": "2026-04-14",
@@ -1811,7 +1811,7 @@
     }
    ],
    "mobile": false,
-   "name": "EGGCELLENT",
+   "name": "EGGCELLENT Lewes",
    "zip": "19958"
   },
   {
@@ -2758,7 +2758,7 @@
   {
    "address": "213 Anglers Rd",
    "city": "Lewes",
-   "id": "980487b05e",
+   "id": "0d14bc4ea5",
    "inspections": [
     {
      "date": "2026-07-07",
@@ -2846,7 +2846,7 @@
     }
    ],
    "mobile": false,
-   "name": "Irish Eyes Pub & Restaurant - Lewes",
+   "name": "Irish Eyes Pub & Restaurant - Lewes (FE)",
    "zip": "19958"
   },
   {
@@ -2890,7 +2890,7 @@
   {
    "address": "1551 Savannah Road",
    "city": "Lewes",
-   "id": "e34367d5e4",
+   "id": "60921fdba7",
    "inspections": [
     {
      "date": "2026-04-21",
@@ -2928,7 +2928,7 @@
     }
    ],
    "mobile": false,
-   "name": "Kick-n-chicken",
+   "name": "Kick-n-chicken (FE)",
    "zip": "19958"
   },
   {
@@ -3140,64 +3140,6 @@
       {
        "code": "8-405.11",
        "description": "Timely Correction"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-307.11",
-       "description": "Miscellaneous Sources of Contamination"
-      },
-      {
-       "code": "4-302.13",
-       "description": "Temperature Measuring Devices, Manual and Mechanical Warewashing"
-      },
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      },
-      {
-       "code": "4-501.12",
-       "description": "Cutting Surfaces"
-      },
-      {
-       "code": "4-703.11",
-       "description": "Hot Water and Chemical-Methods"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      },
-      {
-       "code": "6-202.13",
-       "description": "Insect Control Devices, Design and Installation"
-      },
-      {
-       "code": "6-202.15",
-       "description": "Outer Openings, Protected"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      },
-      {
-       "code": "6-301.14",
-       "description": "Handwashing Signage"
-      },
-      {
-       "code": "7-201.11",
-       "description": "Separation-Storage"
       }
      ]
     }
@@ -3693,7 +3635,7 @@
   {
    "address": "611 Savannah Rd",
    "city": "Lewes",
-   "id": "31fd576696",
+   "id": "0934a7e764",
    "inspections": [
     {
      "date": "2025-01-24",
@@ -3716,7 +3658,7 @@
     }
    ],
    "mobile": false,
-   "name": "Lloyds Food Rite Market",
+   "name": "Lloyds IGA Inc",
    "zip": "19958"
   },
   {
@@ -3741,20 +3683,6 @@
       {
        "code": "4-501.12",
        "description": "Cutting Surfaces"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-307.11",
-       "description": "Miscellaneous Sources of Contamination"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
       }
      ]
     }
@@ -5146,38 +5074,6 @@
    "zip": null
   },
   {
-   "address": "516 E Savannah Rd",
-   "city": "Lewes",
-   "id": "ec102bb10f",
-   "inspections": [
-    {
-     "date": "2024-11-19",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-101.11",
-       "description": "Safe, Unadulterated and Honestly Presented"
-      },
-      {
-       "code": "3-301.11",
-       "description": "Preventing Contamination from Hands"
-      },
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "6-301.14",
-       "description": "Handwashing Signage"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "The Pig & Publican",
-   "zip": "19958"
-  },
-  {
    "address": "720 Kings Hwy",
    "city": "Lewes",
    "id": "7d5cd97647",
@@ -5773,6 +5669,6 @@
   }
  ],
  "slug": "lewes",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Lewes"
 }

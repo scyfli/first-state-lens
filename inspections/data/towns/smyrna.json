@@ -1204,32 +1204,6 @@
        "description": "Conditions of Use"
       }
      ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "4-205.10",
-       "description": "Food Equipment, Certification and Classification"
-      },
-      {
-       "code": "4-602.12",
-       "description": "Cooking and Baking Equipment"
-      },
-      {
-       "code": "5-501.114",
-       "description": "Using Drain Plugs"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -1242,13 +1216,9 @@
    "id": "648793de54",
    "inspections": [
     {
-     "date": "2026-11-05",
+     "date": "2026-11-02",
      "type": "Routine",
      "violations": [
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
       {
        "code": "4-601.11",
        "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
@@ -1843,6 +1813,21 @@
    "zip": "19977"
   },
   {
+   "address": "2 North Main Street",
+   "city": "Smyrna",
+   "id": "a3db3828b8",
+   "inspections": [
+    {
+     "date": "2026-11-24",
+     "type": "Complaint",
+     "violations": []
+    }
+   ],
+   "mobile": false,
+   "name": "Dixies Down Home Cooking Smyrna",
+   "zip": "19977"
+  },
+  {
    "address": "Smyrna Mart Shopping Center",
    "city": "Smyrna",
    "id": "d6a2935766",
@@ -2027,48 +2012,6 @@
        "description": "Responsibilities of the Permit Holder"
       }
      ]
-    },
-    {
-     "date": "2024-11-22",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "2-402.11",
-       "description": "Effectiveness-Hair Restraints"
-      },
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
-      },
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "4-204.112",
-       "description": "Temperature Measuring Devices-Functionality"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "5-205.15",
-       "description": "System Maintained in Good Repair"
-      },
-      {
-       "code": "6-501.113",
-       "description": "Storing Maintenance Tools"
-      },
-      {
-       "code": "8-304.11",
-       "description": "Responsibilities of the Permit Holder"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -2158,6 +2101,20 @@
    "city": "Smyrna",
    "id": "3a3bb10d6f",
    "inspections": [
+    {
+     "date": "2026-11-24",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      },
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      }
+     ]
+    },
     {
      "date": "2026-08-03",
      "type": "Routine",
@@ -4173,6 +4130,24 @@
    "id": "8bb1f4f899",
    "inspections": [
     {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      },
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
+    {
      "date": "2026-02-20",
      "type": "Routine",
      "violations": [
@@ -4611,6 +4586,16 @@
    "id": "29d9447953",
    "inspections": [
     {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-501.11",
+       "description": "Good Repair and Proper Adjustment-Equipment"
+      }
+     ]
+    },
+    {
      "date": "2026-05-27",
      "type": "Routine",
      "violations": [
@@ -5012,36 +4997,6 @@
       {
        "code": "8-304.11",
        "description": "Responsibilities of the Permit Holder"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-25",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "3-501.13",
-       "description": "Thawing"
-      },
-      {
-       "code": "4-101.19",
-       "description": "Nonfood-Contact Surfaces"
-      },
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-202.15",
-       "description": "Outer Openings, Protected"
       }
      ]
     }
@@ -6071,6 +6026,6 @@
   }
  ],
  "slug": "smyrna",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Smyrna"
 }

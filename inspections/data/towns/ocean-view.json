@@ -27,7 +27,7 @@
   {
    "address": "2 Town Road",
    "city": "Ocean View",
-   "id": "58a38aaa68",
+   "id": "0376570723",
    "inspections": [
     {
      "date": "2025-07-23",
@@ -53,7 +53,7 @@
     }
    ],
    "mobile": false,
-   "name": "Bethany Beach Fitness LLC",
+   "name": "Bethany Beach Fitness LLC (Closed)",
    "zip": "19970"
   },
   {
@@ -153,58 +153,6 @@
    "zip": "19970"
   },
   {
-   "address": "30234 Cedar Neck Road",
-   "city": "Ocean View",
-   "id": "daf2acff51",
-   "inspections": [
-    {
-     "date": "2024-11-21",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "2-201.11",
-       "description": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees"
-      },
-      {
-       "code": "3-101.11",
-       "description": "Safe, Unadulterated and Honestly Presented"
-      },
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
-      },
-      {
-       "code": "3-403.11",
-       "description": "Reheating for Hot Holding"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-205.10",
-       "description": "Food Equipment, Certification and Classification"
-      },
-      {
-       "code": "7-102.11",
-       "description": "Common Name-Working Containers"
-      },
-      {
-       "code": "7-201.11",
-       "description": "Separation-Storage"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Cedar Land & Sea Kitchen",
-   "zip": "19970"
-  },
-  {
    "address": "30637 Cedar Neck Rd",
    "city": "Ocean View",
    "id": "f5b13500af",
@@ -237,6 +185,16 @@
    "city": "Ocean View",
    "id": "8e7ec03753",
    "inspections": [
+    {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
     {
      "date": "2025-04-21",
      "type": "Routine",
@@ -1570,26 +1528,6 @@
    "zip": "19970"
   },
   {
-   "address": "84 Atlantic Ave",
-   "city": "Ocean View",
-   "id": "6cf17ef94a",
-   "inspections": [
-    {
-     "date": "2024-11-21",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "The Caf+ on 26 - The Caf+ on 26 Inc",
-   "zip": "19970"
-  },
-  {
    "address": "38430 Resort Rv Circle",
    "city": "Ocean View",
    "id": "60ae5753ee",
@@ -1674,6 +1612,6 @@
   }
  ],
  "slug": "ocean-view",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Ocean View"
 }

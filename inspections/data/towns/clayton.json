@@ -157,11 +157,6 @@
     {
      "date": "2026-11-12",
      "type": "Routine",
-     "violations": []
-    },
-    {
-     "date": "2026-11-06",
-     "type": "Routine",
      "violations": [
       {
        "code": "2-102.12",
@@ -619,6 +614,6 @@
   }
  ],
  "slug": "clayton",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Clayton"
 }

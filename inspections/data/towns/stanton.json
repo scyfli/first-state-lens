@@ -36,20 +36,6 @@
      "date": "2024-12-02",
      "type": "Follow-up",
      "violations": []
-    },
-    {
-     "date": "2024-11-19",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "6-501.111",
-       "description": "Controlling Pests"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -190,6 +176,6 @@
   }
  ],
  "slug": "stanton",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Stanton"
 }

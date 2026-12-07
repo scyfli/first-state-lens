@@ -388,16 +388,6 @@
        "description": "Equipment Food-Contact Surfaces and Utensils-Frequency"
       }
      ]
-    },
-    {
-     "date": "2024-11-21",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -514,6 +504,6 @@
   }
  ],
  "slug": "townsend",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Townsend"
 }

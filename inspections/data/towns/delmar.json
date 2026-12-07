@@ -206,6 +206,16 @@
    "id": "2fcfe8ccec",
    "inspections": [
     {
+     "date": "2026-11-24",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      }
+     ]
+    },
+    {
      "date": "2026-03-12",
      "type": "Routine",
      "violations": [
@@ -246,6 +256,6 @@
   }
  ],
  "slug": "delmar",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Delmar"
 }

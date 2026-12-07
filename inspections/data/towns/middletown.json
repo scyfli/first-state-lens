@@ -132,16 +132,6 @@
        "description": "Thawing"
       }
      ]
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -234,20 +224,6 @@
       {
        "code": "4-501.110",
        "description": "Mechanical Warewashing Equipment, Wash Solution Temperature"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-22",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.11",
-       "description": "Frozen Food"
-      },
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
       }
      ]
     }
@@ -792,7 +768,7 @@
   {
    "address": "600 Ash Blvd",
    "city": "Middletown",
-   "id": "ef6254dcb4",
+   "id": "0fb6d36738",
    "inspections": [
     {
      "date": "2026-05-19",
@@ -828,7 +804,7 @@
     }
    ],
    "mobile": false,
-   "name": "Burger King - Cape King LLC - #103",
+   "name": "Burger King - Cape King LLC - #11636",
    "zip": "19709"
   },
   {
@@ -1101,10 +1077,48 @@
    "zip": "19709"
   },
   {
+   "address": "501 Merrimac Avenue",
+   "city": "Middletown",
+   "id": "384b1c6695",
+   "inspections": [
+    {
+     "date": "2026-11-12",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-302.12",
+       "description": "Food Temperature Measuring Devices"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Chilis Restaurant",
+   "zip": "19709"
+  },
+  {
    "address": "484 E Main St",
    "city": "Middletown",
    "id": "13562f1017",
    "inspections": [
+    {
+     "date": "2026-11-12",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-304.11",
+       "description": "Food Contact with Equipment, Utensils, and Linens"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      },
+      {
+       "code": "3-403.11",
+       "description": "Reheating for Hot Holding"
+      }
+     ]
+    },
     {
      "date": "2025-08-26",
      "type": "Routine",
@@ -2256,7 +2270,7 @@
   {
    "address": "109 Patriot Drive",
    "city": "Middletown",
-   "id": "889e9c6d57",
+   "id": "7d35042c86",
    "inspections": [
     {
      "date": "2026-08-17",
@@ -2317,7 +2331,7 @@
     }
    ],
    "mobile": false,
-   "name": "First State Brewing Company",
+   "name": "First State Brewing Company - Middletown",
    "zip": "19709"
   },
   {
@@ -2628,28 +2642,6 @@
       {
        "code": "5-205.11",
        "description": "Using a Handwashing Sink-Operation and Maintenance"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      },
-      {
-       "code": "6-301.14",
-       "description": "Handwashing Signage"
       }
      ]
     }
@@ -3440,11 +3432,6 @@
        "description": "Handwashing Signage"
       }
      ]
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Follow-up",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -3944,12 +3931,7 @@
     {
      "date": "2026-11-12",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "3-602.12",
-       "description": "Other Forms of Information"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-10-29",
@@ -5355,16 +5337,6 @@
        "description": "Sanitizing Solutions, Testing Devices"
       }
      ]
-    },
-    {
-     "date": "2024-11-22",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "5-402.12",
-       "description": "Grease Trap"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -5823,16 +5795,6 @@
        "description": "Cleaning Floors, Dustless Methods"
       }
      ]
-    },
-    {
-     "date": "2024-11-19",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "6-201.11",
-       "description": "Floors, Walls and Ceilings-Cleanability"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -6232,16 +6194,6 @@
     {
      "date": "2025-12-17",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-22",
-     "type": "Follow-up",
      "violations": [
       {
        "code": "2-102.12",
@@ -6688,6 +6640,16 @@
    "id": "b47c7350c9",
    "inspections": [
     {
+     "date": "2026-11-12",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-304.11",
+       "description": "Food Contact with Equipment, Utensils, and Linens"
+      }
+     ]
+    },
+    {
      "date": "2025-04-29",
      "type": "Follow-up",
      "violations": [
@@ -6807,7 +6769,7 @@
   {
    "address": "741 Middletown Warwick Road",
    "city": "Middletown",
-   "id": "e9fddd108d",
+   "id": "29d29b1e4a",
    "inspections": [
     {
      "date": "2026-04-23",
@@ -6870,7 +6832,7 @@
     }
    ],
    "mobile": false,
-   "name": "Texas Roadhouse #499",
+   "name": "Texas Roadhouse #499 (FE)",
    "zip": "19701"
   },
   {
@@ -6898,6 +6860,16 @@
    "city": "Middletown",
    "id": "bb6df360c4",
    "inspections": [
+    {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      }
+     ]
+    },
     {
      "date": "2025-09-23",
      "type": "Routine",
@@ -7463,6 +7435,6 @@
   }
  ],
  "slug": "middletown",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Middletown"
 }

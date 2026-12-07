@@ -1543,6 +1543,20 @@
    "id": "b89677b610",
    "inspections": [
     {
+     "date": "2026-11-24",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      },
+      {
+       "code": "4-903.11",
+       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
+      }
+     ]
+    },
+    {
      "date": "2025-07-22",
      "type": "Routine",
      "violations": [
@@ -1844,7 +1858,7 @@
   {
    "address": "167 Rehoboth Ave",
    "city": "Rehoboth Beach",
-   "id": "a38c58fde3",
+   "id": "126df955e7",
    "inspections": [
     {
      "date": "2026-08-24",
@@ -1868,7 +1882,7 @@
     }
    ],
    "mobile": false,
-   "name": "Claws Crab House - Rehoboth Ave",
+   "name": "Claws Crab House - Rehoboth Ave (FE)",
    "zip": "19971"
   },
   {
@@ -3151,16 +3165,6 @@
    "id": "173c376475",
    "inspections": [
     {
-     "date": "2026-05-29",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      }
-     ]
-    },
-    {
      "date": "2026-05-20",
      "type": "Routine",
      "violations": [
@@ -3246,6 +3250,16 @@
    "city": "Rehoboth Beach",
    "id": "918858fa9d",
    "inspections": [
+    {
+     "date": "2026-05-29",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      }
+     ]
+    },
     {
      "date": "2025-05-27",
      "type": "Routine",
@@ -3498,7 +3512,7 @@
   {
    "address": "19730 Coastal Hwy Unit 103",
    "city": "Rehoboth Beach",
-   "id": "c94c2c7372",
+   "id": "17deeb4e49",
    "inspections": [
     {
      "date": "2026-07-08",
@@ -3580,7 +3594,7 @@
     }
    ],
    "mobile": false,
-   "name": "Eggcellent RB LLC",
+   "name": "EGGCELLENT Rehoboth Beach",
    "zip": "19971"
   },
   {
@@ -3681,6 +3695,16 @@
    "id": "4e35e93427",
    "inspections": [
     {
+     "date": "2026-11-17",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-501.16",
+       "description": "Drying Mops"
+      }
+     ]
+    },
+    {
      "date": "2025-08-26",
      "type": "Routine",
      "violations": [
@@ -3750,7 +3774,7 @@
   {
    "address": "19269 Coastal Hwy",
    "city": "Rehoboth Beach",
-   "id": "44f21f2d9c",
+   "id": "5b536df43b",
    "inspections": [
     {
      "date": "2026-10-15",
@@ -3796,13 +3820,13 @@
     }
    ],
    "mobile": false,
-   "name": "Fins Ale House & Raw Bar - Rehoboth Rt1",
+   "name": "Fins Ale House & Raw Bar - Rehoboth Rt1 (FE)",
    "zip": "19971"
   },
   {
    "address": "243 Rehoboth Avenue",
    "city": "Rehoboth Beach",
-   "id": "b9ca15bd75",
+   "id": "771f4c1555",
    "inspections": [
     {
      "date": "2025-08-14",
@@ -3852,7 +3876,7 @@
     }
    ],
    "mobile": false,
-   "name": "Fins Fish House & Raw Bar - Rehoboth Ave",
+   "name": "Fins Fish House & Raw Bar - Rehoboth Ave (FE)",
    "zip": "19971"
   },
   {
@@ -4625,7 +4649,7 @@
   {
    "address": "50 C Wilmington Ave",
    "city": "Rehoboth Beach",
-   "id": "d8f3ba340d",
+   "id": "a47c780b8f",
    "inspections": [
     {
      "date": "2026-03-10",
@@ -4695,7 +4719,7 @@
     }
    ],
    "mobile": false,
-   "name": "Henlopen City Oyster House",
+   "name": "Henlopen City Oyster House (FE)",
    "zip": "19971"
   },
   {
@@ -5813,7 +5837,7 @@
   {
    "address": "247 Rehoboth Ave",
    "city": "Rehoboth Beach",
-   "id": "d5e657054a",
+   "id": "011a73a7c9",
    "inspections": [
     {
      "date": "2026-04-30",
@@ -5845,7 +5869,7 @@
     }
    ],
    "mobile": false,
-   "name": "Lupo Di Mare - SoDel Concepts II LLC",
+   "name": "Lupo Di Mare - SoDel Concepts II LLC (FE)",
    "zip": "19971"
   },
   {
@@ -8618,6 +8642,20 @@
    "id": "a89652b7b8",
    "inspections": [
     {
+     "date": "2026-11-24",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "8-201.11",
+       "description": "When Plans Are Required"
+      },
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
+    {
      "date": "2025-06-26",
      "type": "Routine",
      "violations": [
@@ -9322,16 +9360,6 @@
        "description": "Surface Characteristics-Indoor Areas"
       }
      ]
-    },
-    {
-     "date": "2024-11-21",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-903.11",
-       "description": "Equipment, Utensils, Linens and Single-Service and Single-Use Articles Storing"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -9799,7 +9827,7 @@
   {
    "address": "33 Wilmington Avenue",
    "city": "Rehoboth Beach",
-   "id": "56135604ea",
+   "id": "cee484ef6d",
    "inspections": [
     {
      "date": "2025-06-26",
@@ -9813,7 +9841,7 @@
     }
    ],
    "mobile": false,
-   "name": "Zava Cafe Rehoboth - LAGO Hospitality Group LLC",
+   "name": "Zava Cafe Rehoboth - LAGO Hospitality Group LLC (C",
    "zip": "19971"
   },
   {
@@ -9856,6 +9884,6 @@
   }
  ],
  "slug": "rehoboth-beach",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Rehoboth Beach"
 }

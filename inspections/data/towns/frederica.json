@@ -811,28 +811,6 @@
        "description": "Toilet Room Receptacle, Covered"
       }
      ]
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "5-202.13",
-       "description": "Backflow Prevention, Air Gap"
-      },
-      {
-       "code": "5-501.17",
-       "description": "Toilet Room Receptacle, Covered"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -919,6 +897,6 @@
   }
  ],
  "slug": "frederica",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Frederica"
 }

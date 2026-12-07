@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T22:15:09Z",
+  "generated_at": "2026-12-07T22:41:22Z",
   "fiscal_year": 2026,
   "scope": "place_of_performance=DE",
   "scope_note": "Money spent in Delaware (place of performance), not money to Delaware-based recipients.",
   "counts": {
-    "contracts": 3653,
-    "grants": 2130,
-    "direct_payments": 3151,
+    "contracts": 3813,
+    "grants": 2138,
+    "direct_payments": 3150,
     "loans": 882,
     "idvs": 0,
     "other": 539
   },
-  "total_awards": 10355,
+  "total_awards": 10522,
   "top_contracts": [
     {
       "recipient": "AGATE CONSTRUCTION COMPANY, INC.",
@@ -81,7 +81,7 @@
     },
     {
       "recipient": "DAWSON ENTERPRISES, INC.",
-      "amount": 16583332.32,
+      "amount": 16670852.29,
       "agency": "Department of Defense",
       "type": "\u2014"
     },
@@ -98,8 +98,8 @@
       "type": "\u2014"
     },
     {
-      "recipient": "CAESAR RODNEY SCHOOL DISTRICT",
-      "amount": 11977355.82,
+      "recipient": "CURTIN MARITIME CORP",
+      "amount": 14961773.01,
       "agency": "Department of Defense",
       "type": "\u2014"
     }

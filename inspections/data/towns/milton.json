@@ -661,127 +661,20 @@
    "zip": "19968"
   },
   {
-   "address": "110 Union St",
-   "city": "Milton",
-   "id": "457bc1949c",
-   "inspections": [
-    {
-     "date": "2026-07-27",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-101.16",
-       "description": "Sponges Use Limitation"
-      }
-     ]
-    },
-    {
-     "date": "2026-07-27",
-     "type": "Complaint",
-     "violations": []
-    },
-    {
-     "date": "2025-06-27",
-     "type": "Follow-up",
-     "violations": [
-      {
-       "code": "4-101.11",
-       "description": "Characteristics-Materials for Construction and Repair"
-      },
-      {
-       "code": "4-302.12",
-       "description": "Food Temperature Measuring Devices"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-303.11",
-       "description": "Intensity-Lighting"
-      },
-      {
-       "code": "6-501.111",
-       "description": "Controlling Pests"
-      },
-      {
-       "code": "6-501.114",
-       "description": "Maintaining Premises, Unnecessary Items and Litter"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      },
-      {
-       "code": "6-501.16",
-       "description": "Drying Mops"
-      },
-      {
-       "code": "7-202.12",
-       "description": "Conditions of Use"
-      }
-     ]
-    },
-    {
-     "date": "2025-06-13",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-101.11",
-       "description": "Characteristics-Materials for Construction and Repair"
-      },
-      {
-       "code": "4-302.12",
-       "description": "Food Temperature Measuring Devices"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-303.11",
-       "description": "Intensity-Lighting"
-      },
-      {
-       "code": "6-501.111",
-       "description": "Controlling Pests"
-      },
-      {
-       "code": "6-501.114",
-       "description": "Maintaining Premises, Unnecessary Items and Litter"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      },
-      {
-       "code": "6-501.16",
-       "description": "Drying Mops"
-      },
-      {
-       "code": "7-202.12",
-       "description": "Conditions of Use"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Milton Theatre (the)",
-   "zip": "19968"
-  },
-  {
    "address": "618 Mulberry Street",
    "city": "Milton",
    "id": "abf42fdbb1",
    "inspections": [
+    {
+     "date": "2026-11-20",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-305.11",
+       "description": "Food Storage-Preventing Contamination from the Premises"
+      }
+     ]
+    },
     {
      "date": "2025-12-19",
      "type": "Routine",
@@ -1148,6 +1041,123 @@
    "zip": "19968"
   },
   {
+   "address": "110 Union St",
+   "city": "Milton",
+   "id": "c9c6bee8d0",
+   "inspections": [
+    {
+     "date": "2026-07-27",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-101.16",
+       "description": "Sponges Use Limitation"
+      }
+     ]
+    },
+    {
+     "date": "2026-07-27",
+     "type": "Complaint",
+     "violations": []
+    },
+    {
+     "date": "2025-06-27",
+     "type": "Follow-up",
+     "violations": [
+      {
+       "code": "4-101.11",
+       "description": "Characteristics-Materials for Construction and Repair"
+      },
+      {
+       "code": "4-302.12",
+       "description": "Food Temperature Measuring Devices"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "6-303.11",
+       "description": "Intensity-Lighting"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      },
+      {
+       "code": "6-501.114",
+       "description": "Maintaining Premises, Unnecessary Items and Litter"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      },
+      {
+       "code": "6-501.16",
+       "description": "Drying Mops"
+      },
+      {
+       "code": "7-202.12",
+       "description": "Conditions of Use"
+      }
+     ]
+    },
+    {
+     "date": "2025-06-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-101.11",
+       "description": "Characteristics-Materials for Construction and Repair"
+      },
+      {
+       "code": "4-302.12",
+       "description": "Food Temperature Measuring Devices"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "6-303.11",
+       "description": "Intensity-Lighting"
+      },
+      {
+       "code": "6-501.111",
+       "description": "Controlling Pests"
+      },
+      {
+       "code": "6-501.114",
+       "description": "Maintaining Premises, Unnecessary Items and Litter"
+      },
+      {
+       "code": "6-501.12",
+       "description": "Cleaning, Frequency and Restrictions"
+      },
+      {
+       "code": "6-501.16",
+       "description": "Drying Mops"
+      },
+      {
+       "code": "7-202.12",
+       "description": "Conditions of Use"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "The Milton Theatre (FE)",
+   "zip": "19968"
+  },
+  {
    "address": "76394 Samuel Paynters Blvd",
    "city": "Milton",
    "id": "e0c7f1bd93",
@@ -1177,30 +1187,6 @@
    ],
    "mobile": false,
    "name": "The Nook (Closed)",
-   "zip": "19968"
-  },
-  {
-   "address": "105 Federal Street",
-   "city": "Milton",
-   "id": "152aec36a0",
-   "inspections": [
-    {
-     "date": "2024-11-22",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-602.11",
-       "description": "Food Labels"
-      },
-      {
-       "code": "4-101.11",
-       "description": "Characteristics-Materials for Construction and Repair"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "The Noshery (Closed)",
    "zip": "19968"
   },
   {
@@ -1405,6 +1391,6 @@
   }
  ],
  "slug": "milton",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Milton"
 }

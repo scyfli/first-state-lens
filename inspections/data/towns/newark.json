@@ -215,7 +215,17 @@
    "id": "74a51c11d0",
    "inspections": [
     {
-     "date": "2026-11-09",
+     "date": "2026-11-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-23",
      "type": "Routine",
      "violations": [
       {
@@ -486,6 +496,20 @@
    "id": "ba0fe9cc24",
    "inspections": [
     {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-501.18",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Disposition"
+      },
+      {
+       "code": "4-302.12",
+       "description": "Food Temperature Measuring Devices"
+      }
+     ]
+    },
+    {
      "date": "2026-04-17",
      "type": "Routine",
      "violations": [
@@ -618,68 +642,6 @@
       {
        "code": "6-501.14",
        "description": "Cleaning Ventilation Systems, Nuisance and Discharge Prohibition"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-22",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-205.10",
-       "description": "Food Equipment, Certification and Classification"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      },
-      {
-       "code": "6-501.114",
-       "description": "Maintaining Premises, Unnecessary Items and Litter"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-21",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "8-301.11",
-       "description": "Prerequisite for Operation"
-      },
-      {
-       "code": "8-404.11",
-       "description": "Ceasing Operations and Reporting"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "8-301.11",
-       "description": "Prerequisite for Operation"
-      },
-      {
-       "code": "8-404.11",
-       "description": "Ceasing Operations and Reporting"
       }
      ]
     }
@@ -850,16 +812,6 @@
       {
        "code": "6-301.11",
        "description": "Handwashing Cleanser, Availability"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
       }
      ]
     }
@@ -1532,9 +1484,9 @@
    "zip": "19711"
   },
   {
-   "address": "715 Christiana Mall",
+   "address": "340 Christiana Mall",
    "city": "Newark",
-   "id": "8c8e801d45",
+   "id": "4aba280e30",
    "inspections": [
     {
      "date": "2025-01-24",
@@ -1939,36 +1891,6 @@
       {
        "code": "4-302.12",
        "description": "Food Temperature Measuring Devices"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-26",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-302.12",
-       "description": "Food Temperature Measuring Devices"
-      },
-      {
-       "code": "4-602.12",
-       "description": "Cooking and Baking Equipment"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
       }
      ]
     }
@@ -2514,6 +2436,30 @@
    "mobile": false,
    "name": "Burger King - Rackson Restaurants LLC - #12351",
    "zip": "19702"
+  },
+  {
+   "address": "108 Louviers Dr",
+   "city": "Newark",
+   "id": "d95a1a6f79",
+   "inspections": [
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-302.11",
+       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
+      },
+      {
+       "code": "3-602.11",
+       "description": "Food Labels"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Cacciatori Pizza & Pasta",
+   "zip": "19711"
   },
   {
    "address": "230 E Main St Suite 209",
@@ -3250,11 +3196,6 @@
        "description": "Handwashing Signage"
       }
      ]
-    },
-    {
-     "date": "2024-11-22",
-     "type": "Follow-up",
-     "violations": []
     }
    ],
    "mobile": false,
@@ -3726,30 +3667,6 @@
    ],
    "mobile": false,
    "name": "Christiana Shell- 1148 Christiana Rd",
-   "zip": "19713"
-  },
-  {
-   "address": "801 Christiana Rd",
-   "city": "Newark",
-   "id": "8e2869b8a5",
-   "inspections": [
-    {
-     "date": "2024-11-21",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Christiana Skating Center",
    "zip": "19713"
   },
   {
@@ -5198,6 +5115,44 @@
    "zip": "19702"
   },
   {
+   "address": "60 North College Avenue",
+   "city": "Newark",
+   "id": "49320c35e9",
+   "inspections": [
+    {
+     "date": "2026-11-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "DOMINOS - PENN STREET PIZZA INC - #4401",
+   "zip": "19711"
+  },
+  {
    "address": "12 Polly Drummond Hill Rd",
    "city": "Newark",
    "id": "3e98d0cc31",
@@ -5509,26 +5464,6 @@
    "zip": "19713"
   },
   {
-   "address": "100 Four Seasons Parkway",
-   "city": "Newark",
-   "id": "0076a394fe",
-   "inspections": [
-    {
-     "date": "2024-11-21",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Dunkin - Dunkin - #352745",
-   "zip": "19702"
-  },
-  {
    "address": "4639 Ogletown Stanton Rd",
    "city": "Newark",
    "id": "a8e47d4e2f",
@@ -5670,10 +5605,40 @@
    "zip": "19702"
   },
   {
+   "address": "1002 S College Ave",
+   "city": "Newark",
+   "id": "588f5da7e3",
+   "inspections": [
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Dunkin Donuts",
+   "zip": "19713"
+  },
+  {
    "address": "51 E Main St",
    "city": "Newark",
    "id": "78eb909dc0",
    "inspections": [
+    {
+     "date": "2026-11-24",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      }
+     ]
+    },
     {
      "date": "2026-01-06",
      "type": "Routine",
@@ -6218,21 +6183,59 @@
    "zip": "19702"
   },
   {
+   "address": "1240 Capitol Trail",
+   "city": "Newark",
+   "id": "c698dfec19",
+   "inspections": [
+    {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-304.11",
+       "description": "Food Contact with Equipment, Utensils, and Linens"
+      },
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      },
+      {
+       "code": "6-303.11",
+       "description": "Intensity-Lighting"
+      }
+     ]
+    },
+    {
+     "date": "2026-03-04",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-401.11",
+       "description": "Eating, Drinking, or Using Tobacco"
+      }
+     ]
+    }
+   ],
+   "mobile": false,
+   "name": "Express Wings & Pizza of Newark",
+   "zip": "19711"
+  },
+  {
    "address": "121 S Main St",
    "city": "Newark",
    "id": "c457e90510",
    "inspections": [
     {
-     "date": "2026-11-09",
+     "date": "2026-11-12",
      "type": "Routine",
      "violations": [
       {
        "code": "5-103.11",
        "description": "Capacity-Quantity and Availability"
-      },
-      {
-       "code": "5-205.11",
-       "description": "Using a Handwashing Sink-Operation and Maintenance"
       }
      ]
     },
@@ -6383,6 +6386,11 @@
    "id": "24bdf38160",
    "inspections": [
     {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": []
+    },
+    {
      "date": "2026-11-10",
      "type": "Routine",
      "violations": [
@@ -6393,10 +6401,6 @@
       {
        "code": "4-601.11",
        "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
       }
      ]
     },
@@ -6484,20 +6488,6 @@
       {
        "code": "3-501.18",
        "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Disposition"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-19",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "4-204.112",
-       "description": "Temperature Measuring Devices-Functionality"
       },
       {
        "code": "6-301.11",
@@ -7014,6 +7004,16 @@
    "id": "859286cd94",
    "inspections": [
     {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      }
+     ]
+    },
+    {
      "date": "2025-10-27",
      "type": "Routine",
      "violations": [
@@ -7269,6 +7269,28 @@
    "city": "Newark",
    "id": "62302ad748",
    "inspections": [
+    {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "5-205.11",
+       "description": "Using a Handwashing Sink-Operation and Maintenance"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      }
+     ]
+    },
     {
      "date": "2026-01-06",
      "type": "Routine",
@@ -7674,21 +7696,6 @@
    "mobile": false,
    "name": "Halal Food Junction (Closed)",
    "zip": "19702"
-  },
-  {
-   "address": "240 E Delaware Ave",
-   "city": "Newark",
-   "id": "474cec3895",
-   "inspections": [
-    {
-     "date": "2024-11-26",
-     "type": "Follow-up",
-     "violations": []
-    }
-   ],
-   "mobile": false,
-   "name": "Halal Gyro Kabob House",
-   "zip": "19711"
   },
   {
    "address": "2515 Kirkwood Hwy",
@@ -8658,18 +8665,9 @@
    "id": "56b4e37ba9",
    "inspections": [
     {
-     "date": "2026-11-10",
+     "date": "2026-11-12",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "4-601.11",
-       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-10-28",
@@ -9652,24 +9650,6 @@
       {
        "code": "5-205.11",
        "description": "Using a Handwashing Sink-Operation and Maintenance"
-      },
-      {
-       "code": "6-501.12",
-       "description": "Cleaning, Frequency and Restrictions"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-302.11",
-       "description": "Packaged and Unpackaged Food-Separation, Packaging, and Segregation"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
       },
       {
        "code": "6-501.12",
@@ -10703,20 +10683,6 @@
        "description": "Handwashing Cleanser, Availability"
       }
      ]
-    },
-    {
-     "date": "2024-11-22",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
-      },
-      {
-       "code": "6-301.12",
-       "description": "Hand Drying Provision"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -10994,6 +10960,34 @@
    "id": "68ac87f57d",
    "inspections": [
     {
+     "date": "2026-11-30",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-16",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-501.19",
+       "description": "Time as a Public Health Control"
+      },
+      {
+       "code": "4-302.14",
+       "description": "Sanitizing Solutions, Testing Devices"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      }
+     ]
+    },
+    {
      "date": "2025-11-04",
      "type": "Routine",
      "violations": [
@@ -11215,6 +11209,28 @@
    "id": "02d028ea35",
    "inspections": [
     {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-501.19",
+       "description": "Time as a Public Health Control"
+      },
+      {
+       "code": "4-601.11",
+       "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
+      },
+      {
+       "code": "6-301.11",
+       "description": "Handwashing Cleanser, Availability"
+      },
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      }
+     ]
+    },
+    {
      "date": "2025-11-10",
      "type": "Follow-up",
      "violations": []
@@ -11434,28 +11450,6 @@
       {
        "code": "4-601.11",
        "description": "Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-102.11",
-       "description": "Demonstration of Knowledge"
-      },
-      {
-       "code": "2-102.12",
-       "description": "Certified Food Protection Manager"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
-      },
-      {
-       "code": "6-301.11",
-       "description": "Handwashing Cleanser, Availability"
       }
      ]
     }
@@ -13606,6 +13600,16 @@
    "id": "8816bfdb40",
    "inspections": [
     {
+     "date": "2026-11-19",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-501.19",
+       "description": "Time as a Public Health Control"
+      }
+     ]
+    },
+    {
      "date": "2025-11-05",
      "type": "Routine",
      "violations": [
@@ -14081,7 +14085,7 @@
   {
    "address": "1700 Capitol Trail",
    "city": "Newark",
-   "id": "3efe357c36",
+   "id": "8a681fbee5",
    "inspections": [
     {
      "date": "2025-11-10",
@@ -14135,7 +14139,7 @@
     }
    ],
    "mobile": false,
-   "name": "Popeyes Chicken & Biscuits",
+   "name": "Popeyes Chicken & Biscuits (Closed)",
    "zip": "19711"
   },
   {
@@ -14221,7 +14225,7 @@
   {
    "address": "58 East Main Street",
    "city": "Newark",
-   "id": "6d24886ae8",
+   "id": "794b299b49",
    "inspections": [
     {
      "date": "2026-02-19",
@@ -14239,7 +14243,7 @@
     }
    ],
    "mobile": false,
-   "name": "Qdoba Mexican Restaurant - TIG Corp LLC - #1718",
+   "name": "Qdoba Mexican Restaurant - TIG Corp LLC - #1718 (C",
    "zip": "19711"
   },
   {
@@ -14462,26 +14466,6 @@
    ],
    "mobile": false,
    "name": "Red Robin 656",
-   "zip": "19702"
-  },
-  {
-   "address": "101 W Main St",
-   "city": "Newark",
-   "id": "fdc45e879d",
-   "inspections": [
-    {
-     "date": "2024-11-26",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "6-301.14",
-       "description": "Handwashing Signage"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Red Robin 657",
    "zip": "19702"
   },
   {
@@ -14826,6 +14810,16 @@
    "id": "b6dd07ad97",
    "inspections": [
     {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "6-301.12",
+       "description": "Hand Drying Provision"
+      }
+     ]
+    },
+    {
      "date": "2024-12-09",
      "type": "Routine",
      "violations": [
@@ -14898,16 +14892,6 @@
       {
        "code": "4-203.12",
        "description": "Temperature Measuring Devices, Ambient Air and Water-Accuracy"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-25",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-301.11",
-       "description": "Preventing Contamination from Hands"
       }
      ]
     }
@@ -14998,24 +14982,6 @@
       {
        "code": "5-501.16",
        "description": "Storage Areas, Rooms and Receptacles, Capacity and Availability"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-304.11",
-       "description": "Food Contact with Equipment, Utensils, and Linens"
-      },
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
       }
      ]
     }
@@ -15590,6 +15556,26 @@
    "id": "b903be2792",
    "inspections": [
     {
+     "date": "2026-11-23",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-602.11",
+       "description": "Equipment Food-Contact Surfaces and Utensils-Frequency"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-18",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "4-602.11",
+       "description": "Equipment Food-Contact Surfaces and Utensils-Frequency"
+      }
+     ]
+    },
+    {
      "date": "2025-12-10",
      "type": "Routine",
      "violations": [
@@ -15933,30 +15919,6 @@
    "mobile": false,
    "name": "Snap Custom Pizza And Salad - SNAP HOLDINGS LLC",
    "zip": "19711"
-  },
-  {
-   "address": "2400 Peoples Plaza",
-   "city": "Newark",
-   "id": "fa4edba479",
-   "inspections": [
-    {
-     "date": "2024-11-20",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "3-501.16",
-       "description": "Time/Temperature Control for Safety Food, Hot and Cold Holding"
-      },
-      {
-       "code": "4-501.11",
-       "description": "Good Repair and Proper Adjustment-Equipment"
-      }
-     ]
-    }
-   ],
-   "mobile": false,
-   "name": "Snowfox - Safeway 4030",
-   "zip": "19702"
   },
   {
    "address": "4755 Ogletown-Stanton Road",
@@ -19032,6 +18994,20 @@
    "id": "88756e0407",
    "inspections": [
     {
+     "date": "2026-11-13",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "3-501.17",
+       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
+      },
+      {
+       "code": "4-205.10",
+       "description": "Food Equipment, Certification and Classification"
+      }
+     ]
+    },
+    {
      "date": "2025-10-23",
      "type": "Routine",
      "violations": [
@@ -19678,6 +19654,6 @@
   }
  ],
  "slug": "newark",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Newark"
 }

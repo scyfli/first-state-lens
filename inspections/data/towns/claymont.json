@@ -1143,14 +1143,9 @@
    "id": "139dcd4722",
    "inspections": [
     {
-     "date": "2026-11-19",
+     "date": "2026-11-18",
      "type": "Routine",
-     "violations": [
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      }
-     ]
+     "violations": []
     },
     {
      "date": "2026-11-09",
@@ -1878,6 +1873,6 @@
   }
  ],
  "slug": "claymont",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Claymont"
 }

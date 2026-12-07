@@ -239,32 +239,6 @@
        "description": "Time as a Public Health Control"
       }
      ]
-    },
-    {
-     "date": "2024-11-19",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-402.11",
-       "description": "Effectiveness-Hair Restraints"
-      },
-      {
-       "code": "3-501.19",
-       "description": "Time as a Public Health Control"
-      },
-      {
-       "code": "4-302.14",
-       "description": "Sanitizing Solutions, Testing Devices"
-      },
-      {
-       "code": "4-501.114",
-       "description": "Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration and Hardness"
-      },
-      {
-       "code": "4-501.17",
-       "description": "Warewashing Equipment, Cleaning Agents"
-      }
-     ]
     }
    ],
    "mobile": false,
@@ -298,7 +272,7 @@
   {
    "address": "3801 Kennett Pike",
    "city": "Greenville",
-   "id": "bdb256c1f5",
+   "id": "87d12bcb47",
    "inspections": [
     {
      "date": "2026-04-16",
@@ -351,7 +325,7 @@
     }
    ],
    "mobile": false,
-   "name": "Janssens Market LLC",
+   "name": "Janssens Market LLC (FE)",
    "zip": "19807"
   },
   {
@@ -426,36 +400,6 @@
       {
        "code": "6-501.16",
        "description": "Drying Mops"
-      }
-     ]
-    },
-    {
-     "date": "2024-11-19",
-     "type": "Routine",
-     "violations": [
-      {
-       "code": "2-301.14",
-       "description": "When to Wash"
-      },
-      {
-       "code": "2-401.11",
-       "description": "Eating, Drinking, or Using Tobacco"
-      },
-      {
-       "code": "3-304.12",
-       "description": "In-Use Utensils, Between-Use Storage"
-      },
-      {
-       "code": "3-304.15",
-       "description": "Gloves, Use Limitation"
-      },
-      {
-       "code": "3-305.11",
-       "description": "Food Storage-Preventing Contamination from the Premises"
-      },
-      {
-       "code": "3-501.17",
-       "description": "Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking"
       }
      ]
     }
@@ -664,6 +608,6 @@
   }
  ],
  "slug": "greenville",
- "source_updated": "2026-11-27",
+ "source_updated": "2026-12-04",
  "town": "Greenville"
 }
