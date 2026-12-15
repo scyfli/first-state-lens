@@ -8,8 +8,8 @@
     "hash": "b71c3299f639318fe03500b1b202ec6f773a7c51c3ab9a4abf88deacdaa9624c"
   },
   "/campaign-finance/": {
-    "date": "2026-12-07",
-    "hash": "ba0e6e79d8473fa7f61334b6712b0dd8bb9aa8b8388213c82fd9a5baab3d7892"
+    "date": "2026-12-15",
+    "hash": "9b8f09e9f7f7aebcd65a09d3fd230ece276f18524fa5f213245dd243a0791e32"
   },
   "/candidates/": {
     "date": "2026-12-01",
@@ -20,20 +20,20 @@
     "hash": "6349c8683f5313611f3233bfbac77e048e67a33e353d53adfc6ac0a8a24a82e3"
   },
   "/childcare/": {
-    "date": "2026-12-07",
-    "hash": "1cc9a1fd1a90cacca15d79f5e691ae69dbc87cbd205bb356340fc4f477641181"
+    "date": "2026-12-15",
+    "hash": "476c80eab0e0f3a1d0d7d7a3640bd5da64044aed8883e72150b3467f8c9eac30"
   },
   "/dgi-food-access/": {
     "date": "2026-07-05",
     "hash": "4825785c91cd70b4c35bdbc5367f8a038621ea40e3503ab1582df62b49b1ac96"
   },
   "/federal/": {
-    "date": "2026-12-07",
-    "hash": "aac73b6e34be21700ae7178d5d48579ccc60bee9cba80e0c7653826be961f4fd"
+    "date": "2026-12-15",
+    "hash": "9047fbf82827d001a28e4b5d6e476ace1752e5910d502b69968a7ee0605d57c1"
   },
   "/inspections/": {
-    "date": "2026-12-07",
-    "hash": "66fab1af212626b0c2c239d072b121eccb6fa4ffe18dfca8f3d6b0c89885870c"
+    "date": "2026-12-15",
+    "hash": "84ccb0bfa393324d42ba3009496f72b173cbcf38b456d8bd9c35a84aaf43dfe0"
   },
   "/my-delaware/": {
     "date": "2026-10-14",
@@ -44,8 +44,8 @@
     "hash": "0fb22ad531b0298183ef7c5977a9d865a923035bbb5afae9dea5abfececd2fed"
   },
   "/reassessment/": {
-    "date": "2026-12-07",
-    "hash": "99d0bd0232e7ff3670f3599944c2431127dd51dee2d1097bbfa672b6cfdbe1e9"
+    "date": "2026-12-15",
+    "hash": "c0c51b556eafe1bac99b8d0f470bd49c44e2c47f1715fd849ee629a8d85bb433"
   },
   "/road-safety/": {
     "date": "2026-10-14",

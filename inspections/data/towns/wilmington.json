@@ -4182,6 +4182,28 @@
    "id": "2621dd8f7b",
    "inspections": [
     {
+     "date": "2026-12-07",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "4-204.112",
+       "description": "Temperature Measuring Devices-Functionality"
+      },
+      {
+       "code": "8-301.11",
+       "description": "Prerequisite for Operation"
+      },
+      {
+       "code": "8-304.11",
+       "description": "Responsibilities of the Permit Holder"
+      }
+     ]
+    },
+    {
      "date": "2026-11-19",
      "type": "Routine",
      "violations": [
@@ -13038,6 +13060,28 @@
    "city": "Wilmington",
    "id": "7db3dab74a",
    "inspections": [
+    {
+     "date": "2026-12-07",
+     "type": "Routine",
+     "violations": [
+      {
+       "code": "2-102.12",
+       "description": "Certified Food Protection Manager"
+      },
+      {
+       "code": "2-103.11",
+       "description": "Person-In-Charge-Duties"
+      },
+      {
+       "code": "3-302.12",
+       "description": "Food Storage Containers Identified with Common Name of Food"
+      },
+      {
+       "code": "3-304.12",
+       "description": "In-Use Utensils, Between-Use Storage"
+      }
+     ]
+    },
     {
      "date": "2026-11-23",
      "type": "Routine",
@@ -50137,6 +50181,6 @@
   }
  ],
  "slug": "wilmington",
- "source_updated": "2026-12-04",
+ "source_updated": "2026-12-11",
  "town": "Wilmington"
 }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T22:41:23Z",
+  "generated_at": "2026-12-15T06:25:23Z",
   "acs_vintage": "2019-2023 5-year",
   "total_providers": 1180,
-  "total_capacity": 66655,
+  "total_capacity": 66652,
   "total_children_under_6": 66258,
   "statewide_children_per_slot": 0.99,
   "by_county": [
@@ -16,7 +16,7 @@
     {
       "county": "Kent",
       "providers": 213,
-      "capacity": 10283,
+      "capacity": 10280,
       "children_under_6": 13754,
       "children_per_slot": 1.34
     },

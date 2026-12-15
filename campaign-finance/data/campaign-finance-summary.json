@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:41:24Z",
+  "generated_at": "2026-12-15T06:25:24Z",
   "cycle": 2026,
   "scope": "Delaware federal candidates, 2026 election cycle",
   "scope_note": "Money raised and spent by candidates for U.S. House and U.S. Senate from Delaware, as reported to the Federal Election Commission. Amounts are as-filed and the most recent filing may lag current activity. FEC registration is not the Delaware ballot: a registered candidate may or may not be certified on the November ballot.",
@@ -53,8 +53,8 @@
       "coverage_end": "2026-11-23"
     },
     {
-      "name": "MURPHY, LEE",
-      "candidate_id": "H8DE01044",
+      "name": "COOPER, EARL L",
+      "candidate_id": "H4DE01092",
       "office": "House",
       "party": "REP",
       "incumbency": "Challenger",
@@ -64,8 +64,8 @@
       "coverage_end": null
     },
     {
-      "name": "COOPER, EARL L",
-      "candidate_id": "H4DE01092",
+      "name": "MURPHY, LEE",
+      "candidate_id": "H8DE01044",
       "office": "House",
       "party": "REP",
       "incumbency": "Challenger",
@@ -130,10 +130,10 @@
       "coverage_end": "2026-09-30"
     },
     {
-      "name": "BLAND, DEXTER",
-      "candidate_id": "S6DE00164",
+      "name": "STEVENS, TRAVIS",
+      "candidate_id": "S6DE00222",
       "office": "Senate",
-      "party": "IND",
+      "party": "DEM",
       "incumbency": "Challenger",
       "receipts": 0.0,
       "disbursements": 0.0,
@@ -152,21 +152,21 @@
       "coverage_end": null
     },
     {
-      "name": "COPPOLA, ALEC",
-      "candidate_id": "S6DE00214",
+      "name": "HANSEN, ERIC",
+      "candidate_id": "S4DE00094",
       "office": "Senate",
-      "party": "REP",
+      "party": "DEM",
       "incumbency": "\u2014",
       "receipts": 0.0,
       "disbursements": 0.0,
       "cash_on_hand": null,
-      "coverage_end": null
+      "coverage_end": "2025-01-09"
     },
     {
-      "name": "SOLOMON, GAVIN",
-      "candidate_id": "S6DE00255",
+      "name": "BLAND, DEXTER",
+      "candidate_id": "S6DE00164",
       "office": "Senate",
-      "party": "REP",
+      "party": "IND",
       "incumbency": "Challenger",
       "receipts": 0.0,
       "disbursements": 0.0,
@@ -185,22 +185,22 @@
       "coverage_end": null
     },
     {
-      "name": "HANSEN, ERIC",
-      "candidate_id": "S4DE00094",
+      "name": "SOLOMON, GAVIN",
+      "candidate_id": "S6DE00255",
       "office": "Senate",
-      "party": "DEM",
-      "incumbency": "\u2014",
+      "party": "REP",
+      "incumbency": "Challenger",
       "receipts": 0.0,
       "disbursements": 0.0,
       "cash_on_hand": null,
-      "coverage_end": "2025-01-09"
+      "coverage_end": null
     },
     {
-      "name": "STEVENS, TRAVIS",
-      "candidate_id": "S6DE00222",
+      "name": "COPPOLA, ALEC",
+      "candidate_id": "S6DE00214",
       "office": "Senate",
-      "party": "DEM",
-      "incumbency": "Challenger",
+      "party": "REP",
+      "incumbency": "\u2014",
       "receipts": 0.0,
       "disbursements": 0.0,
       "cash_on_hand": null,
