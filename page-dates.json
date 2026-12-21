@@ -8,8 +8,8 @@
     "hash": "b71c3299f639318fe03500b1b202ec6f773a7c51c3ab9a4abf88deacdaa9624c"
   },
   "/campaign-finance/": {
-    "date": "2026-12-15",
-    "hash": "9b8f09e9f7f7aebcd65a09d3fd230ece276f18524fa5f213245dd243a0791e32"
+    "date": "2026-12-21",
+    "hash": "6b2c1e1632443dd4dde944cbd15f930a7089c9549ae0f1624b24ce78c1e3a8ea"
   },
   "/candidates/": {
     "date": "2026-12-01",
@@ -28,12 +28,12 @@
     "hash": "4825785c91cd70b4c35bdbc5367f8a038621ea40e3503ab1582df62b49b1ac96"
   },
   "/federal/": {
-    "date": "2026-12-15",
-    "hash": "9047fbf82827d001a28e4b5d6e476ace1752e5910d502b69968a7ee0605d57c1"
+    "date": "2026-12-21",
+    "hash": "399c5be877d4beb1b05e1629e54663a0fa0858f0d3c230413b40010ca6225e61"
   },
   "/inspections/": {
-    "date": "2026-12-15",
-    "hash": "84ccb0bfa393324d42ba3009496f72b173cbcf38b456d8bd9c35a84aaf43dfe0"
+    "date": "2026-12-21",
+    "hash": "e8530a36f35b8562a5a9aea662499aef507353c3445fe7b56475d93e8aedf072"
   },
   "/my-delaware/": {
     "date": "2026-10-14",
@@ -44,8 +44,8 @@
     "hash": "0fb22ad531b0298183ef7c5977a9d865a923035bbb5afae9dea5abfececd2fed"
   },
   "/reassessment/": {
-    "date": "2026-12-15",
-    "hash": "c0c51b556eafe1bac99b8d0f470bd49c44e2c47f1715fd849ee629a8d85bb433"
+    "date": "2026-12-21",
+    "hash": "d1d4f4376d0162b4572b9dc687523745f36841d4103ff51a26810a81d6d9d419"
   },
   "/road-safety/": {
     "date": "2026-10-14",
@@ -56,8 +56,8 @@
     "hash": "d8c1d9186460c4eb77ae5581d9ac00b2a50a1393e4e64fcc447a14361161f759"
   },
   "/spending/": {
-    "date": "2026-11-16",
-    "hash": "e509f10f7267211e0f172f7671fcae057fb43d7eb01b31f2d48ee0430500d007"
+    "date": "2026-12-21",
+    "hash": "5bdf634c661d6315e8eff0e32b158b8162968969ffd61c4983c7734579227ba1"
   },
   "/vote/": {
     "date": "2026-12-01",

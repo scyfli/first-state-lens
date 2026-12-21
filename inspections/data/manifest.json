@@ -1,7 +1,7 @@
 {
  "dashboard": "inspections",
  "dates_after_source_update": [],
- "generated_at": "2026-12-15T06:25:57Z",
+ "generated_at": "2026-12-21T18:49:54Z",
  "row_counts": {
   "establishments": 3754,
   "inspections": 9328,
@@ -13,7 +13,7 @@
   "towns": 55,
   "violations": 32648
  },
- "rows_updated_at": "2026-12-11T08:31:44Z",
+ "rows_updated_at": "2026-12-18T08:31:11Z",
  "source": {
   "api": "https://data.delaware.gov/resource/384s-wygj.json",
   "dataset": "384s-wygj",
@@ -23,7 +23,7 @@
   "publishing": "Weekly; the state keeps about the past two years",
   "url": "https://data.delaware.gov/Health/Food-Establishment-Inspection-Violations/384s-wygj"
  },
- "source_updated": "2026-12-11",
+ "source_updated": "2026-12-18",
  "towns": [
   {
    "establishments": 98,
@@ -304,7 +304,7 @@
  "window": {
   "date_max": "2026-12-07",
   "date_min": "2024-12-02",
-  "start": "2023-12-11",
+  "start": "2023-12-18",
   "years": 3
  }
 }

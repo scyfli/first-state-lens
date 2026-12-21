@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-15T06:25:21Z",
+  "generated_at": "2026-12-21T18:49:12Z",
   "fiscal_year": 2026,
   "scope": "place_of_performance=DE",
   "scope_note": "Money spent in Delaware (place of performance), not money to Delaware-based recipients.",
   "counts": {
-    "contracts": 3816,
-    "grants": 2168,
+    "contracts": 3937,
+    "grants": 2217,
     "direct_payments": 3150,
     "loans": 882,
     "idvs": 0,
     "other": 539
   },
-  "total_awards": 10555,
+  "total_awards": 10725,
   "top_contracts": [
     {
       "recipient": "AGATE CONSTRUCTION COMPANY, INC.",
@@ -21,7 +21,7 @@
     },
     {
       "recipient": "DOBCO INC",
-      "amount": 50064417.57,
+      "amount": 50152223.94,
       "agency": "Department of Defense",
       "type": "\u2014"
     },
@@ -56,15 +56,15 @@
       "type": "\u2014"
     },
     {
-      "recipient": "FDCD II JOINT VENTURE, LLC",
-      "amount": 18885000.0,
-      "agency": "Department of Veterans Affairs",
+      "recipient": "PHASE SENSITIVE INNOVATIONS INC",
+      "amount": 20125242.0,
+      "agency": "Department of Defense",
       "type": "\u2014"
     },
     {
-      "recipient": "PHASE SENSITIVE INNOVATIONS INC",
-      "amount": 18388301.0,
-      "agency": "Department of Defense",
+      "recipient": "FDCD II JOINT VENTURE, LLC",
+      "amount": 18885000.0,
+      "agency": "Department of Veterans Affairs",
       "type": "\u2014"
     },
     {

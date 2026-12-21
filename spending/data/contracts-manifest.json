@@ -1,18 +1,18 @@
 {
   "coverage": {
     "first_month": "2022-07",
-    "last_month": "2026-09",
-    "rows": 22985,
-    "spend": 1345087034.47
+    "last_month": "2026-10",
+    "rows": 23366,
+    "spend": 1363903133.94
   },
   "dashboard": "spending-contracts",
   "fiscal_year": 2026,
-  "generated_at": "2026-12-15T06:25:45Z",
+  "generated_at": "2026-12-21T18:49:43Z",
   "row_counts": {
-    "contracts_in_fiscal_year": 211,
-    "source_rows": 22985,
-    "table_rows": 558,
-    "vendors_in_fiscal_year": 481
+    "contracts_in_fiscal_year": 212,
+    "source_rows": 23366,
+    "table_rows": 559,
+    "vendors_in_fiscal_year": 482
   },
   "source": {
     "api": "https://data.delaware.gov/resource/sifm-293u.json",
@@ -20,7 +20,7 @@
     "license": "Public Domain",
     "name": "Statewide Central Contract Spend",
     "publisher": "Office of Management and Budget (OMB), Government Support Services (GSS)",
-    "rows_updated": "2026-11-15",
+    "rows_updated": "2026-12-15",
     "url": "https://data.delaware.gov/Government-and-Finance/Statewide-Central-Contract-Spend/sifm-293u"
   }
 }
