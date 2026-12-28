@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:49:13Z",
+  "generated_at": "2026-12-28T19:57:11Z",
   "cycle": 2026,
   "scope": "Delaware federal candidates, 2026 election cycle",
   "scope_note": "Money raised and spent by candidates for U.S. House and U.S. Senate from Delaware, as reported to the Federal Election Commission. Amounts are as-filed and the most recent filing may lag current activity. FEC registration is not the Delaware ballot: a registered candidate may or may not be certified on the November ballot.",
@@ -25,8 +25,8 @@
       "office": "House",
       "party": "REP",
       "incumbency": "Challenger",
-      "receipts": 13264.76,
-      "disbursements": 5358.0,
+      "receipts": 14963.76,
+      "disbursements": 9285.0,
       "cash_on_hand": null,
       "coverage_end": "2026-11-23"
     },
@@ -141,6 +141,17 @@
       "coverage_end": null
     },
     {
+      "name": "LOUVE, MARY",
+      "candidate_id": "S6DE00230",
+      "office": "Senate",
+      "party": "DEM",
+      "incumbency": "Challenger",
+      "receipts": 0.0,
+      "disbursements": 0.0,
+      "cash_on_hand": null,
+      "coverage_end": null
+    },
+    {
       "name": "HANSEN, E. NO-TRUMP",
       "candidate_id": "S6DE00271",
       "office": "Senate",
@@ -163,17 +174,6 @@
       "coverage_end": null
     },
     {
-      "name": "BLAND, DEXTER",
-      "candidate_id": "S6DE00164",
-      "office": "Senate",
-      "party": "IND",
-      "incumbency": "Challenger",
-      "receipts": 0.0,
-      "disbursements": 0.0,
-      "cash_on_hand": null,
-      "coverage_end": null
-    },
-    {
       "name": "HANSEN, ERIC",
       "candidate_id": "S4DE00094",
       "office": "Senate",
@@ -185,10 +185,21 @@
       "coverage_end": "2025-01-09"
     },
     {
-      "name": "LOUVE, MARY",
-      "candidate_id": "S6DE00230",
+      "name": "SOLOMON, GAVIN",
+      "candidate_id": "S6DE00248",
       "office": "Senate",
-      "party": "DEM",
+      "party": "REP",
+      "incumbency": "Challenger",
+      "receipts": 0.0,
+      "disbursements": 0.0,
+      "cash_on_hand": null,
+      "coverage_end": null
+    },
+    {
+      "name": "BLAND, DEXTER",
+      "candidate_id": "S6DE00164",
+      "office": "Senate",
+      "party": "IND",
       "incumbency": "Challenger",
       "receipts": 0.0,
       "disbursements": 0.0,
@@ -205,24 +216,13 @@
       "disbursements": 0.0,
       "cash_on_hand": null,
       "coverage_end": null
-    },
-    {
-      "name": "SOLOMON, GAVIN",
-      "candidate_id": "S6DE00248",
-      "office": "Senate",
-      "party": "REP",
-      "incumbency": "Challenger",
-      "receipts": 0.0,
-      "disbursements": 0.0,
-      "cash_on_hand": null,
-      "coverage_end": null
     }
   ],
   "totals": {
     "candidate_count": 19,
     "candidates_with_receipts": 9,
-    "total_receipts": 14109635.989999998,
-    "total_disbursements": 9510293.11
+    "total_receipts": 14111334.989999998,
+    "total_disbursements": 9514220.11
   },
   "source": {
     "name": "Federal Election Commission (OpenFEC)",

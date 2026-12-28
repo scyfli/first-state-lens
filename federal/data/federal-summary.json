@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T18:49:12Z",
+  "generated_at": "2026-12-28T19:56:05Z",
   "fiscal_year": 2026,
   "scope": "place_of_performance=DE",
   "scope_note": "Money spent in Delaware (place of performance), not money to Delaware-based recipients.",
   "counts": {
-    "contracts": 3937,
-    "grants": 2217,
+    "contracts": 4028,
+    "grants": 2228,
     "direct_payments": 3150,
     "loans": 882,
     "idvs": 0,
-    "other": 539
+    "other": 540
   },
-  "total_awards": 10725,
+  "total_awards": 10828,
   "top_contracts": [
     {
       "recipient": "AGATE CONSTRUCTION COMPANY, INC.",
@@ -75,7 +75,7 @@
     },
     {
       "recipient": "CMS CORPORATION",
-      "amount": 16890449.68,
+      "amount": 16906320.56,
       "agency": "Department of Defense",
       "type": "\u2014"
     },
