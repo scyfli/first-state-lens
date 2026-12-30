@@ -309,8 +309,8 @@ def compute_snapshot_sha(html_text: str) -> str:
 
 def _normalize_for_snapshot(html_text: str) -> str:
     # Strip <script>...</script>, <style>...</style>, and HTML comments.
-    text = re.sub(r"<script\b[^>]*>.*?</script>", " ", html_text, flags=re.IGNORECASE | re.DOTALL)
-    text = re.sub(r"<style\b[^>]*>.*?</style>", " ", text, flags=re.IGNORECASE | re.DOTALL)
+    text = re.sub(r"<script\b[^>]*>.*?</script\b[^>]*>", " ", html_text, flags=re.IGNORECASE | re.DOTALL)
+    text = re.sub(r"<style\b[^>]*>.*?</style\b[^>]*>", " ", text, flags=re.IGNORECASE | re.DOTALL)
     text = re.sub(r"<!--.*?-->", " ", text, flags=re.DOTALL)
     # Strip <nav>, <header>, <footer> blocks (volatile cross-page chrome).
     for tag in ("nav", "header", "footer"):
