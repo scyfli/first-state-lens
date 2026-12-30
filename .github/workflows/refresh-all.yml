@@ -136,4 +136,4 @@ jobs:
           scripts/publish-refresh.sh "refresh-all: dashboard data refresh (${REASON})" \
             schools/data schools/district schools/index.html spending/data water/data \
             water/index.html water/system federal/data childcare/data votes/data \
-            campaign-finance/data reassessment/data inspections sitemap.xml road-safety spending/index.html
+            campaign-finance/data reassessment/data inspections _redirects sitemap.xml road-safety spending/index.html

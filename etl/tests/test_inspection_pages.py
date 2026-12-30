@@ -139,3 +139,40 @@ def test_mobile_unit_address_never_reaches_pages_or_search_even_if_present_in_re
     pages, search = p.build_all(manifest, towns)
     assert not any("Bushy Tail" in html for html in pages.values())
     assert not any("Bushy Tail" in json.dumps(row) for row in search)
+
+
+# Removed part pages keep answering (Google reported /inspections/wilmington/u-to-z/ as a 404, 2026-12-19).
+
+LIVE = {
+    "/inspections/": [],
+    "/inspections/wilmington/": ["#", "A", "B"],
+    "/inspections/wilmington/t-to-z/": ["T", "U", "W", "Z"],
+    "/inspections/dover/": ["A", "Z"],
+}
+
+
+def test_removed_part_goes_to_the_part_holding_its_first_letter():
+    assert p.redirect_target("/inspections/wilmington/u-to-z/", LIVE) == "/inspections/wilmington/t-to-z/"
+    assert p.redirect_target("/inspections/wilmington/numbers-and-symbols/", LIVE) == "/inspections/wilmington/"
+    assert p.redirect_target("/inspections/wilmington/q/", LIVE) == "/inspections/wilmington/"  # no such letter now
+    assert p.redirect_target("/inspections/gone-town/", LIVE) == "/inspections/"
+
+
+def test_redirect_block_remembers_old_addresses_and_drops_live_ones():
+    text = f"/a /b 302\n{p.REDIRECTS_START}\n/inspections/wilmington/u-to-z/ /x 301\n/inspections/wilmington/t-to-z/ /x 301\n{p.REDIRECTS_END}\n"
+    out = p.redirects_with_block(text, ["/inspections/dover/m-to-z/"], LIVE)
+    assert out.startswith("/a /b 302\n")
+    assert "/inspections/wilmington/u-to-z/ /inspections/wilmington/t-to-z/ 301" in out
+    assert "\n/inspections/wilmington/t-to-z/ " not in out  # live again: a redirect would hide the page
+    assert "/inspections/dover/m-to-z/ /inspections/dover/ 301" in out
+    assert p.redirects_with_block(out, [], LIVE) == out
+    assert p.redirects_with_block("/a /b 302\n", [], LIVE) is None
+
+
+def test_the_committed_redirects_never_hide_a_page():
+    root = Path(p.__file__).resolve().parents[2]
+    for ln in (root / "_redirects").read_text(encoding="utf-8").splitlines():
+        if ln.startswith("/inspections/"):
+            old, new, code = ln.split()
+            assert code == "301" and not (root / old.strip("/") / "index.html").exists()
+            assert (root / new.strip("/") / "index.html").exists()
