@@ -1,0 +1,4 @@
+Contact: mailto:mark@firmsideai.com
+Expires: 2027-12-29T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://firststatelens.com/.well-known/security.txt
