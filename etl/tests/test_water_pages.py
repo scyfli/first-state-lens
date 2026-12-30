@@ -54,7 +54,7 @@ class Balance(html.parser.HTMLParser):
 
 
 def text_of(page: str) -> str:
-    page = re.sub(r"<script.*?</script>|<style.*?</style>", " ", page, flags=re.S)
+    page = re.sub(r"<script\b.*?</script\b[^>]*>|<style\b.*?</style\b[^>]*>", " ", page, flags=re.S | re.I)
     return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", page)).split())
 
 
