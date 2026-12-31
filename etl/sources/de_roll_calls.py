@@ -5,8 +5,8 @@ Source: Delaware General Assembly, https://legis.delaware.gov (keyless), the fee
   List:  POST /json/RollCall/GetAllRollCallsByChamberId   (assemblyId, chamberId; 100 rows a page)
   Votes: POST /json/RollCall/GetRollCallVoteByRollCallId  (rollCallId)
 License: public record of the State of Delaware.
-Cadence: weekly. A roll call already in the output is not fetched again, unless its totals changed
-  on the newest pages of the list, which are read every run.
+Cadence: weekly. The newest pages of the list are read every run; sheets on file are read again on
+  the schedule in due_again, or at once when their totals change.
 Output: <out>/rolls-<session>.json and <out>/rolls-<session>-manifest.json
 
 Neutrality: votes are copied as the legislature records them. Nothing here scores a member,
@@ -82,7 +82,7 @@ def parse_roll(row: dict) -> dict:
         "type": (row.get("RollCallType") or "").strip() or None,
         "required": (row.get("VoteRequirementCode") or "").strip() or None,
         "result": (row.get("RollCallResultTypeName") or "").strip() or None,
-        "totals": {k: int(row.get(f) or 0) for k, f in TOTALS.items()},
+        "totals": {k: None if row.get(f) is None else int(row[f]) for k, f in TOTALS.items()},
     }
 
 
@@ -142,6 +142,8 @@ def read_sheet(roll: dict, entries: list[dict]) -> dict[str, str]:
 
 
 def check_votes(roll: dict, votes: dict[str, str]) -> dict[str, str]:
+    if not votes or None in roll["totals"].values():
+        raise RuntimeError(f"roll call {roll['id']}: the sheet or its totals are empty")
     count = Counter(CODES.get(c, c) for c in votes.values())
     if {k: count[k] for k in roll["totals"]} != roll["totals"] or len(votes) != sum(roll["totals"].values()):
         raise RuntimeError(f"roll call {roll['id']}: sheet {dict(count)} does not match totals {roll['totals']}")
@@ -157,9 +159,17 @@ def write_json(path: Path, data: dict) -> None:
     os.replace(tmp, path)
 
 
-def pull(session: int, out: Path, client: Client, partial: Path | None = None) -> dict:
+def due_again(roll: dict, today: datetime.date) -> bool:
+    """A correction can move one member's vote without changing the totals, so sheets are read again:
+    every week for 30 days after the vote, then once every 12 weeks."""
+    age = (today - datetime.date.fromisoformat(roll["date"])).days
+    return age <= 30 or roll["id"] % 12 == today.isocalendar().week % 12
+
+
+def pull(session: int, out: Path, client: Client, partial: Path | None = None, today: datetime.date | None = None) -> dict:
     """Fetch what is new, then write everything at once. `partial` keeps progress on a long first run."""
     target = out / f"rolls-{session}.json"
+    today = today or datetime.date.today()
     known: dict[int, dict] = {}
     for source in (target, partial):
         if source and source.exists():
@@ -174,7 +184,7 @@ def pull(session: int, out: Path, client: Client, partial: Path | None = None) -
     done, unread, fetched = [], [], 0
     for roll in rolls:
         old = known.get(roll["id"])
-        if old and old["totals"] == roll["totals"]:
+        if old and old["totals"] == roll["totals"] and not (roll["id"] in published and due_again(roll, today)):
             done.append({**roll, "votes": check_votes(roll, old["votes"])})
             continue
         try:
@@ -182,7 +192,7 @@ def pull(session: int, out: Path, client: Client, partial: Path | None = None) -
         except RuntimeError as exc:
             if roll["id"] in published:
                 raise RuntimeError(f"a roll call on file changed and could not be read again: {exc}") from exc
-            unread.append({"id": roll["id"], "bill": roll["bill"], "reason": str(exc)})
+            unread.append({"id": roll["id"], "chamber": roll["chamber"], "bill": roll["bill"], "reason": str(exc)})
         fetched += 1
         if partial and fetched % SAVE_EVERY == 0:
             write_json(partial, {"rolls": done, "listed": rolls})

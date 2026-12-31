@@ -156,7 +156,7 @@ def assemble(members: dict, registry: dict, rolls: dict[int, dict], bills: dict[
             unknown = {v["vote"] for v in votes} - set(VOTES)
             if unknown:
                 raise RuntimeError(f"unknown vote codes {unknown}")
-            p["sessions"].append({"session": session, "sheet": sheet, "held": len(calls), "votes": votes,
+            p["sessions"].append({"session": session, "sheet": sheet, "held": len(calls), "unread": sum(u["chamber"] == m["chamber"] for u in rolls[session].get("unread", [])), "votes": votes,
                                   "bills": sorted(sponsored, key=lambda b: (b["introduced"], b["order"]), reverse=True) if session in bills else None})
         people.append(p)
     slugs = Counter(p["slug"] for p in people)
@@ -183,6 +183,7 @@ def votes_section(p: dict, s: dict) -> str:
     tally = "".join(f"<li><b>{count[c]:,}</b><span>{labels[c]}</span></li>" for c in order)
     off = s["held"] - len(s["votes"])
     missing = f" {e(p['display'])} is not on the sheet for the other {off:,}." if off else ""
+    unread = (f" {s['unread']:,} more could not be read from the state's site and are not counted here." if s["unread"] else "")
     rows = "".join(
         f'<tr><th scope="row">{bill_link(v["bill"] or "No bill number", v["legislation_id"])}<span class="sub">{e(v["title"])}</span></th>'
         f'<td data-k="Vote" class="vote">{VOTES[v["vote"]]}</td><td data-k="Result">{e(v["result"] or "Not listed")}<span class="sub">{totals_words(v["totals"])}</span></td>'
@@ -190,7 +191,7 @@ def votes_section(p: dict, s: dict) -> str:
     sid = s["session"]
     return f"""  <section class="section" aria-labelledby="votes-{sid}">
     <div class="section-head"><h2 class="section-title" id="votes-{sid}">Votes in the {n} General Assembly</h2></div>
-    <p class="fact">The {chamber} took {s['held']:,} recorded votes in {SESSION_END_YEAR(sid) - 1} and {SESSION_END_YEAR(sid)}. {e(p['display'])} is on the sheet for {len(s['votes']):,} of them.{missing}</p>
+    <p class="fact">We have {s['held']:,} recorded {chamber} votes from {SESSION_END_YEAR(sid) - 1} and {SESSION_END_YEAR(sid)}. {e(p['display'])} is on the sheet for {len(s['votes']):,} of them.{missing}{unread}</p>
     <ul class="tally">{tally}</ul>
     <div data-votes="/lawmakers/data/{chamber.lower()}-{sid}.json" data-member="{e(p['slug'])}">
       <div class="find" hidden>

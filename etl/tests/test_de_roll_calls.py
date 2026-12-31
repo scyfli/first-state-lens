@@ -1,5 +1,6 @@
 """Offline tests for the official roll call puller (made-up members)."""
 
+import datetime
 import json
 
 import pytest
@@ -10,7 +11,7 @@ from etl.sources import de_roll_calls as rc
 def row(i, chamber=2, yes=1, no=1, session=153):
     return {"RollCallId": i, "ChamberId": chamber, "AssemblyId": session, "TakenAtDateTime": "/Date(1750885539417)/",
             "LegislationDisplayCode": f"HB {i}", "LegislationId": i, "RollCallType": "Passage", "VoteRequirementCode": "SM",
-            "RollCallResultTypeName": "Passed", "YesTotal": yes, "NoTotal": no, "AbsentTotal": 1}
+            "RollCallResultTypeName": "Passed", "YesTotal": yes, "NoTotal": no, "AbsentTotal": 1, "NotVotingTotal": 0, "ConflictTotal": 0}
 
 
 def sheet(i, votes):
@@ -36,6 +37,7 @@ class Fake:
         return self.sheets[data["rollCallId"]]
 
 
+LATER = datetime.date(2026, 6, 1)  # ISO week 23: rolls with id % 12 == 11 are due again
 GOOD = [("Alpha", "Y"), ("Beta", "N"), ("Gamma", "A")]
 
 
@@ -45,7 +47,7 @@ def test_pull_writes_votes_and_only_fetches_new_rolls(tmp_path):
     data = json.loads((tmp_path / "rolls-153.json").read_text())
     assert data["rolls"][0]["votes"] == {"Alpha": "Y", "Beta": "N", "Gamma": "A"} and data["rolls"][0]["date"] == "2025-06-25"
     client.house.append(row(26)); client.asked.clear()
-    assert rc.pull(153, tmp_path, client)["fetched"] == 1 and client.asked == [26]
+    assert rc.pull(153, tmp_path, client, today=LATER)["fetched"] == 3 and client.asked == [11, 23, 26]
 
 
 def test_a_changed_total_is_fetched_again(tmp_path):
@@ -123,3 +125,23 @@ def test_an_incomplete_list_stops_the_run(tmp_path):
     finally:
         rc.PAGE_SIZES = rc_sizes
     assert not list(tmp_path.iterdir())
+
+
+def test_a_corrected_vote_with_the_same_totals_is_picked_up(tmp_path):
+    client = Fake([row(1)], {1: sheet(1, GOOD)})
+    rc.pull(153, tmp_path, client)
+    client.sheets = {1: sheet(1, [("Alpha", "N"), ("Beta", "Y"), ("Gamma", "A")])}
+    rc.pull(153, tmp_path, client, today=datetime.date(2025, 7, 1))
+    assert json.loads((tmp_path / "rolls-153.json").read_text())["rolls"][0]["votes"]["Alpha"] == "N"
+
+
+def test_every_sheet_comes_due_within_twelve_weeks():
+    weeks = [LATER + datetime.timedelta(weeks=w) for w in range(12)]
+    assert all(any(rc.due_again({"id": i, "date": "2025-01-01"}, w) for w in weeks) for i in range(12))
+
+
+def test_an_empty_sheet_or_missing_totals_is_unread_not_zero(tmp_path):
+    blank = {k: v for k, v in row(2).items() if not k.endswith("Total")}
+    client = Fake([row(1), blank], {1: sheet(1, GOOD), 2: sheet(2, [])})
+    got = rc.pull(153, tmp_path, client)
+    assert got["rolls"] == 1 and got["unread"][0]["id"] == 2 and got["unread"][0]["chamber"] == "House"

@@ -129,3 +129,10 @@ def test_service_text_has_many_formats(line, served):
 def test_without_service_years_a_sponsored_bill_is_the_evidence():
     m = {**MEMBERS["members"][0], "service": ["Contact for more information"]}
     assert lp.served_in(m, 153, True) and not lp.served_in(m, 153, False) and lp.service_lines(m) == []
+
+
+def test_unread_sheets_are_disclosed(site):
+    rolls = {**ROLLS, "unread": [{"id": 9, "chamber": "House", "bill": "HB 9", "reason": "x"}]}
+    (site / "lawmakers/data/rolls-153.json").write_text(json.dumps(rolls))
+    lp.build(site, "2027-01-02")
+    assert "1 more could not be read" in page(site, "kim-stone") and "could not be read" not in page(site, "ann-reed")
