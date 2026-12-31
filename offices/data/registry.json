@@ -2,7 +2,7 @@
   "schema_version": 1,
   "checked": "2026-10-14",
   "title": "Delaware Office Registry",
-  "method": "Hand-curated. Every holder comes from the office's own official page or roster, fetched on the checked date. Party is the label on the Delaware Department of Elections list for the office's last regular election, or the official roster. Term lengths cite the U.S. Constitution, the Delaware Constitution or the Delaware Code. Next election = last regular election + term. No home addresses, phone numbers or emails are recorded.",
+  "method": "Hand-curated. Every holder comes from the office's own official page or roster, fetched on the checked date. Party is the label on the Delaware Department of Elections list for the office's last regular election, or the official roster. Term lengths cite the U.S. Constitution, the Delaware Constitution or the Delaware Code. Next election = last regular election + term. General Assembly rows were read again on December 30, 2026, because terms begin the day after the election (Delaware Constitution, Article II, Section 3). No home addresses, phone numbers or emails are recorded.",
   "levels": [
     {
       "id": "federal",
@@ -299,25 +299,23 @@
       "term_years": 4,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2022,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2022.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2030,
       "holder": {
         "name": "Daniel Cruce",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
-        "note": "Took office in 2025 after the seat became vacant. The seat's regular election cycle did not change.",
-        "also_listed_as": "Dan Cruce",
-        "took_office_source": "https://senatedems.delaware.gov/members/senate-district-1/"
+        "checked": "2026-12-30",
+        "also_listed_as": "Dan Cruce"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-senate/district-1/",
-      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022.",
+      "ballot_2026_path": null,
+      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022 and was elected again in 2026 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-2",
@@ -337,7 +335,7 @@
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Darius Brown"
       },
       "holder_status": "verified",
@@ -345,7 +343,7 @@
       "ballot_2026_path": null,
       "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 2-year term in 2022 and was elected again in 2024 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-3",
@@ -365,7 +363,7 @@
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Tizzy Lockman"
       },
       "holder_status": "verified",
@@ -373,7 +371,7 @@
       "ballot_2026_path": null,
       "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 2-year term in 2022 and was elected again in 2024 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-4",
@@ -393,7 +391,7 @@
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Laura Sturgeon"
       },
       "holder_status": "verified",
@@ -401,7 +399,7 @@
       "ballot_2026_path": null,
       "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 2-year term in 2022 and was elected again in 2024 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-5",
@@ -413,24 +411,22 @@
       "term_years": 4,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2022,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2022.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2030,
       "holder": {
-        "name": "Ray Seigfried",
+        "name": "Shay Frisby",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
-        "note": "Took office in 2025 after the seat became vacant. The seat's regular election cycle did not change.",
-        "took_office_source": "https://senatedems.delaware.gov/members/senate-district-5/"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-senate/district-5/",
-      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022.",
+      "ballot_2026_path": null,
+      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022 and was elected again in 2026 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-6",
@@ -450,7 +446,7 @@
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Russ Huxtable"
       },
       "holder_status": "verified",
@@ -458,7 +454,7 @@
       "ballot_2026_path": null,
       "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 2-year term in 2022 and was elected again in 2024 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-7",
@@ -470,22 +466,22 @@
       "term_years": 4,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2022,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2022.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2030,
       "holder": {
         "name": "Spiros Mantzavinos",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-senate/district-7/",
-      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022.",
+      "ballot_2026_path": null,
+      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022 and was elected again in 2026 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-8",
@@ -497,23 +493,22 @@
       "term_years": 4,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2022,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2022.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2030,
       "holder": {
-        "name": "David P. Sokola",
+        "name": "Mara Gorman",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
-        "also_listed_as": "Dave Sokola"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-senate/district-8/",
-      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022.",
+      "ballot_2026_path": null,
+      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022 and was elected again in 2026 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-9",
@@ -525,23 +520,23 @@
       "term_years": 4,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2022,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2022.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2030,
       "holder": {
         "name": "John \"Jack\" Walsh",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Jack Walsh"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-senate/district-9/",
-      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022.",
+      "ballot_2026_path": null,
+      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022 and was elected again in 2026 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-10",
@@ -561,7 +556,7 @@
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Stephanie Hansen"
       },
       "holder_status": "verified",
@@ -569,7 +564,7 @@
       "ballot_2026_path": null,
       "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 2-year term in 2022 and was elected again in 2024 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-11",
@@ -589,14 +584,14 @@
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
       "ballot_2026_path": null,
       "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 2-year term in 2022 and was elected again in 2024 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-12",
@@ -608,22 +603,22 @@
       "term_years": 4,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2022,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2022.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2030,
       "holder": {
         "name": "Nicole Poore",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-senate/district-12/",
-      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022.",
+      "ballot_2026_path": null,
+      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022 and was elected again in 2026 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-13",
@@ -635,22 +630,22 @@
       "term_years": 4,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2022,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2022.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2030,
       "holder": {
         "name": "Marie Pinkney",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-senate/district-13/",
-      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022.",
+      "ballot_2026_path": null,
+      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022 and was elected again in 2026 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-14",
@@ -662,23 +657,23 @@
       "term_years": 4,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2022,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2022.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2030,
       "holder": {
         "name": "Kyra L. Hoffner",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Kyra Hoffner"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-senate/district-14/",
-      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022.",
+      "ballot_2026_path": null,
+      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022 and was elected again in 2026 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-15",
@@ -690,23 +685,22 @@
       "term_years": 4,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2022,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2022.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2030,
       "holder": {
-        "name": "Dave G. Lawson",
+        "name": "Emily A. Thompson",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
-        "also_listed_as": "Dave Lawson"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-senate/district-15/",
-      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022.",
+      "ballot_2026_path": null,
+      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022 and was elected again in 2026 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-16",
@@ -726,14 +720,14 @@
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
       "ballot_2026_path": null,
       "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 2-year term in 2022 and was elected again in 2024 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-17",
@@ -753,14 +747,14 @@
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
       "ballot_2026_path": null,
       "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 2-year term in 2022 and was elected again in 2024 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-18",
@@ -780,7 +774,7 @@
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Dave Wilson"
       },
       "holder_status": "verified",
@@ -788,7 +782,7 @@
       "ballot_2026_path": null,
       "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 2-year term in 2022 and was elected again in 2024 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-19",
@@ -800,22 +794,22 @@
       "term_years": 4,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2022,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2022.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2030,
       "holder": {
         "name": "Brian Pettyjohn",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-senate/district-19/",
-      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022.",
+      "ballot_2026_path": null,
+      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022 and was elected again in 2026 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-20",
@@ -827,23 +821,23 @@
       "term_years": 4,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2022,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2022.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2030,
       "holder": {
         "name": "Gerald W. Hocker",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Gerald Hocker"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-senate/district-20/",
-      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022.",
+      "ballot_2026_path": null,
+      "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 4-year term in 2022 and was elected again in 2026 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-senate-21",
@@ -863,7 +857,7 @@
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Bryant Richardson"
       },
       "holder_status": "verified",
@@ -871,7 +865,7 @@
       "ballot_2026_path": null,
       "notes": "All 21 Senate seats were on the 2022 ballot after redistricting. This seat drew a 2-year term in 2022 and was elected again in 2024 for 4 years.",
       "source": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-1",
@@ -883,23 +877,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Nnamdi O. Chukwuocha",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Nnamdi Chukwuocha"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-1/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-2",
@@ -911,23 +905,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
-        "name": "Stephanie T. Bolden",
+        "name": "Michelle H. Booker",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
-        "also_listed_as": "Stephanie Bolden"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-2/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-3",
@@ -939,23 +932,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
-        "name": "Josue O Ortega",
+        "name": "Branden Fletcher-Dominguez",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
-        "also_listed_as": "Josue Ortega"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-3/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-4",
@@ -967,22 +959,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
-        "name": "Jeff Hilovsky",
-        "party": "Republican",
+        "name": "Gregg Lindner",
+        "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-4/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-5",
@@ -994,22 +986,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Kendra Johnson",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-5/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-6",
@@ -1021,22 +1013,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
-        "name": "Debra Heffernan",
+        "name": "Rachel Krantz",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-6/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-7",
@@ -1048,22 +1040,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Larry Lambert",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-7/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-8",
@@ -1075,23 +1067,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Sherae'a Moore",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Rae Moore"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-8/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-9",
@@ -1103,23 +1095,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
-        "name": "Kevin S Hensley",
-        "party": "Republican",
+        "name": "Ayanna Khan-Flowers",
+        "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
-        "also_listed_as": "Kevin Hensley"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-9/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-10",
@@ -1131,22 +1122,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Melanie Ross Levin",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-10/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-11",
@@ -1158,23 +1149,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Jeffrey N. Spiegelman",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Jeff Spiegelman"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-11/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-12",
@@ -1186,22 +1177,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Krista Griffith",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-12/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-13",
@@ -1213,23 +1204,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "DeShanna U Neal",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "DeShanna Neal"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-13/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-14",
@@ -1241,22 +1232,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Claire Snyder-Hall",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-14/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-15",
@@ -1268,23 +1259,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Kamela T Smith",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Kam Smith"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-15/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-16",
@@ -1296,23 +1287,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
-        "name": "Franklin D. Cooke",
+        "name": "Pamela Salaam",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
-        "also_listed_as": "Frank Cooke"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-16/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-17",
@@ -1324,22 +1314,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Melissa Minor-Brown",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-17/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-18",
@@ -1351,22 +1341,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Sophie Phillips",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-18/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-19",
@@ -1378,23 +1368,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Kimberly Williams",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Kim Williams"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-19/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-20",
@@ -1406,24 +1396,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Alonna Berry",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
-        "note": "Took office in 2025 after the seat became vacant. The seat's regular election cycle did not change.",
-        "took_office_source": "https://housedems.delaware.gov/members/house-district-20/"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-20/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-21",
@@ -1435,22 +1423,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Frank Burns",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-21/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-22",
@@ -1462,23 +1450,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Michael F. Smith",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Mike Smith"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-22/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-23",
@@ -1490,22 +1478,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
-        "name": "Mara Gorman",
+        "name": "Dave Redlawsk",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-23/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-24",
@@ -1517,23 +1505,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Edward S. Osienski",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Ed Osienski"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-24/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-25",
@@ -1545,22 +1533,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Cyndie Romer",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-25/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-26",
@@ -1572,22 +1560,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Madinah Wilson-Anton",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-26/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-27",
@@ -1599,22 +1587,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Eric Morrison",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-27/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-28",
@@ -1626,23 +1614,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
-        "name": "William J. Carson",
+        "name": "Tyeisha Grier",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
-        "also_listed_as": "Bill Carson"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-28/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-29",
@@ -1654,23 +1641,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "William Bush",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Bill Bush"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-29/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-30",
@@ -1682,22 +1669,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Shannon Morris",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-30/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-31",
@@ -1709,23 +1696,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Sean M. Lynn",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Sean Lynn"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-31/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-32",
@@ -1737,23 +1724,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Kerri Evelyn Harris",
         "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Kerri Harris"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-32/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-33",
@@ -1765,23 +1752,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
-        "name": "Charles S Postles Jr.",
+        "name": "Morgan Hudson",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
-        "also_listed_as": "Charles Postles"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-33/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-34",
@@ -1793,23 +1779,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
-        "name": "Lyndon D. Yearick",
-        "party": "Republican",
+        "name": "Annie Norman",
+        "party": "Democratic",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
-        "also_listed_as": "Lyndon Yearick"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-34/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-35",
@@ -1821,23 +1806,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Jesse R. Vanderwende",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Jesse Vanderwende"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-35/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-36",
@@ -1849,23 +1834,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Bryan W. Shupe",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Bryan Shupe"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-36/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-37",
@@ -1877,23 +1862,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Valerie Jones Giltner",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Valerie Giltner"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-37/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-38",
@@ -1905,23 +1890,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
-        "name": "Ronald E. Gray",
+        "name": "Carlie Carey",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
-        "also_listed_as": "Ron Gray"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-38/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-39",
@@ -1933,23 +1917,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Daniel B. Short",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Danny Short"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-39/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-40",
@@ -1961,23 +1945,23 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
         "name": "Timothy D. Dukes",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
+        "checked": "2026-12-30",
         "also_listed_as": "Tim Dukes"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-40/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "state-house-41",
@@ -1989,23 +1973,22 @@
       "term_years": 2,
       "term_source": "https://delcode.delaware.gov/constitution/constitution-03.html",
       "cycle": "even-year",
-      "last_regular_election": 2024,
-      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2024.html",
-      "next_election": 2026,
+      "last_regular_election": 2026,
+      "last_election_source": "https://elections.delaware.gov/candidates/candidatelist/genl_fcddt_2026.html",
+      "next_election": 2028,
       "holder": {
-        "name": "Richard G. Collins",
+        "name": "John Atkins",
         "party": "Republican",
         "party_source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
         "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-        "checked": "2026-10-14",
-        "also_listed_as": "Rich Collins"
+        "checked": "2026-12-30"
       },
       "holder_status": "verified",
       "holder_unverified_reason": null,
-      "ballot_2026_path": "/candidates/state-house/district-41/",
+      "ballot_2026_path": null,
       "notes": null,
       "source": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-      "checked": "2026-10-14"
+      "checked": "2026-12-30"
     },
     {
       "id": "ncc-county-executive",
@@ -3435,5 +3418,8 @@
       "source": "https://delcode.delaware.gov/title14/c010/sc03/index.html",
       "checked": "2026-10-14"
     }
-  ]
+  ],
+  "checked_by_level": {
+    "general-assembly": "2026-12-30"
+  }
 }

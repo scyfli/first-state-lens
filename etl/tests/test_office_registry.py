@@ -62,6 +62,16 @@ def test_every_2026_race_is_in_the_registry():
     assert any("auditor" in e for e in orx.validate(load(), ballot=ballot))
 
 
+def test_a_seat_filled_in_2026_covers_its_race():
+    reg = json.loads((ROOT / "offices" / "data" / "registry.json").read_text(encoding="utf-8"))
+    ballot = json.loads((ROOT / "candidates" / "data" / "ballot-2026.json").read_text(encoding="utf-8"))
+    seat = next(o for o in reg["offices"] if o["id"] == "state-house-4")
+    assert (seat["last_regular_election"], seat["next_election"]) == (2026, 2028)
+    assert orx.validate(reg, ballot=ballot) == []
+    seat["last_regular_election"], seat["next_election"] = 2024, 2028
+    assert any("state-house-4" in e for e in orx.validate(reg, ballot=ballot))
+
+
 def test_unverified_holder_needs_reason():
     reg = load()
     reg["offices"][0]["holder"] = None
