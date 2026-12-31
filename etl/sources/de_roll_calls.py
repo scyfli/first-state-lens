@@ -5,7 +5,8 @@ Source: Delaware General Assembly, https://legis.delaware.gov (keyless), the fee
   List:  POST /json/RollCall/GetAllRollCallsByChamberId   (assemblyId, chamberId; 100 rows a page)
   Votes: POST /json/RollCall/GetRollCallVoteByRollCallId  (rollCallId)
 License: public record of the State of Delaware.
-Cadence: weekly. A roll call already in the output is not fetched again, unless its totals changed.
+Cadence: weekly. A roll call already in the output is not fetched again, unless its totals changed
+  on the newest pages of the list, which are read every run.
 Output: <out>/rolls-<session>.json and <out>/rolls-<session>-manifest.json
 
 Neutrality: votes are copied as the legislature records them. Nothing here scores a member,
@@ -35,12 +36,15 @@ LIST_URL = f"{BASE}/json/RollCall/GetAllRollCallsByChamberId"
 VOTE_URL = f"{BASE}/json/RollCall/GetRollCallVoteByRollCallId"
 UA = "FirstStateLens-ETL/0.1 (+https://firststatelens.com)"
 MIN_INTERVAL = 2.0  # seconds between requests to the state site
-PAGE_SIZE = 100  # the most the server returns at once
+PAGE_SIZES = (100, 87, 73, 61, 53)  # 100 is the most the server returns at once; see list_rolls
+RECENT_PAGES = 3  # always read again, so a late correction is noticed
 SAVE_EVERY = 50
 CHAMBERS = {1: "Senate", 2: "House"}
 SEATS = {"Senate": 21, "House": 41}
 TOTALS = {"yes": "YesTotal", "no": "NoTotal", "not_voting": "NotVotingTotal",
           "absent": "AbsentTotal", "conflict": "ConflictTotal"}
+
+CODES = {"Y": "yes", "N": "no", "NV": "not_voting", "A": "absent", "C": "conflict"}
 
 
 class Client:
@@ -82,40 +86,64 @@ def parse_roll(row: dict) -> dict:
     }
 
 
-def list_rolls(client: Client, session: int) -> list[dict]:
-    rolls: dict[int, dict] = {}
+def list_rolls(client: Client, session: int, on_file: dict[int, dict] | None = None) -> list[dict]:
+    """Every roll call the state lists, newest pages first.
+
+    The state sorts by time only, so votes taken at the same moment can swap places between two
+    requests: one repeats, another is never shown. Rows are therefore counted by unique id, and
+    the list is read again with other page breaks until that count equals the state's own total.
+    Roll calls already on file count toward it, so a weekly run stops after the newest pages.
+    """
+    rolls: dict[int, dict] = dict(on_file or {})
     for chamber_id, chamber in CHAMBERS.items():
-        page, seen, total = 1, 0, None
-        while total is None or seen < total:
-            body = client.post(LIST_URL, {"assemblyId": session, "chamberId": chamber_id, "sort": "",
-                                          "page": page, "pageSize": PAGE_SIZE, "group": "", "filter": ""})
-            rows, total = body.get("Data") or [], int(body["Total"])
-            if not rows and seen < total:
-                raise RuntimeError(f"{chamber}: page {page} is empty but {total - seen} roll calls remain")
-            for row in rows:
-                if int(row["AssemblyId"]) != session or int(row["ChamberId"]) != chamber_id:
-                    raise RuntimeError(f"{chamber}: roll call {row['RollCallId']} is outside the request")
-                rolls[int(row["RollCallId"])] = parse_roll(row)
-            seen, page = seen + len(rows), page + 1
-            print(f"  {chamber}: {seen} of {total} listed", flush=True)
+        have = {i for i, r in rolls.items() if r["chamber"] == chamber}
+        for size in PAGE_SIZES:
+            page, total = 1, None
+            while total is None or (page - 1) * size < total:
+                body = client.post(LIST_URL, {"assemblyId": session, "chamberId": chamber_id, "sort": "",
+                                              "page": page, "pageSize": size, "group": "", "filter": ""})
+                rows, total = body.get("Data") or [], int(body["Total"])
+                if not rows and (page - 1) * size < total:
+                    raise RuntimeError(f"{chamber}: page {page} is empty but more roll calls remain")
+                for row in rows:
+                    if int(row["AssemblyId"]) != session or int(row["ChamberId"]) != chamber_id:
+                        raise RuntimeError(f"{chamber}: roll call {row['RollCallId']} is outside the request")
+                    rolls[int(row["RollCallId"])] = parse_roll(row)
+                    have.add(int(row["RollCallId"]))
+                print(f"  {chamber}: {len(have)} of {total} found", flush=True)
+                page += 1
+                if len(have) == total and page > RECENT_PAGES:
+                    break
+            if len(have) >= total:
+                break
+        if len(have) != total:
+            raise RuntimeError(f"{chamber}: {len(have)} roll calls found or on file, the state counts {total}")
     return sorted(rolls.values(), key=lambda r: (r["date"], r["id"]))
 
 
 def parse_votes(roll: dict, body: dict) -> dict[str, str]:
-    """{short name: the sheet's vote code}. Yes and no must add up to the official totals."""
+    """{short name: the sheet's vote code}. Every kind of vote must add up to the official totals."""
     model = body.get("Model") or {}
     if not body.get("Success") or int(model.get("RollCallId") or 0) != roll["id"]:
         raise RuntimeError(f"roll call {roll['id']}: no vote sheet returned")
+    return check_votes(roll, read_sheet(roll, model["AssemblyMemberVotes"]))
+
+
+def read_sheet(roll: dict, entries: list[dict]) -> dict[str, str]:
     votes: dict[str, str] = {}
-    for m in model["AssemblyMemberVotes"]:
+    for m in entries:
         name, code = (m.get("ShortName") or "").strip(), (m.get("SelectVoteTypeCode") or "").strip()
-        if not name or not code:
-            continue
+        if not name or code not in CODES:
+            raise RuntimeError(f"roll call {roll['id']}: unreadable entry {name!r} {code!r}")
         if name in votes:
             raise RuntimeError(f"roll call {roll['id']}: {name} is listed twice")
         votes[name] = code
-    count = Counter(votes.values())
-    if (count["Y"], count["N"]) != (roll["totals"]["yes"], roll["totals"]["no"]):
+    return votes
+
+
+def check_votes(roll: dict, votes: dict[str, str]) -> dict[str, str]:
+    count = Counter(CODES.get(c, c) for c in votes.values())
+    if {k: count[k] for k in roll["totals"]} != roll["totals"] or len(votes) != sum(roll["totals"].values()):
         raise RuntimeError(f"roll call {roll['id']}: sheet {dict(count)} does not match totals {roll['totals']}")
     if len(votes) > SEATS[roll["chamber"]]:
         raise RuntimeError(f"roll call {roll['id']}: {len(votes)} members in the {roll['chamber']}")
@@ -136,23 +164,28 @@ def pull(session: int, out: Path, client: Client, partial: Path | None = None) -
     for source in (target, partial):
         if source and source.exists():
             known.update({r["id"]: r for r in json.loads(source.read_text(encoding="utf-8"))["rolls"]})
-    prior = len(json.loads(target.read_text(encoding="utf-8"))["rolls"]) if target.exists() else 0
-    rolls = list_rolls(client, session)
-    if len(rolls) < prior * 0.95:
-        raise RuntimeError(f"{len(rolls)} roll calls listed, {prior} on file; refusing to shrink the record")
+    kept = json.loads(target.read_text(encoding="utf-8"))["rolls"] if target.exists() else []
+    published = {r["id"] for r in kept}
+    bare = lambda r: {k: v for k, v in r.items() if k != "votes"}  # noqa: E731
+    listed = json.loads(partial.read_text(encoding="utf-8")).get("listed", []) if partial and partial.exists() else []
+    rolls = list_rolls(client, session, {r["id"]: bare(r) for r in [*listed, *kept]})
+    if partial:
+        write_json(partial, {"rolls": list(known.values()), "listed": rolls})
     done, unread, fetched = [], [], 0
     for roll in rolls:
         old = known.get(roll["id"])
         if old and old["totals"] == roll["totals"]:
-            done.append({**roll, "votes": old["votes"]})
+            done.append({**roll, "votes": check_votes(roll, old["votes"])})
             continue
         try:
             done.append({**roll, "votes": parse_votes(roll, client.post(VOTE_URL, {"rollCallId": roll["id"]}))})
         except RuntimeError as exc:
+            if roll["id"] in published:
+                raise RuntimeError(f"a roll call on file changed and could not be read again: {exc}") from exc
             unread.append({"id": roll["id"], "bill": roll["bill"], "reason": str(exc)})
         fetched += 1
         if partial and fetched % SAVE_EVERY == 0:
-            write_json(partial, {"rolls": done})
+            write_json(partial, {"rolls": done, "listed": rolls})
             print(f"  {len(done)} of {len(rolls)}", flush=True)
     if len(unread) > max(5, len(rolls) * 0.02):
         raise RuntimeError(f"{len(unread)} roll calls could not be read, first: {unread[0]}")

@@ -278,7 +278,7 @@ def member_page(p: dict, before: dict | None, after: dict | None, current: int) 
     else:
         record = f"""  <section class="section" aria-labelledby="votes-none">
     <div class="section-head"><h2 class="section-title" id="votes-none">Votes and bills</h2></div>
-    <p class="fact">{e(p['display'])} was not a member of the {p['chamber']} in the {ordinal(current - 1)} General Assembly, so there is no voting record to show yet. Votes in the {ordinal(current)} will appear here after they are recorded.</p>
+    <p class="fact">{e(p['display'])} is not on any {p['chamber']} roll call sheet from the {ordinal(current - 1)} General Assembly, which met in {SESSION_END_YEAR(current - 1) - 1} and {SESSION_END_YEAR(current - 1)}, so there is no voting record to show yet. Votes in the {ordinal(current)} will appear here after they are recorded.</p>
   </section>
 """
     pager = "".join(f'<a href="/lawmakers/{x["slug"]}/">{label}: {e(x["display"])}, District {x["district"]}</a>' for label, x in (("Previous", before), ("Next", after)) if x)
@@ -382,6 +382,9 @@ def build(root: Path, today: str) -> dict:
     members, registry = read(data / "members.json"), read(root / "offices" / "data" / "registry.json")
     rolls = {int(re.search(r"\d+", f.name).group()): read(f) for f in data.glob("rolls-*.json") if re.fullmatch(r"rolls-\d+\.json", f.name)}
     bills = {s: read(f) for s in rolls if (f := root / "bill-tracker" / "data" / f"bills-{s}.json").exists()}
+    last = members["session"] - 1
+    if {r["chamber"] for r in rolls.get(last, {"rolls": []})["rolls"]} != set(ROLE):
+        raise RuntimeError(f"roll calls for the {ordinal(last)} are missing; without them a page would wrongly say a member has no record")
     people = assemble(members, registry, rolls, bills)
     pages = {"/lawmakers/": index_page(people, members["session"])}
     for chamber in ROLE:

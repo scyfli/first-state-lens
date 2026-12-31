@@ -10,7 +10,7 @@ from etl.sources import de_roll_calls as rc
 def row(i, chamber=2, yes=1, no=1, session=153):
     return {"RollCallId": i, "ChamberId": chamber, "AssemblyId": session, "TakenAtDateTime": "/Date(1750885539417)/",
             "LegislationDisplayCode": f"HB {i}", "LegislationId": i, "RollCallType": "Passage", "VoteRequirementCode": "SM",
-            "RollCallResultTypeName": "Passed", "YesTotal": yes, "NoTotal": no}
+            "RollCallResultTypeName": "Passed", "YesTotal": yes, "NoTotal": no, "AbsentTotal": 1}
 
 
 def sheet(i, votes):
@@ -20,7 +20,7 @@ def sheet(i, votes):
 
 @pytest.fixture(autouse=True)
 def small_pages(monkeypatch):
-    monkeypatch.setattr(rc, "PAGE_SIZE", 20)
+    monkeypatch.setattr(rc, "PAGE_SIZES", (20, 13))
 
 
 class Fake:
@@ -30,8 +30,8 @@ class Fake:
     def post(self, url, data):
         if url == rc.LIST_URL:
             rows = self.house if data["chamberId"] == 2 else []
-            start = (data["page"] - 1) * rc.PAGE_SIZE
-            return {"Data": rows[start:start + rc.PAGE_SIZE], "Total": len(rows)}
+            start = (data["page"] - 1) * data["pageSize"]
+            return {"Data": rows[start:start + data["pageSize"]], "Total": len(rows)}
         self.asked.append(data["rollCallId"])
         return self.sheets[data["rollCallId"]]
 
@@ -57,7 +57,8 @@ def test_a_changed_total_is_fetched_again(tmp_path):
 
 
 @pytest.mark.parametrize("votes, why", [
-    ([("Alpha", "Y")], "does not match"), (GOOD + [("Alpha", "Y")], "twice")])
+    ([("Alpha", "Y")], "does not match"), (GOOD[:2], "does not match"), (GOOD[:2] + [("Gamma", "")], "unreadable"),
+    (GOOD[:2] + [("", "A")], "unreadable"), (GOOD[:2] + [("Gamma", "Z")], "unreadable"), (GOOD + [("Alpha", "Y")], "twice")])
 def test_a_sheet_that_disagrees_with_the_totals_is_refused(votes, why):
     with pytest.raises(RuntimeError, match=why):
         rc.parse_votes(rc.parse_roll(row(1)), sheet(1, votes))
@@ -72,8 +73,8 @@ def test_a_short_list_leaves_the_record_alone(tmp_path):
     client = Fake([row(i) for i in range(1, 26)], {i: sheet(i, GOOD) for i in range(1, 26)})
     rc.pull(153, tmp_path, client)
     before = (tmp_path / "rolls-153.json").read_bytes()
-    client.house = client.house[:5]
-    with pytest.raises(RuntimeError, match="shrink"):
+    client.house = client.house[:24]
+    with pytest.raises(RuntimeError, match="the state counts"):
         rc.pull(153, tmp_path, client)
     assert (tmp_path / "rolls-153.json").read_bytes() == before
 
@@ -84,3 +85,41 @@ def test_an_empty_page_before_the_end_stops_the_run():
             return {"Data": [], "Total": 3}
     with pytest.raises(RuntimeError, match="remain"):
         rc.list_rolls(Short([], {}), 153)
+
+
+def test_a_changed_roll_that_cannot_be_read_leaves_the_record_alone(tmp_path):
+    client = Fake([row(1), row(2)], {i: sheet(i, GOOD) for i in (1, 2)})
+    rc.pull(153, tmp_path, client)
+    before = (tmp_path / "rolls-153.json").read_bytes()
+    client.house = [row(1, yes=2), row(2)]
+    with pytest.raises(RuntimeError, match="could not be read again"):
+        rc.pull(153, tmp_path, client)
+    assert (tmp_path / "rolls-153.json").read_bytes() == before
+
+
+class Shifting(Fake):
+    """Row 20 swaps with row 21 on the first page only, as the state's list does with equal times."""
+    swap_always = False
+
+    def post(self, url, data):
+        body = super().post(url, data)
+        if url == rc.LIST_URL and data["chamberId"] == 2 and data["page"] == 1 and (data["pageSize"] == 20 or self.swap_always):
+            body["Data"] = body["Data"][:-1] + [self.house[data["pageSize"]]]
+        return body
+
+
+def test_a_roll_hidden_by_a_page_break_is_found_on_another_pass():
+    client = Shifting([row(i) for i in range(1, 41)], {})
+    assert len(rc.list_rolls(client, 153)) == 40
+
+
+def test_an_incomplete_list_stops_the_run(tmp_path):
+    client = Shifting([row(i) for i in range(1, 41)], {i: sheet(i, GOOD) for i in range(1, 41)})
+    client.swap_always, rc_sizes = True, rc.PAGE_SIZES
+    rc.PAGE_SIZES = (20, 20)
+    try:
+        with pytest.raises(RuntimeError, match="39 roll calls found"):
+            rc.pull(153, tmp_path, client)
+    finally:
+        rc.PAGE_SIZES = rc_sizes
+    assert not list(tmp_path.iterdir())

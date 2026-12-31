@@ -66,7 +66,7 @@ def test_a_session_without_a_bill_file_claims_nothing_about_bills(site):
 def test_a_new_member_is_said_to_have_no_record(site):
     lp.build(site, "2027-01-02")
     new = page(site, "lee-newman")
-    assert "was not a member of the House in the 153rd" in new and "lawmaker-votes.js" not in new and "no committees" in new
+    assert "is not on any House roll call sheet from the 153rd" in new and "lawmaker-votes.js" not in new and "no committees" in new
 
 
 def test_the_date_moves_only_when_the_content_does(site):
@@ -78,6 +78,13 @@ def test_the_date_moves_only_when_the_content_does(site):
     assert "February 2, 2027" in page(site, "ann-reed") and "January 2, 2027" in page(site, "kim-stone")
     sitemap = (site / "sitemap.xml").read_text()
     assert sitemap.count("<loc>") == 5 and sitemap.count("2027-02-02") == 1
+
+
+def test_missing_roll_calls_stop_the_run(site):
+    (site / "lawmakers/data/rolls-153.json").unlink()
+    with pytest.raises(RuntimeError, match="are missing"):
+        lp.build(site, "2027-01-02")
+    assert not (site / "lawmakers/index.html").exists()
 
 
 def test_a_departed_member_loses_the_page(site):
