@@ -36,7 +36,7 @@ jobs:
   refresh:
     name: Pull all sources + publish data
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 75
     concurrency:
       group: fsl-main-writers
       cancel-in-progress: false
@@ -100,6 +100,11 @@ jobs:
             echo "FAILED: Inspections"; fail=1
           fi
           echo "::endgroup::"
+          # Lawmaker pages: roster, committees and this session's roll calls (new ones only).
+          run "Members"         etl.sources.de_members --out lawmakers/data
+          run "RollCalls"       etl.sources.de_roll_calls --session 154 --out lawmakers/data
+          run "RollCallsLast"   etl.sources.de_roll_calls --session 153 --out lawmakers/data --reread
+          run "LawmakerPages"   etl.pages.lawmaker_pages
           run "LensPoints"      etl.sources.lens_points --out lens/data
           if [ "$fail" -ne 0 ]; then
             echo "::warning::One or more pullers failed; committing only the dashboards that refreshed cleanly."
@@ -122,6 +127,7 @@ jobs:
             reassessment/data/
             inspections/
             lens/data/
+            lawmakers/
             road-safety/
             spending/index.html
           if-no-files-found: warn
@@ -138,4 +144,4 @@ jobs:
           scripts/publish-refresh.sh "refresh-all: dashboard data refresh (${REASON})" \
             schools/data schools/district schools/index.html spending/data water/data \
             water/index.html water/system federal/data childcare/data votes/data \
-            campaign-finance/data reassessment/data inspections lens/data _redirects sitemap.xml road-safety spending/index.html
+            campaign-finance/data reassessment/data inspections lens/data lawmakers _redirects sitemap.xml road-safety spending/index.html

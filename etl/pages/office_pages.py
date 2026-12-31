@@ -137,7 +137,7 @@ def head(title: str, desc: str, path: str, crumbs: list[tuple[str, str]], reg: d
 
   <header class="topbar">
     <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
-    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/lawmakers/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
 
   <main>

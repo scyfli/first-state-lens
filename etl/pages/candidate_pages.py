@@ -188,7 +188,7 @@ def head(title: str, desc: str, path: str, crumbs: list[tuple[str, str]]) -> str
 
   <header class="topbar">
     <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
-    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/lawmakers/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
 
   <main>
@@ -267,6 +267,11 @@ REGISTRY = ROOT / "offices" / "data" / "registry.json"
 
 
 @functools.lru_cache(maxsize=1)
+def lawmaker_slug(name: str) -> str:
+    from etl.pages.lawmaker_pages import slugify  # that module reads this one
+    return slugify(name)
+
+
 def seated_members() -> dict[str, dict]:
     """General Assembly holders by race id, from the office registry's roster check."""
     return {o["id"]: o["holder"] for o in json.loads(REGISTRY.read_text(encoding="utf-8"))["offices"]
@@ -288,7 +293,7 @@ def seated_block(race: dict) -> str | None:
     return f"""  <section class="section" aria-labelledby="holder-title">
     <div class="section-head"><h2 class="section-title" id="holder-title">Who holds this office now</h2></div>
     <p class="fact"><strong>{e(h['name'])}</strong>{party}, as listed on the General Assembly's official roster on {nice_date(h['checked'])}.</p>
-    <p class="src">Source: <a href="{e(h['source'])}" rel="noopener">Delaware General Assembly roster</a>. See also <a href="/votes/">recorded votes on First State Lens</a>.</p>
+    <p class="src">Source: <a href="{e(h['source'])}" rel="noopener">Delaware General Assembly roster</a>. See <a href="/lawmakers/{lawmaker_slug(h['name'])}/">how {e(h['name'])} voted, bills sponsored and office contact</a>.</p>
   </section>
 """
 

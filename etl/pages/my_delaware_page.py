@@ -22,6 +22,8 @@ import re
 import sys
 from pathlib import Path
 
+from etl.pages.lawmaker_pages import slugify
+
 from etl.pages.candidate_pages import head, write_if_changed
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -41,6 +43,12 @@ def holder(o: dict) -> dict:
     return {"name": h.get("name"), "party": h.get("party"), "status": o.get("holder_status")}
 
 
+def lawmaker(o: dict) -> str:
+    """The member's own page, or the full list when the seat has no listed holder."""
+    name = (o.get("holder") or {}).get("name")
+    return f"/lawmakers/{slugify(name)}/" if name else "/lawmakers/"
+
+
 def build_data() -> dict:
     reg = json.loads(REGISTRY.read_text(encoding="utf-8"))
     by_id = {o["id"]: o for o in reg["offices"]}
@@ -49,10 +57,10 @@ def build_data() -> dict:
     senate, house = {}, {}
     for n in range(1, 22):
         o = by_id[f"state-senate-{n}"]
-        senate[n] = {**holder(o), "path": f"/candidates/state-senate/district-{n}/", "on_ballot": f"state-senate-{n}" in races}
+        senate[n] = {**holder(o), "path": f"/candidates/state-senate/district-{n}/", "lawmaker": lawmaker(o), "on_ballot": f"state-senate-{n}" in races}
     for n in range(1, 42):
         o = by_id[f"state-house-{n}"]
-        house[n] = {**holder(o), "path": f"/candidates/state-house/district-{n}/", "on_ballot": True}
+        house[n] = {**holder(o), "path": f"/candidates/state-house/district-{n}/", "lawmaker": lawmaker(o), "on_ballot": True}
     council = {}
     for county, (prefix, body) in COUNCIL_ID.items():
         seats = {}
@@ -137,7 +145,7 @@ def page(data: dict) -> str:
   <section class="section" aria-labelledby="md-what">
     <div class="section-head"><h2 class="section-title" id="md-what">What the lookup shows</h2></div>
     <ul class="md-what">
-      <li>Your <a href="/offices/general-assembly/">State Senator and State Representative</a>, and their <a href="/votes/">recorded votes</a>.</li>
+      <li>Your <a href="/offices/general-assembly/">State Senator and State Representative</a>, and <a href="/lawmakers/">how they voted</a>.</li>
       <li>Your county council or levy court district and who holds it (<a href="/offices/new-castle-county/">New Castle</a>, <a href="/offices/kent-county/">Kent</a>, <a href="/offices/sussex-county/">Sussex</a>).</li>
       <li>Your public school district and its <a href="/schools/">report card</a>.</li>
       <li>Every race on your <a href="/candidates/">2026 ballot</a>.</li>
