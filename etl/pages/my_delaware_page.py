@@ -72,7 +72,7 @@ def build_data() -> dict:
     statewide = [[r["display"], r["path"]] for rid in ("us-senate", "us-house", "attorney-general", "state-treasurer", "auditor")
                  for r in [races[rid]]]
     counties = {c: {"offices": f"/offices/{s}/", "ballot": f"/candidates/{s}/"} for c, s in COUNTY_SLUG.items()}
-    return {"checked": reg.get("checked"), "senate": senate, "house": house, "council": council,
+    return {"checked": reg.get("checked"), "checked_legislature": reg.get("checked_by_level", {}).get("general-assembly", reg.get("checked")), "senate": senate, "house": house, "council": council,
             "schools": schools, "statewide": statewide, "counties": counties}
 
 
@@ -117,7 +117,7 @@ def page(data: dict) -> str:
     <p class="title-sub">{e(desc)}</p>
   </div>
 
-  <p class="neutrality"><strong>How to read this.</strong> One address, the public record that goes with it. Districts come from the U.S. Census Bureau's geocoder; officeholders from the official pages listed in the <a href="/offices/">Delaware Office Registry</a> (checked {e(data.get("checked") or "")}); school figures from the Department of Education. We rank no one and recommend nothing. Confirm your districts and polling place at <a href="https://ivote.de.gov">ivote.de.gov</a>.</p>
+  <p class="neutrality"><strong>How to read this.</strong> One address, the public record that goes with it. Districts come from the U.S. Census Bureau's geocoder; officeholders from the official pages listed in the <a href="/offices/">Delaware Office Registry</a> (state lawmakers checked {e(data.get("checked_legislature") or "")}, other offices {e(data.get("checked") or "")}); school figures from the Department of Education. We rank no one and recommend nothing. Confirm your districts and polling place at <a href="https://ivote.de.gov">ivote.de.gov</a>.</p>
 
   <section class="section" aria-labelledby="md-title">
     <div class="section-head"><h2 class="section-title" id="md-title">Look up an address</h2></div>

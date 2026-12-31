@@ -154,13 +154,16 @@ def validate(reg: dict, ballot: dict | None = None, complete: bool = True) -> li
         if path:
             on_2026.add(path)
 
+    # A seat filled at the 2026 election has moved on to its next cycle; its race is still accounted for.
+    decided = {o.get("id") for o in reg.get("offices", []) if o.get("last_regular_election") == 2026}
+
     if ballot is not None:
         paths = {r["path"]: r["id"] for r in ballot.get("races", [])}
         for p in on_2026:
             if p not in paths:
                 errs.append(f"ballot_2026_path {p} is not a race path in ballot-2026.json")
         for p, rid in paths.items():
-            if p not in on_2026:
+            if p not in on_2026 and rid not in decided:
                 errs.append(f"2026 ballot race {rid} ({p}) has no registry entry")
 
     ids = {o.get("id") for o in reg.get("offices", [])}

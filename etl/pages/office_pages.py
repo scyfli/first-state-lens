@@ -69,6 +69,12 @@ STYLE = """<style>
 </style>"""
 
 
+def for_level(reg: dict, level: str | None) -> dict:
+    """The registry with `checked` set to the date this level was last read."""
+    by = reg.get("checked_by_level", {})
+    return {**reg, "checked": by.get(level, reg["checked"]) if level else max([reg["checked"], *by.values()])}
+
+
 def nice(iso: str) -> str:
     d = datetime.date.fromisoformat(iso)
     return f"{d.strftime('%B')} {d.day}, {d.year}"
@@ -156,9 +162,15 @@ def title_block(eyebrow: str, h1: str, sub: str) -> str:
 """
 
 
+def on_date(reg: dict) -> str:
+    if reg.get("mixed_dates"):
+        return ", with the date shown on each level's page"
+    return f" on {e(nice(reg['checked']))}"
+
+
 def neutrality(reg: dict) -> str:
     return f"""  <p class="neutrality">
-    <strong>How to read this.</strong> Every office gets the same fields in the same order: what the office does, the term, who holds it today, the party label, the last and next regular election. Offices are listed by level, then by district number. Each holder was read from the office's own official page or roster on {e(nice(reg['checked']))}, and each term length cites the U.S. Constitution, the Delaware Constitution or the Delaware Code. Where we could not read an official source, the page says so and names no one. Party is the label on the Delaware Department of Elections list or the official roster. We rank no one and endorse no one. The official sources are the authority; if this page and an official source differ, the official source is right and we fix this page.
+    <strong>How to read this.</strong> Every office gets the same fields in the same order: what the office does, the term, who holds it today, the party label, the last and next regular election. Offices are listed by level, then by district number. Each holder was read from the office's own official page or roster{on_date(reg)}, and each term length cites the U.S. Constitution, the Delaware Constitution or the Delaware Code. Where we could not read an official source, the page says so and names no one. Party is the label on the Delaware Department of Elections list or the official roster. We rank no one and endorse no one. The official sources are the authority; if this page and an official source differ, the official source is right and we fix this page.
   </p>
 """
 
@@ -300,6 +312,7 @@ def level_rows(reg: dict, level: str) -> list[dict]:
 
 def level_page(reg: dict, lv: dict) -> str:
     lid, name, path = lv["id"], lv["name"], lv["path"]
+    reg = for_level(reg, lid)
     title = f"{name} elected offices in Delaware" if lid != "school-boards" else "Delaware school boards"
     desc = f"{INTRO[lid]} Term, current holder and next regular election, each linked to its official source."
     if lid == "school-boards":
@@ -333,6 +346,7 @@ def level_page(reg: dict, lv: dict) -> str:
 
 
 def index_page(reg: dict) -> str:
+    reg = {**for_level(reg, None), "mixed_dates": bool(reg.get("checked_by_level"))}
     desc = ("Every elected office in Delaware from U.S. Senate to county row offices and school boards: "
             "what the office does, the term, who holds it, and the next regular election, each linked to an official source.")
     parts = [head("Delaware Office Registry", desc, "/offices/", [("Home", "/"), ("Office Registry", "/offices/")], reg),
