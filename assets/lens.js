@@ -50,7 +50,7 @@ const day=s=>new Date(s+'T12:00').toLocaleDateString('en-US',{month:'short',day:
 const far=[['Wilmington',-75.5466,39.7447],['Dover',-75.5244,39.1582],['Rehoboth Beach',-75.0760,38.7210]];
 let tm=0,sel=null;function panel(){const [t,md]=near(),land0=land.flat().some(r=>inside(pos.x,pos.y,r));
  $('town').textContent=land0?(md<2.5?t.n:'Near '+t.n):"You've left Delaware";$('miles').innerHTML=far.map(f=>'<dt>'+f[0]+'</dt><dd>'+Math.round(Math.hypot(mx(f[1])-pos.x,-f[2]-pos.y)*MI)+'</dd>').join('');
- const row=(l,s)=>{const d=land0&&seat(s,pos.x,pos.y);return '<p>'+(d?'<a href="/offices/general-assembly/"><b>'+esc(d[1][0])+'</b></a>':'<b>No district here</b>')+'<span>'+l+(d?' '+d[0]+', '+d[1][1]:'')+'</span></p>'};$('who').innerHTML=row('Senate',D.sen)+row('House',D.rep);
+ const slug=n=>n.normalize('NFKD').replace(/['".\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');const row=(l,s)=>{const d=land0&&seat(s,pos.x,pos.y);return '<p>'+(d?'<a href="/lawmakers/'+slug(d[1][0])+'/"><b>'+esc(d[1][0])+'</b></a>':'<b>No district here</b>')+'<span>'+l+(d?' '+d[0]+', '+d[1][1]:'')+'</span></p>'};$('who').innerHTML=row('Senate',D.sen)+row('House',D.rep);
  const a=under(1);TY.forEach((q,i)=>$('t'+i).firstChild.lastChild.textContent=a.filter(p=>p.t===i).length.toLocaleString());
  const v=a.filter(p=>TY[p.t].on).sort((x,y)=>(y===sel)-(x===sel)||x.d-y.d);$('list').scrollTop=0;
  $('list').innerHTML=v.slice(0,50).map(p=>{const r=p.r;let s,dt;

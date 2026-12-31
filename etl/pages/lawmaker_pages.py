@@ -134,7 +134,7 @@ def served_in(member: dict, session: int, sponsored: bool, chamber: str) -> bool
 def assemble(members: dict, registry: dict, rolls: dict[int, dict], bills: dict[int, dict]) -> list[dict]:
     offices = {o["id"]: o for o in registry["offices"] if o["level"] == "general-assembly"}
     titles = {b["legislation_id"]: b for s in bills.values() for b in s["bills"]}
-    by_number = {(s, b["number"].split(" -")[0]): b for s, f in bills.items() for b in f["bills"]}
+    by_number = {(s, re.match(r"[A-Z]+ \d+", b["number"]).group()): b for s, f in bills.items() for b in f["bills"] if re.match(r"[A-Z]+ \d+(?! for)", b["number"])}
 
     def title(roll: dict, session: int) -> str:
         """The bill's short title. An amendment has none of its own, so it gets its bill's."""
@@ -142,7 +142,7 @@ def assemble(members: dict, registry: dict, rolls: dict[int, dict], bills: dict[
         if not bill:
             parent = re.search(r"([A-Z]+ \d+)(?: w/.*)?$", roll["bill"] or "")
             bill = by_number.get((session, parent.group(1))) if parent else None
-        return (bill or {}).get("short_title") or ""
+        return (bill or {}).get("short_title") or (bill or {}).get("title") or ""
 
     people = []
     for m in members["members"]:
@@ -320,7 +320,7 @@ def member_page(p: dict, before: dict | None, after: dict | None, current: int) 
 {record}
   <section class="section" aria-labelledby="method">
     <div class="section-head"><h2 class="section-title" id="method">How to read this page</h2></div>
-    <p class="fact">Every lawmaker's page has the same fields in the same order. We do not score, rank or compare members, and we do not label any vote good or bad. A bill can come up for more than one vote, and a count of votes does not say how much work a member does. We leave out home addresses and personal phone numbers.</p>
+    <p class="fact">Every lawmaker's page has the same fields in the same order. We do not score, rank or compare members, and we do not label any vote good or bad. A bill can come up for more than one vote, and a count of votes does not say how much work a member does. Someone who joined partway through a session is on fewer sheets. We leave out home addresses and personal phone numbers.</p>
     <p class="fact">The General Assembly is the authority. If this page and its record differ, the state is right and we fix this page. <a href="{ISSUES}" rel="noopener">Report a mistake</a>.</p>
   </section>
 
@@ -349,7 +349,7 @@ def index_page(people: list[dict], current: int) -> str:
 {blocks}
   <section class="section" aria-labelledby="method">
     <div class="section-head"><h2 class="section-title" id="method">About these pages</h2></div>
-    <p class="fact">Members are listed by district number, as seated in the {ordinal(current)} General Assembly. Votes come from the legislature's own roll call sheets. We do not score, rank or compare members. For vote totals side by side, see the <a href="/votes/">vote count table</a>, and for every bill, the <a href="/bill-tracker/">bill tracker</a>.</p>
+    <p class="fact">Members are listed by district number, as seated in the {ordinal(current)} General Assembly. Votes come from the legislature's own roll call sheets. We do not score, rank or compare members. For vote totals side by side, see the <a href="/votes/">vote count table</a>. It comes from Open States, which counts a different set of votes, so its totals will not match these pages. For every bill, see the <a href="/bill-tracker/">bill tracker</a>.</p>
     <p class="src">Source: <a href="https://legis.delaware.gov/" rel="noopener">Delaware General Assembly</a>.</p>
   </section>
 """ + foot(False)

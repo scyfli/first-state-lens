@@ -53,8 +53,8 @@
     out.appendChild(msg(["Matched address: ", el("strong", null, d.matched_address || "")]));
     var s = D.senate[d.senate_district], h = D.house[d.house_district];
     var leg = el("ul", { "class": "md-list" });
-    li(leg, ["State Senate District " + d.senate_district + ": " + who(s) + ". ", link("/offices/general-assembly/", "Office Registry"), " · ", link("/votes/", "Voting record")]);
-    li(leg, ["State House District " + d.house_district + ": " + who(h) + ". ", link("/offices/general-assembly/", "Office Registry"), " · ", link("/votes/", "Voting record")]);
+    li(leg, ["State Senate District " + d.senate_district + ": " + who(s) + ". ", link(s.lawmaker, "Votes, bills and office contact")]);
+    li(leg, ["State House District " + d.house_district + ": " + who(h) + ". ", link(h.lawmaker, "Votes, bills and office contact")]);
     out.appendChild(leg);
 
     out.appendChild(heading(d.county + " County"));
