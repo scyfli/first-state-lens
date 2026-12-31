@@ -5,7 +5,7 @@ Source: Delaware General Assembly, https://legis.delaware.gov (keyless), the fee
   List:  POST /json/RollCall/GetAllRollCallsByChamberId   (assemblyId, chamberId; 100 rows a page)
   Votes: POST /json/RollCall/GetRollCallVoteByRollCallId  (rollCallId)
 License: public record of the State of Delaware.
-Cadence: weekly. The newest pages of the list are read every run; sheets on file are read again on
+Cadence: weekly. The whole list is read every run; sheets on file are read again on
   the schedule in due_again, or at once when their totals change.
 Output: <out>/rolls-<session>.json and <out>/rolls-<session>-manifest.json
 
@@ -36,8 +36,7 @@ LIST_URL = f"{BASE}/json/RollCall/GetAllRollCallsByChamberId"
 VOTE_URL = f"{BASE}/json/RollCall/GetRollCallVoteByRollCallId"
 UA = "FirstStateLens-ETL/0.1 (+https://firststatelens.com)"
 MIN_INTERVAL = 2.0  # seconds between requests to the state site
-PAGE_SIZES = (100, 87, 73, 61, 53)  # 100 is the most the server returns at once; see list_rolls
-RECENT_PAGES = 3  # always read again, so a late correction is noticed
+PAGE_SIZES = (100, 87, 73, 61)  # 100 is the most the server returns at once; see list_rolls
 SAVE_EVERY = 50
 CHAMBERS = {1: "Senate", 2: "House"}
 SEATS = {"Senate": 21, "House": 41}
@@ -86,38 +85,43 @@ def parse_roll(row: dict) -> dict:
     }
 
 
-def list_rolls(client: Client, session: int, on_file: dict[int, dict] | None = None) -> list[dict]:
-    """Every roll call the state lists, newest pages first.
+def list_pass(client: Client, session: int, chamber_id: int, size: int) -> dict[int, dict]:
+    """One full read of a chamber's list, by unique id. Every row the state counts must arrive."""
+    chamber, found, seen, page, total = CHAMBERS[chamber_id], {}, 0, 1, None
+    while total is None or seen < total:
+        body = client.post(LIST_URL, {"assemblyId": session, "chamberId": chamber_id, "sort": "",
+                                      "page": page, "pageSize": size, "group": "", "filter": ""})
+        rows, total = body.get("Data") or [], int(body["Total"])
+        if not rows and seen < total:
+            raise RuntimeError(f"{chamber}: page {page} is empty but {total - seen} rows remain")
+        for row in rows:
+            if int(row["AssemblyId"]) != session or int(row["ChamberId"]) != chamber_id:
+                raise RuntimeError(f"{chamber}: roll call {row['RollCallId']} is outside the request")
+            found[int(row["RollCallId"])] = parse_roll(row)
+        seen, page = seen + len(rows), page + 1
+        print(f"  {chamber}: {seen} of {total} rows, {len(found)} roll calls", flush=True)
+    return found
 
-    The state sorts by time only, so votes taken at the same moment can swap places between two
-    requests: one repeats, another is never shown. Rows are therefore counted by unique id, and
-    the list is read again with other page breaks until that count equals the state's own total.
-    Roll calls already on file count toward it, so a weekly run stops after the newest pages.
+
+def list_rolls(client: Client, session: int) -> list[dict]:
+    """Every roll call the state lists.
+
+    The state's list repeats some House roll calls as identical rows, so its own total is higher
+    than the number of roll calls and cannot prove the list complete. It also sorts by time only,
+    so a vote could hide at a page break. The list is therefore read with different page breaks
+    until a whole pass finds nothing new and misses nothing.
     """
-    rolls: dict[int, dict] = dict(on_file or {})
+    rolls: dict[int, dict] = {}
     for chamber_id, chamber in CHAMBERS.items():
-        have = {i for i, r in rolls.items() if r["chamber"] == chamber}
-        for size in PAGE_SIZES:
-            page, total = 1, None
-            while total is None or (page - 1) * size < total:
-                body = client.post(LIST_URL, {"assemblyId": session, "chamberId": chamber_id, "sort": "",
-                                              "page": page, "pageSize": size, "group": "", "filter": ""})
-                rows, total = body.get("Data") or [], int(body["Total"])
-                if not rows and (page - 1) * size < total:
-                    raise RuntimeError(f"{chamber}: page {page} is empty but more roll calls remain")
-                for row in rows:
-                    if int(row["AssemblyId"]) != session or int(row["ChamberId"]) != chamber_id:
-                        raise RuntimeError(f"{chamber}: roll call {row['RollCallId']} is outside the request")
-                    rolls[int(row["RollCallId"])] = parse_roll(row)
-                    have.add(int(row["RollCallId"]))
-                print(f"  {chamber}: {len(have)} of {total} found", flush=True)
-                page += 1
-                if len(have) == total and page > RECENT_PAGES:
-                    break
-            if len(have) >= total:
+        found: dict[int, dict] = {}
+        for n, size in enumerate(PAGE_SIZES):
+            latest = list_pass(client, session, chamber_id, size)
+            if n and set(latest) == set(found):
                 break
-        if len(have) != total:
-            raise RuntimeError(f"{chamber}: {len(have)} roll calls found or on file, the state counts {total}")
+            found.update(latest)
+        else:
+            raise RuntimeError(f"{chamber}: no full read of the list agreed with the ones before it")
+        rolls.update(latest)
     return sorted(rolls.values(), key=lambda r: (r["date"], r["id"]))
 
 
@@ -176,9 +180,11 @@ def pull(session: int, out: Path, client: Client, partial: Path | None = None, t
             known.update({r["id"]: r for r in json.loads(source.read_text(encoding="utf-8"))["rolls"]})
     kept = json.loads(target.read_text(encoding="utf-8"))["rolls"] if target.exists() else []
     published = {r["id"] for r in kept}
-    bare = lambda r: {k: v for k, v in r.items() if k != "votes"}  # noqa: E731
-    listed = json.loads(partial.read_text(encoding="utf-8")).get("listed", []) if partial and partial.exists() else []
-    rolls = list_rolls(client, session, {r["id"]: bare(r) for r in [*listed, *kept]})
+    listed = json.loads(partial.read_text(encoding="utf-8")).get("listed") if partial and partial.exists() else None
+    rolls = listed or list_rolls(client, session)
+    gone = published - {r["id"] for r in rolls}
+    if gone:
+        raise RuntimeError(f"{len(gone)} roll calls on file are no longer listed; refusing to shrink the record: {sorted(gone)[:5]}")
     if partial:
         write_json(partial, {"rolls": list(known.values()), "listed": rolls})
     done, unread, fetched = [], [], 0

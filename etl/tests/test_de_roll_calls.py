@@ -21,7 +21,7 @@ def sheet(i, votes):
 
 @pytest.fixture(autouse=True)
 def small_pages(monkeypatch):
-    monkeypatch.setattr(rc, "PAGE_SIZES", (20, 13))
+    monkeypatch.setattr(rc, "PAGE_SIZES", (20, 13, 11))
 
 
 class Fake:
@@ -76,7 +76,7 @@ def test_a_short_list_leaves_the_record_alone(tmp_path):
     rc.pull(153, tmp_path, client)
     before = (tmp_path / "rolls-153.json").read_bytes()
     client.house = client.house[:24]
-    with pytest.raises(RuntimeError, match="the state counts"):
+    with pytest.raises(RuntimeError, match="shrink"):
         rc.pull(153, tmp_path, client)
     assert (tmp_path / "rolls-153.json").read_bytes() == before
 
@@ -115,15 +115,22 @@ def test_a_roll_hidden_by_a_page_break_is_found_on_another_pass():
     assert len(rc.list_rolls(client, 153)) == 40
 
 
-def test_an_incomplete_list_stops_the_run(tmp_path):
-    client = Shifting([row(i) for i in range(1, 41)], {i: sheet(i, GOOD) for i in range(1, 41)})
-    client.swap_always, rc_sizes = True, rc.PAGE_SIZES
-    rc.PAGE_SIZES = (20, 20)
-    try:
-        with pytest.raises(RuntimeError, match="39 roll calls found"):
-            rc.pull(153, tmp_path, client)
-    finally:
-        rc.PAGE_SIZES = rc_sizes
+def test_rows_the_state_repeats_are_one_roll_call():
+    client = Fake([row(1), row(2), row(2), row(2), row(3)], {})
+    assert [r["id"] for r in rc.list_rolls(client, 153)] == [1, 2, 3]
+
+
+def test_a_list_that_never_settles_stops_the_run(tmp_path):
+    class Restless(Fake):
+        reads = 0
+
+        def post(self, url, data):
+            if url == rc.LIST_URL and data["chamberId"] == 2 and data["page"] == 1:
+                self.reads += 1
+                self.house = self.house + [row(100 + self.reads)]
+            return super().post(url, data)
+    with pytest.raises(RuntimeError, match="agreed"):
+        rc.pull(153, tmp_path, Restless([row(1)], {}))
     assert not list(tmp_path.iterdir())
 
 
