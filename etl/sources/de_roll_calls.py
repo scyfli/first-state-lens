@@ -149,7 +149,10 @@ def check_votes(roll: dict, votes: dict[str, str]) -> dict[str, str]:
     if not votes or None in roll["totals"].values():
         raise RuntimeError(f"roll call {roll['id']}: the sheet or its totals are empty")
     count = Counter(CODES.get(c, c) for c in votes.values())
-    if {k: count[k] for k in roll["totals"]} != roll["totals"] or len(votes) != sum(roll["totals"].values()):
+    seen = {k: count[k] for k in roll["totals"]}
+    # The state also counts a member with a conflict of interest under "not voting" on some sheets.
+    both = {**seen, "not_voting": seen["not_voting"] + seen["conflict"]}
+    if roll["totals"] not in (seen, both) or len(votes) != sum(seen.values()):
         raise RuntimeError(f"roll call {roll['id']}: sheet {dict(count)} does not match totals {roll['totals']}")
     if len(votes) > SEATS[roll["chamber"]]:
         raise RuntimeError(f"roll call {roll['id']}: {len(votes)} members in the {roll['chamber']}")

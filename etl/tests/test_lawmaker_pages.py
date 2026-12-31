@@ -31,7 +31,7 @@ ROLLS = {"session": 153, "unread": [], "rolls": [
     roll(1, "House", {"K. Stone": "Y", "P. Stone": "N", "Gone": "Y"}, 1), roll(2, "House", {"K. Stone": "A", "Gone": "Y"}),
     roll(3, "Senate", {"Reed": "Y"})]}
 BILLS = {"bills": [{"legislation_id": 1, "number": "HB 1", "short_title": "Bread <b>", "title": "AN ACT", "status": "Signed", "introduced": "2025-01-02",
-                    "order": 1, "sponsor_url": "https://legis.delaware.gov/LegislatorDetail?personId=101"}]}
+                    "order": 1, "chamber": "House", "sponsor_url": "https://legis.delaware.gov/LegislatorDetail?personId=101"}]}
 
 
 @pytest.fixture
@@ -66,7 +66,7 @@ def test_a_session_without_a_bill_file_claims_nothing_about_bills(site):
 def test_a_new_member_is_said_to_have_no_record(site):
     lp.build(site, "2027-01-02")
     new = page(site, "lee-newman")
-    assert "is not on any House roll call sheet from the 153rd" in new and "lawmaker-votes.js" not in new and "no committees" in new
+    assert "is not on any roll call sheet from the 153rd" in new and "lawmaker-votes.js" not in new and "no committees" in new
 
 
 def test_the_date_moves_only_when_the_content_does(site):
@@ -123,12 +123,12 @@ def test_unknown_codes_and_a_stale_registry_stop_the_run():
     ("State Senate 2026 - Present", False), ("House of Representatives, 2012 to 2018", False), ("Senate, 2010 to 2022", False)])
 def test_service_text_has_many_formats(line, served):
     m = {**MEMBERS["members"][0], "service": [line]}
-    assert lp.served_in(m, 153, sponsored=not served) is served
+    assert lp.served_in(m, 153, not served, "Senate") is served
 
 
 def test_without_service_years_a_sponsored_bill_is_the_evidence():
     m = {**MEMBERS["members"][0], "service": ["Contact for more information"]}
-    assert lp.served_in(m, 153, True) and not lp.served_in(m, 153, False) and lp.service_lines(m) == []
+    assert lp.served_in(m, 153, True, "Senate") and not lp.served_in(m, 153, False, "Senate") and lp.service_lines(m) == []
 
 
 def test_unread_sheets_are_disclosed(site):
@@ -146,3 +146,18 @@ def test_amendments_carry_their_bills_title_and_nameless_rolls_are_disclosed(sit
     lp.build(site, "2027-01-02")
     kim = page(site, "kim-stone")
     assert kim.count("Bread &lt;b&gt;") == 3 and "lists 2 other House roll calls with no count and no names" in kim
+
+
+def test_a_member_who_changed_chambers_keeps_the_old_record(site):
+    members = copy.deepcopy(MEMBERS)
+    kim = members["members"][1]
+    kim.update(chamber="Senate", district=2, service=["Contact for more information"])
+    registry = copy.deepcopy(REGISTRY); registry["offices"][1]["id"] = "state-senate-2"
+    (site / "lawmakers/data/members.json").write_text(json.dumps(members))
+    (site / "offices/data/registry.json").write_text(json.dumps(registry))
+    bills = copy.deepcopy(BILLS); bills["bills"][0]["chamber"] = "House"
+    (site / "bill-tracker/data/bills-153.json").write_text(json.dumps(bills))
+    lp.build(site, "2027-01-02")
+    text = page(site, "kim-stone")
+    assert "General Assembly, as a State Representative" in text and "/lawmakers/data/house-153.json" in text
+    assert "is on the sheet for 2 of them" in text

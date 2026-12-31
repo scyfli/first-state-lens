@@ -159,3 +159,10 @@ def test_not_voting_is_counted_and_the_full_bill_name_is_kept():
     roll = rc.parse_roll({**row(1), "NotVotingTotal": 1, "LegislationDisplayText": "HA 1 to HB 431"})
     assert roll["bill"] == "HA 1 to HB 431"
     assert rc.parse_votes(roll, sheet(1, GOOD + [("Delta", "X")]))["Delta"] == "X"
+
+
+def test_a_conflict_the_state_counts_twice_is_accepted():
+    roll = rc.parse_roll({**row(1), "NotVotingTotal": 1, "ConflictTotal": 1})
+    assert rc.parse_votes(roll, sheet(1, GOOD + [("Delta", "C")]))["Delta"] == "C"
+    with pytest.raises(RuntimeError, match="does not match"):
+        rc.parse_votes(rc.parse_roll({**row(1), "NotVotingTotal": 2, "ConflictTotal": 1}), sheet(1, GOOD + [("Delta", "C")]))

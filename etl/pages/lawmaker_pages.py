@@ -117,8 +117,8 @@ def service_lines(member: dict) -> list[str]:
     return [s for s in lines if re.search(r"\d{4}", s)]
 
 
-def served_in(member: dict, session: int, sponsored: bool) -> bool:
-    """Whether the member sat in this chamber in the session's last year.
+def served_in(member: dict, session: int, sponsored: bool, chamber: str) -> bool:
+    """Whether the member sat in the given chamber in the session's last year.
 
     Uses the state's service line. When it gives no years, the member's own
     state ID on a bill from that session is the evidence.
@@ -127,7 +127,7 @@ def served_in(member: dict, session: int, sponsored: bool) -> bool:
     for line in service_lines(member):
         spans += [(m.group(1).title(), int(m.group(2)), 9999 if m.group(3).lower() == "present" else int(m.group(3))) for m in SPAN.finditer(line)]
     if spans:
-        return any(c == member["chamber"] and start < year <= end for c, start, end in spans)
+        return any(c == chamber and start < year <= end for c, start, end in spans)
     return sponsored
 
 
@@ -152,22 +152,26 @@ def assemble(members: dict, registry: dict, rolls: dict[int, dict], bills: dict[
             raise RuntimeError(f"{m['chamber']} {m['district']}: roster says {m['name']}, office registry says {holder.get('name')}")
         p = {**m, "display": holder["name"], "slug": slugify(holder["name"]), "next_election": office["next_election"], "sessions": []}
         for session in sorted(rolls, reverse=True):
-            calls = [r for r in rolls[session]["rolls"] if r["chamber"] == m["chamber"]]
-            if not calls:
-                continue
-            sheet = sheet_name(m, {n for r in calls for n in r["votes"]})
-            sponsored = [b for b in bills.get(session, {"bills": []})["bills"]
-                         if re.search(rf"personId={m['person_id']}$", b.get("sponsor_url") or "")]
-            served = served_in(m, session, bool(sponsored))
-            if bool(sheet) != served:
-                raise RuntimeError(f"{m['name']}: service {m['service']} and roll call name {sheet!r} disagree for {session}")
-            votes = [{**r, "vote": r["votes"][sheet], "title": title(r, session)}
-                     for r in reversed(calls) if sheet and sheet in r["votes"]]
-            unknown = {v["vote"] for v in votes} - set(VOTES)
-            if unknown:
-                raise RuntimeError(f"unknown vote codes {unknown}")
-            p["sessions"].append({"session": session, "sheet": sheet, "held": len(calls), "unread": sum(u["chamber"] == m["chamber"] for u in rolls[session].get("unread", [])), "unnamed": sum(u["chamber"] == m["chamber"] for u in rolls[session].get("unnamed", [])), "votes": votes,
-                                  "bills": sorted(sponsored, key=lambda b: (b["introduced"], b["order"]), reverse=True) if session in bills else None})
+            # Some members moved from one chamber to the other, so both are looked at.
+            for chamber in sorted(ROLE, key=lambda c: c != m["chamber"]):
+                calls = [r for r in rolls[session]["rolls"] if r["chamber"] == chamber]
+                if not calls:
+                    continue
+                sheet = sheet_name(m, {n for r in calls for n in r["votes"]})
+                sponsored = [b for b in bills.get(session, {"bills": []})["bills"]
+                             if re.search(rf"personId={m['person_id']}$", b.get("sponsor_url") or "")]
+                served = served_in(m, session, any(b["chamber"] == chamber for b in sponsored), chamber)
+                if not sheet and not served and chamber != m["chamber"]:
+                    continue
+                if bool(sheet) != served:
+                    raise RuntimeError(f"{m['name']}: {chamber}, service {m['service']} and roll call name {sheet!r} disagree for {session}")
+                votes = [{**r, "vote": r["votes"][sheet], "title": title(r, session)}
+                         for r in reversed(calls) if sheet and sheet in r["votes"]]
+                unknown = {v["vote"] for v in votes} - set(VOTES)
+                if unknown:
+                    raise RuntimeError(f"unknown vote codes {unknown}")
+                p["sessions"].append({"session": session, "chamber": chamber, "sheet": sheet, "held": len(calls), "unread": sum(u["chamber"] == chamber for u in rolls[session].get("unread", [])), "unnamed": sum(u["chamber"] == chamber for u in rolls[session].get("unnamed", [])), "votes": votes,
+                                      "bills": sorted(sponsored, key=lambda b: (b["introduced"], b["order"]), reverse=True) if session in bills else None})
         people.append(p)
     slugs = Counter(p["slug"] for p in people)
     if max(slugs.values()) > 1:
@@ -186,7 +190,7 @@ def totals_words(t: dict) -> str:
 
 
 def votes_section(p: dict, s: dict) -> str:
-    n, chamber = ordinal(s["session"]), p["chamber"]
+    n, chamber = ordinal(s["session"]), s["chamber"]
     count = Counter(v["vote"] for v in s["votes"])
     order = ["Y", "N", "X", "A", "C"]
     labels = {"Y": "Yes", "N": "No", "X": "Not voting", "A": "Absent", "C": "Conflict of interest"}
@@ -199,9 +203,9 @@ def votes_section(p: dict, s: dict) -> str:
         f'<tr><th scope="row">{bill_link(v["bill"] or "No bill number", v["legislation_id"])}<span class="sub">{e(v["title"])}</span></th>'
         f'<td data-k="Vote" class="vote">{VOTES[v["vote"]]}</td><td data-k="Result">{e(v["result"] or "Not listed")}<span class="sub">{totals_words(v["totals"])}</span></td>'
         f'<td data-k="Date">{cp.nice_date(v["date"])}</td></tr>' for v in s["votes"][:SHOWN])
-    sid = s["session"]
-    return f"""  <section class="section" aria-labelledby="votes-{sid}">
-    <div class="section-head"><h2 class="section-title" id="votes-{sid}">Votes in the {n} General Assembly</h2></div>
+    sid, moved = s["session"], f", as a {ROLE[chamber]}" if chamber != p["chamber"] else ""
+    return f"""  <section class="section" aria-labelledby="votes-{sid}-{chamber.lower()}">
+    <div class="section-head"><h2 class="section-title" id="votes-{sid}-{chamber.lower()}">Votes in the {n} General Assembly{moved}</h2></div>
     <p class="fact">We have {s['held']:,} recorded {chamber} votes from {SESSION_END_YEAR(sid) - 1} and {SESSION_END_YEAR(sid)}. {e(p['display'])} is on the sheet for {len(s['votes']):,} of them.{missing}{unread}{unnamed}</p>
     <ul class="tally">{tally}</ul>
     <div data-votes="/lawmakers/data/{chamber.lower()}-{sid}.json" data-member="{e(p['slug'])}">
@@ -286,11 +290,12 @@ def member_page(p: dict, before: dict | None, after: dict | None, current: int) 
         committees = f'<p class="fact">The legislature lists no committees for {e(p["display"])} in the {ordinal(current)} General Assembly yet.</p>'
     voted = [s for s in p["sessions"] if s["votes"]]
     if voted:
-        record = "".join(votes_section(p, s) + (bills_section(p, s) if s["bills"] is not None else "") for s in voted)
+        last = {s["session"]: s for s in voted}  # bills are per session, so they follow its last vote section
+        record = "".join(votes_section(p, s) + (bills_section(p, s) if s["bills"] is not None and last[s["session"]] is s else "") for s in voted)
     else:
         record = f"""  <section class="section" aria-labelledby="votes-none">
     <div class="section-head"><h2 class="section-title" id="votes-none">Votes and bills</h2></div>
-    <p class="fact">{e(p['display'])} is not on any {p['chamber']} roll call sheet from the {ordinal(current - 1)} General Assembly, which met in {SESSION_END_YEAR(current - 1) - 1} and {SESSION_END_YEAR(current - 1)}, so there is no voting record to show yet. Votes in the {ordinal(current)} will appear here after they are recorded.</p>
+    <p class="fact">{e(p['display'])} is not on any roll call sheet from the {ordinal(current - 1)} General Assembly, which met in {SESSION_END_YEAR(current - 1) - 1} and {SESSION_END_YEAR(current - 1)}, so there is no voting record to show yet. Votes in the {ordinal(current)} will appear here after they are recorded.</p>
   </section>
 """
     pager = "".join(f'<a href="/lawmakers/{x["slug"]}/">{label}: {e(x["display"])}, District {x["district"]}</a>' for label, x in (("Previous", before), ("Next", after)) if x)
@@ -355,7 +360,7 @@ def vote_files(people: list[dict], rolls: dict[int, dict]) -> dict[str, dict]:
     out = {}
     for session in rolls:
         for chamber in ROLE:
-            members = {p["slug"]: s for p in people if p["chamber"] == chamber for s in p["sessions"] if s["session"] == session}
+            members = {p["slug"]: s for p in people for s in p["sessions"] if s["session"] == session and s["chamber"] == chamber}
             calls = [r for r in reversed(rolls[session]["rolls"]) if r["chamber"] == chamber]
             if not calls or not members:
                 continue
