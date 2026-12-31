@@ -117,17 +117,21 @@ def service_lines(member: dict) -> list[str]:
     return [s for s in lines if re.search(r"\d{4}", s)]
 
 
-def served_in(member: dict, session: int, sponsored: bool, chamber: str) -> bool:
+def served_in(member: dict, session: int, sponsored: bool, chamber: str) -> bool | None:
     """Whether the member sat in the given chamber in the session's last year.
 
     Uses the state's service line. When it gives no years, the member's own
     state ID on a bill from that session is the evidence.
     """
+    # None: the line starts in the session's last year. That is either someone who joined late in the
+    # session or someone elected that November for the next one, and the line alone cannot say.
     year, spans = SESSION_END_YEAR(session), []
     for line in service_lines(member):
         spans += [(m.group(1).title(), int(m.group(2)), 9999 if m.group(3).lower() == "present" else int(m.group(3))) for m in SPAN.finditer(line)]
     if spans:
-        return any(c == chamber and start < year <= end for c, start, end in spans)
+        if any(c == chamber and start < year <= end for c, start, end in spans):
+            return True
+        return None if sponsored and any(c == chamber and start == year for c, start, end in spans) else False
     return sponsored
 
 
@@ -163,7 +167,7 @@ def assemble(members: dict, registry: dict, rolls: dict[int, dict], bills: dict[
                 served = served_in(m, session, any(b["chamber"] == chamber for b in sponsored), chamber)
                 if not sheet and not served and chamber != m["chamber"]:
                     continue
-                if bool(sheet) != served:
+                if served is not None and bool(sheet) != served:
                     raise RuntimeError(f"{m['name']}: {chamber}, service {m['service']} and roll call name {sheet!r} disagree for {session}")
                 votes = [{**r, "vote": r["votes"][sheet], "title": title(r, session)}
                          for r in reversed(calls) if sheet and sheet in r["votes"]]
@@ -280,7 +284,7 @@ def member_page(p: dict, before: dict | None, after: dict | None, current: int) 
     head = page_head(title, desc, path, [("First State Lens", "/"), ("Lawmakers", "/lawmakers/"), (p["display"], path)])
     phone = f'<a href="tel:+1{re.sub(r"[^0-9]", "", p["phone"])}">{e(p["phone"])}</a>' if p["phone"] else 'Not listed. Legislative Hall: <a href="tel:+13027444114">302-744-4114</a>'
     email = f'<a href="mailto:{e(p["email"])}">{e(p["email"])}</a>' if p["email"] else "Not listed"
-    facts = [("Seat", e(seat)), ("Party", e(p["party"])), ("In the legislature", "<br>".join(e(s.replace(" - ", " to ")) for s in service_lines(p)) or "Not listed"),
+    facts = [("Seat", e(seat)), ("Party", e(p["party"])), ("Years of service", "<br>".join(e(s.replace(" - ", " to ")) for s in service_lines(p)) or "The state does not list them"),
              ("Next election for this seat", str(p["next_election"])), ("Office phone at Legislative Hall", phone), ("Office email", email)]
     dl = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts)
     if p["committees"]:

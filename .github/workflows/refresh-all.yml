@@ -103,6 +103,7 @@ jobs:
           # Lawmaker pages: roster, committees and this session's roll calls (new ones only).
           run "Members"         etl.sources.de_members --out lawmakers/data
           run "RollCalls"       etl.sources.de_roll_calls --session 154 --out lawmakers/data
+          run "RollCallsLast"   etl.sources.de_roll_calls --session 153 --out lawmakers/data --reread
           run "LawmakerPages"   etl.pages.lawmaker_pages
           run "LensPoints"      etl.sources.lens_points --out lens/data
           if [ "$fail" -ne 0 ]; then

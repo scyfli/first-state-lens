@@ -120,7 +120,7 @@ def test_unknown_codes_and_a_stale_registry_stop_the_run():
 
 @pytest.mark.parametrize("line, served", [
     ("State Senate, 2012 to present Majority Whip, 2016 to 2018", True), ("Senate, February 15, 2025 - Present", True),
-    ("State Senate 2026 - Present", False), ("House of Representatives, 2012 to 2018", False), ("Senate, 2010 to 2022", False)])
+    ("House of Representatives, 2012 to 2018", False), ("Senate, 2010 to 2022", False)])
 def test_service_text_has_many_formats(line, served):
     m = {**MEMBERS["members"][0], "service": [line]}
     assert lp.served_in(m, 153, not served, "Senate") is served
@@ -161,3 +161,9 @@ def test_a_member_who_changed_chambers_keeps_the_old_record(site):
     text = page(site, "kim-stone")
     assert "General Assembly, as a State Representative" in text and "/lawmakers/data/house-153.json" in text
     assert "is on the sheet for 2 of them" in text
+
+
+def test_a_member_who_joined_in_the_last_year_is_accepted_with_evidence():
+    late = {**MEMBERS["members"][0], "service": ["Senate, February 15, 2026 - Present"]}
+    assert lp.served_in(late, 153, True, "Senate") is None      # sponsored a bill: the sheet decides
+    assert lp.served_in(late, 153, False, "Senate") is False    # no evidence: a name on a sheet stops the run

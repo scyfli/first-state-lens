@@ -149,10 +149,13 @@ def test_every_sheet_comes_due_within_twelve_weeks():
 
 def test_an_empty_sheet_or_missing_totals_is_unread_not_zero(tmp_path):
     blank = {k: v for k, v in row(2).items() if not k.endswith("Total")}
-    client = Fake([row(1), blank, row(3)], {1: sheet(1, GOOD), 3: sheet(3, [])})
+    client = Fake([row(1), blank, row(3)], {1: sheet(1, GOOD), 2: sheet(2, []), 3: sheet(3, [])})
     got = rc.pull(153, tmp_path, client)
     assert (got["rolls"], got["unnamed"]) == (1, 1) and [(u["id"], u["chamber"]) for u in got["unread"]] == [(3, "House")]
-    assert client.asked == [1, 3]  # no names to ask for on roll 2
+    assert client.asked == [1, 2, 3]
+    client.asked.clear()
+    rc.pull(153, tmp_path, client, today=LATER)
+    assert client.asked == [3]  # roll 2 was opened and is empty; it waits for its turn
 
 
 def test_not_voting_is_counted_and_the_full_bill_name_is_kept():
@@ -166,3 +169,22 @@ def test_a_conflict_the_state_counts_twice_is_accepted():
     assert rc.parse_votes(roll, sheet(1, GOOD + [("Delta", "C")]))["Delta"] == "C"
     with pytest.raises(RuntimeError, match="does not match"):
         rc.parse_votes(rc.parse_roll({**row(1), "NotVotingTotal": 2, "ConflictTotal": 1}), sheet(1, GOOD + [("Delta", "C")]))
+
+
+def test_names_on_a_sheet_the_list_gives_no_count_for_are_kept(tmp_path):
+    blank = {k: v for k, v in row(2).items() if not k.endswith("Total")}
+    body = sheet(2, GOOD)
+    body["Model"].update(YesVoteCount=1, NoVoteCount=1, AbsentVoteCount=1)
+    got = rc.pull(153, tmp_path, Fake([blank], {2: body}))
+    assert (got["rolls"], got["unnamed"], got["unread"]) == (1, 0, [])
+
+
+def test_an_ended_session_still_picks_up_corrections(tmp_path):
+    client = Fake([row(11), row(12)], {i: sheet(i, GOOD) for i in (11, 12)})
+    rc.pull(153, tmp_path, client)
+    body = sheet(11, [("Alpha", "Y"), ("Beta", "Y"), ("Gamma", "A")])
+    body["Model"].update(YesVoteCount=2, NoVoteCount=0, AbsentVoteCount=1)
+    client.sheets[11] = body; client.asked.clear()
+    assert rc.reread(153, tmp_path, client, today=LATER) == {"reread": 1, "changed": 1} and client.asked == [11]
+    rolls = json.loads((tmp_path / "rolls-153.json").read_text())["rolls"]
+    assert rolls[0]["votes"]["Beta"] == "Y" and rolls[0]["totals"]["yes"] == 2 and rolls[1]["votes"]["Beta"] == "N"

@@ -43,6 +43,8 @@ SEATS = {"Senate": 21, "House": 41}
 TOTALS = {"yes": "YesTotal", "no": "NoTotal", "not_voting": "NotVotingTotal",
           "absent": "AbsentTotal", "conflict": "ConflictTotal"}
 
+SHEET_TOTALS = {"yes": "YesVoteCount", "no": "NoVoteCount", "not_voting": "NotVotingCount",
+                "absent": "AbsentVoteCount", "conflict": "ConflictVoteCount"}
 CODES = {"Y": "yes", "N": "no", "X": "not_voting", "A": "absent", "C": "conflict"}
 
 
@@ -125,6 +127,18 @@ def list_rolls(client: Client, session: int) -> list[dict]:
     return sorted(rolls.values(), key=lambda r: (r["date"], r["id"]))
 
 
+def open_sheet(client: Client, roll: dict) -> dict:
+    body = client.post(VOTE_URL, {"rollCallId": roll["id"]})
+    model = body.get("Model") or {}
+    if not body.get("Success") or int(model.get("RollCallId") or 0) != roll["id"]:
+        raise RuntimeError(f"roll call {roll['id']}: no vote sheet returned")
+    return body
+
+
+def with_sheet_totals(roll: dict, body: dict) -> dict:
+    return {**roll, "totals": {k: int(body["Model"].get(f) or 0) for k, f in SHEET_TOTALS.items()}}
+
+
 def parse_votes(roll: dict, body: dict) -> dict[str, str]:
     """{short name: the sheet's vote code}. Every kind of vote must add up to the official totals."""
     model = body.get("Model") or {}
@@ -181,7 +195,8 @@ def pull(session: int, out: Path, client: Client, partial: Path | None = None, t
     for source in (target, partial):
         if source and source.exists():
             known.update({r["id"]: r for r in json.loads(source.read_text(encoding="utf-8"))["rolls"]})
-    kept = json.loads(target.read_text(encoding="utf-8"))["rolls"] if target.exists() else []
+    before = json.loads(target.read_text(encoding="utf-8")) if target.exists() else {"rolls": []}
+    kept, nameless = before["rolls"], {u["id"] for u in before.get("unnamed", []) if u.get("sheet") == "empty"}
     published = {r["id"] for r in kept}
     listed = json.loads(partial.read_text(encoding="utf-8")).get("listed") if partial and partial.exists() else None
     rolls = listed or list_rolls(client, session)
@@ -193,8 +208,21 @@ def pull(session: int, out: Path, client: Client, partial: Path | None = None, t
     done, unread, unnamed, fetched = [], [], [], 0
     for roll in rolls:
         if not any(roll["totals"].values()) and roll["id"] not in published:
-            # The state lists these with a result but no count and no names. Nothing to show per member.
-            unnamed.append({k: roll[k] for k in ("id", "chamber", "date", "bill", "result")})
+            # The list gives a result but no count. Only the sheet itself can say whether there are names.
+            entry = {k: roll[k] for k in ("id", "chamber", "date", "bill", "result")} | {"sheet": "empty"}
+            if roll["id"] in nameless and not due_again(roll, today):
+                unnamed.append(entry)
+                continue
+            try:
+                body = open_sheet(client, roll)
+                fetched += 1
+                if not body["Model"].get("AssemblyMemberVotes"):
+                    unnamed.append(entry)
+                else:
+                    roll = with_sheet_totals(roll, body)
+                    done.append({**roll, "votes": parse_votes(roll, body)})
+            except RuntimeError as exc:
+                unread.append({"id": roll["id"], "chamber": roll["chamber"], "bill": roll["bill"], "reason": str(exc)})
             continue
         old = known.get(roll["id"])
         if old and old["totals"] == roll["totals"] and not (roll["id"] in published and due_again(roll, today)):
@@ -221,12 +249,33 @@ def pull(session: int, out: Path, client: Client, partial: Path | None = None, t
     return {"rolls": len(done), "fetched": fetched, "unnamed": len(unnamed), "unread": unread}
 
 
+def reread(session: int, out: Path, client: Client, today: datetime.date | None = None) -> dict:
+    """For a session that has ended: no new roll calls, so only read the sheets that are due again."""
+    target, today = out / f"rolls-{session}.json", today or datetime.date.today()
+    data, read, changed = json.loads(target.read_text(encoding="utf-8")), 0, 0
+    for i, roll in enumerate(data["rolls"]):
+        if not due_again(roll, today):
+            continue
+        body = open_sheet(client, roll)
+        fresh = with_sheet_totals(roll, body)
+        fresh["votes"] = parse_votes(fresh, body)
+        read, changed = read + 1, changed + (fresh["votes"] != roll["votes"])
+        data["rolls"][i] = fresh
+    if changed:
+        write_json(target, data)
+    return {"reread": read, "changed": changed}
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--session", type=int, required=True)
     p.add_argument("--out", type=Path, default=Path("lawmakers/data"))
     p.add_argument("--partial", type=Path, help="progress file for a long first run")
+    p.add_argument("--reread", action="store_true", help="session has ended: only re-read sheets that are due")
     a = p.parse_args(argv)
+    if a.reread:
+        print(json.dumps(reread(a.session, a.out, Client())))
+        return 0
     print(json.dumps(pull(a.session, a.out, Client(), a.partial), indent=1))
     return 0
 
