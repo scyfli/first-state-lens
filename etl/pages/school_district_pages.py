@@ -103,23 +103,23 @@ MEASURES = [
 
 STYLE = """<style>
   :root { --accent-primary: var(--indigo-400); }
-  .title-eyebrow { color: var(--indigo-400); border-color: rgba(129,140,248,0.25); background: rgba(129,140,248,0.05); }
-  .title-eyebrow::before { background: var(--indigo-400); box-shadow: 0 0 6px var(--indigo-400); }
+  .title-eyebrow { color: var(--indigo-400); border-color: rgba(61,79,156,0.25); background: rgba(61,79,156,0.05); }
+  .title-eyebrow::before { background: var(--indigo-400); box-shadow: none; }
   .neutrality { border-left-color: var(--indigo-400); }
-  .crumbs { font-size: 13px; color: var(--text-tertiary); margin-bottom: 18px; }
+  .crumbs { font-size: 15px; color: var(--text-tertiary); margin-bottom: 18px; }
   .crumbs a { color: var(--text-secondary); }
-  .fact { font-size: 14px; color: var(--text-secondary); line-height: 1.6; max-width: 860px; margin-top: 12px; }
+  .fact { font-size: 16px; color: var(--text-secondary); line-height: 1.6; max-width: 860px; margin-top: 12px; }
   .fact strong { color: var(--text-primary); }
   .fact a, .note a { color: var(--text-primary); }
-  .note { background: var(--surface-elevated); border: 1px solid var(--border-default); border-radius: 14px; padding: 18px 20px; max-width: 980px; font-size: 14px; color: var(--text-secondary); line-height: 1.6; margin-top: 14px; }
-  .src { font-size: 12px; color: var(--text-tertiary); margin-top: 10px; line-height: 1.6; }
+  .note { background: var(--surface-elevated); border: 1px solid var(--border-default); border-radius: 14px; padding: 18px 20px; max-width: 980px; font-size: 16px; color: var(--text-secondary); line-height: 1.6; margin-top: 14px; }
+  .src { font-size: 14px; color: var(--text-tertiary); margin-top: 10px; line-height: 1.6; }
   .src a { color: var(--text-tertiary); }
   .table-wrap { overflow-x: auto; max-width: 100%; }
-  .data-table th[scope=row] { text-transform: none; letter-spacing: 0; font-family: 'Inter', sans-serif; font-size: 13.5px; color: var(--text-primary); font-weight: 500; }
-  .data-table .def { display: block; font-size: 12px; color: var(--text-tertiary); font-weight: 400; margin-top: 3px; }
+  .data-table th[scope=row] { text-transform: none; letter-spacing: 0; font-family: var(--font); font-size: 15px; color: var(--text-primary); font-weight: 500; }
+  .data-table .def { display: block; font-size: 14px; color: var(--text-tertiary); font-weight: 400; margin-top: 3px; }
   .data-table td a { color: var(--text-secondary); }
   .data-table td { white-space: nowrap; }
-  .back { font-size: 14px; margin-top: 8px; }
+  .back { font-size: 16px; margin-top: 8px; }
   .back a { color: var(--text-primary); }
 </style>"""
 
@@ -138,7 +138,7 @@ def head(title: str, desc: str, path: str, crumbs: list[tuple[str, str]], datase
 <meta name="description" content="{e(desc)}" />
 <link rel="canonical" href="{e(url)}" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="theme-color" content="#030712" />
+<meta name="theme-color" content="#1c6a86" />
 <meta name="geo.region" content="US-DE" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -157,7 +157,7 @@ def head(title: str, desc: str, path: str, crumbs: list[tuple[str, str]], datase
 <meta name="twitter:image" content="{SITE}/assets/og-image.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/fsl.css" />
 {STYLE}
 <script type="application/ld+json">
@@ -172,17 +172,8 @@ def head(title: str, desc: str, path: str, crumbs: list[tuple[str, str]], datase
 <div class="container">
 
   <header class="topbar">
-    <a class="brand" href="/" style="text-decoration:none;color:inherit;">
-      <div class="brand-mark">FS</div>
-      <div class="brand-text">
-        <div class="brand-name">First State Lens</div>
-        <div class="brand-tagline">Civic Analytics Lab · Delaware</div>
-      </div>
-    </a>
-    <div class="topbar-meta">
-      <div class="meta-item"><span>SCHOOL REPORT CARD</span></div>
-      <div class="meta-item"><a href="/schools/">All districts</a></div>
-    </div>
+    <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
 
   <main>

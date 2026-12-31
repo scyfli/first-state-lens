@@ -100,6 +100,7 @@ jobs:
             echo "FAILED: Inspections"; fail=1
           fi
           echo "::endgroup::"
+          run "LensPoints"      etl.sources.lens_points --out lens/data
           if [ "$fail" -ne 0 ]; then
             echo "::warning::One or more pullers failed; committing only the dashboards that refreshed cleanly."
           fi
@@ -120,6 +121,7 @@ jobs:
             campaign-finance/data/
             reassessment/data/
             inspections/
+            lens/data/
             road-safety/
             spending/index.html
           if-no-files-found: warn
@@ -136,4 +138,4 @@ jobs:
           scripts/publish-refresh.sh "refresh-all: dashboard data refresh (${REASON})" \
             schools/data schools/district schools/index.html spending/data water/data \
             water/index.html water/system federal/data childcare/data votes/data \
-            campaign-finance/data reassessment/data inspections _redirects sitemap.xml road-safety spending/index.html
+            campaign-finance/data reassessment/data inspections lens/data _redirects sitemap.xml road-safety spending/index.html

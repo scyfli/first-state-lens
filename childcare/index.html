@@ -7,14 +7,14 @@
 <meta name="description" content="Licensed childcare providers, capacity, and quality across Delaware, with children-per-slot by county. Public data, sourced, nonpartisan." />
 <link rel="canonical" href="https://firststatelens.com/childcare/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="theme-color" content="#030712" />
+<meta name="theme-color" content="#1c6a86" />
 <meta name="geo.region" content="US-DE" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="First State Lens" />
 <meta property="og:title" content="Childcare Access in Delaware — First State Lens" />
-<meta property="og:description" content="Every licensed childcare provider, its capacity and quality rating, and the number of young children per licensed slot, county by county across Delaware. Public data, sourced, nonpartisan." />
+<meta property="og:description" content="Every licensed child care center in Delaware with its capacity and quality rating, and the number of young children per licensed slot in each county. Public data, sourced, nonpartisan." />
 <meta property="og:url" content="https://firststatelens.com/childcare/" />
 <meta property="og:image" content="https://firststatelens.com/assets/og-image.png" />
 <meta property="og:image:width" content="1200" />
@@ -22,14 +22,14 @@
 <meta property="og:locale" content="en_US" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Childcare Access in Delaware — First State Lens" />
-<meta name="twitter:description" content="Every licensed childcare provider, its capacity and quality rating, and the number of young children per licensed slot, county by county across Delaware. Public data, sourced, nonpartisan." />
+<meta name="twitter:description" content="Every licensed child care center in Delaware with its capacity and quality rating, and the number of young children per licensed slot in each county. Public data, sourced, nonpartisan." />
 <meta name="twitter:image" content="https://firststatelens.com/assets/og-image.png" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "Childcare Access in Delaware",
-  "description": "Every licensed childcare provider in Delaware, its capacity and quality rating, and children-per-licensed-slot by county, from the Delaware Office of Child Care Licensing and U.S. Census. Nonpartisan, source-traced.",
+  "description": "Every licensed child care center in Delaware with its capacity and quality rating, and children per licensed slot by county, from the Delaware Office of Child Care Licensing and U.S. Census. Nonpartisan, source-traced.",
   "url": "https://firststatelens.com/childcare/",
   "isAccessibleForFree": true,
   "license": "https://firststatelens.com/",
@@ -70,29 +70,30 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.min.css" rel="stylesheet" />
 <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.min.js"></script>
+<script src="/assets/map-base.js"></script>
 <link rel="stylesheet" href="/assets/fsl.css" />
 <style>
   /* Childcare accent: violet (families / early childhood). */
   :root { --accent-primary: var(--violet-400); }
-  .title-eyebrow { color: var(--violet-400); border-color: rgba(167,139,250,0.25); background: rgba(167,139,250,0.05); }
-  .title-eyebrow::before { background: var(--violet-400); box-shadow: 0 0 6px var(--violet-400); }
+  .title-eyebrow { color: var(--violet-400); border-color: rgba(90,43,130,0.25); background: rgba(90,43,130,0.05); }
+  .title-eyebrow::before { background: var(--violet-400); box-shadow: none; }
   .neutrality { border-left-color: var(--violet-400); }
   .bar-fill { background: linear-gradient(90deg, var(--violet-400), var(--indigo-500)); }
   #cc-map { width: 100%; height: 460px; border-radius: 14px; border: 1px solid var(--border-default); overflow: hidden; }
-  #cc-map .maplibregl-popup-content { background: rgba(2,6,23,0.96); color: var(--text-primary); border: 1px solid var(--border-strong); border-radius: 10px; font-family: 'Inter', sans-serif; font-size: 13px; }
+  #cc-map .maplibregl-popup-content { background: rgba(255,255,255,0.96); color: var(--text-primary); border: 1px solid var(--border-strong); border-radius: 10px; font-family: var(--font); font-size: 15px; }
   #cc-map .maplibregl-popup-content strong { color: var(--violet-400); }
   #cc-map .maplibregl-popup-tip { display: none; }
   #cc-map .maplibregl-ctrl-attrib a { text-decoration: underline; }
-  .nm-note { font-size: 14px; color: var(--text-secondary); line-height: 1.6; max-width: 860px; margin: 8px 0; }
+  .nm-note { font-size: 16px; color: var(--text-secondary); line-height: 1.6; max-width: 860px; margin: 8px 0; }
   .nm-note a { color: var(--text-primary); }
-  .nm-controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 12px 0; font-size: 14px; color: var(--text-secondary); }
-  .nm-controls button, .nm-controls select { font: inherit; font-size: 14px; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong); background: var(--surface-elevated); color: var(--text-primary); }
+  .nm-controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 12px 0; font-size: 16px; color: var(--text-secondary); }
+  .nm-controls button, .nm-controls select { font: inherit; font-size: 16px; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong); background: var(--surface-elevated); color: var(--text-primary); }
   .nm-controls button { border-color: var(--violet-400); cursor: pointer; }
   .nm-list { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 8px; max-width: 860px; }
-  .nm-list li { background: var(--surface-elevated); border: 1px solid var(--border-default); border-radius: 10px; padding: 10px 14px; font-size: 14px; color: var(--text-secondary); line-height: 1.5; }
+  .nm-list li { background: var(--surface-elevated); border: 1px solid var(--border-default); border-radius: 10px; padding: 10px 14px; font-size: 16px; color: var(--text-secondary); line-height: 1.5; }
   .nm-list strong { color: var(--text-primary); }
 </style>
 </head>
@@ -101,35 +102,30 @@
 <div class="container">
 
   <header class="topbar">
-    <div class="brand">
-      <div class="brand-mark">FS</div>
-      <div class="brand-text">
-        <div class="brand-name">First State Lens</div>
-        <div class="brand-tagline">Civic Analytics Lab · Delaware</div>
-      </div>
-    </div>
-    <div class="topbar-meta">
-      <div class="meta-item"><span class="pulse-dot"></span><span>LIVE DATA</span></div>
-      <div class="meta-item"><span id="meta-providers">— PROVIDERS</span></div>
-    </div>
+    <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
+  <div class="page-meta"><div class="meta-item"><span id="meta-providers">— PROVIDERS</span></div></div>
 
   <main>
   <div class="title-block">
     <span class="title-eyebrow">Childcare Access · Delaware</span>
-    <h1 class="title-h1">Childcare access across <span class="highlight">Delaware</span></h1><!-- page-date --><p class="section-meta">Updated <time datetime="2026-12-15">December 15, 2026</time></p><!-- /page-date -->
-    <p class="title-sub">Every licensed childcare provider in the state, their capacity and quality rating, and how many young children there are for each licensed slot — county by county. Built from Delaware's licensing data and Census population counts.</p>
+    <h1 class="title-h1">Childcare access across <span class="highlight">Delaware</span></h1><!-- page-date --><p class="section-meta">Updated <time datetime="2026-12-30">December 30, 2026</time></p><!-- /page-date -->
+    <p class="title-sub">How many licensed child care places Delaware has for its young children, county by county, and every licensed child care center with its capacity and STARS rating. Built from Delaware's licensing data and Census population counts.</p>
   </div>
 
   <p class="neutrality">
     <strong>How to read this.</strong> "Children per licensed slot" compares the number of children under six in a county (US Census) to the total licensed capacity of childcare providers there (Delaware Office of Child Care Licensing). A higher number means more young children for each available slot. It is a measure of <strong>supply against population</strong>, not a waitlist — not every family uses formal care, and licensed capacity is not the same as current enrollment. The STARS rating is Delaware's voluntary quality program; "Not Participating" means a provider has not enrolled in it, not that it is low quality. First State Lens adds no judgment. We show you the data; you decide.
+  </p>
+  <p class="neutrality">
+    <strong>What we leave out and why.</strong> Many licensed providers care for children in their own homes. They count in the totals on this page, but we do not name them, map them or list their towns, because the address is a private home. The state's <a href="https://education.delaware.gov/families/birth-age-5/occl/">Office of Child Care Licensing</a> has a search that includes them.
   </p>
 
   <section class="kpi-grid" aria-label="Headline figures">
     <div class="kpi-card">
       <div class="kpi-label">Licensed Providers</div>
       <div class="kpi-value" id="kpi-providers">—</div>
-      <div class="kpi-context">Distinct licensed childcare providers statewide (deduplicated across age-group listings).</div>
+      <div class="kpi-context">Centers and home providers statewide, each counted once. <span id="kpi-split"></span></div>
       <div class="kpi-source">SOURCE · DE OFFICE OF CHILD CARE LICENSING</div>
     </div>
     <div class="kpi-card">
@@ -157,7 +153,7 @@
       <h2 class="section-title" id="county-title">Access by county</h2>
       <span class="section-meta">CHILDREN UNDER 6 PER LICENSED SLOT</span>
     </div>
-    <div class="panel">
+    <div class="panel" tabindex="0" role="region" aria-label="Child care table">
       <table class="data-table">
         <caption>Licensed childcare supply against the under-6 population, by Delaware county. Higher children-per-slot indicates tighter supply.</caption>
         <thead><tr><th scope="col">County</th><th scope="col" class="num">Providers</th><th scope="col" class="num">Licensed capacity</th><th scope="col" class="num">Children under 6</th><th scope="col" class="num">Children per slot</th></tr></thead>
@@ -169,19 +165,19 @@
 
   <section class="section" aria-labelledby="map-title">
     <div class="section-head">
-      <h2 class="section-title" id="map-title">Every licensed provider</h2>
+      <h2 class="section-title" id="map-title">Every licensed child care center</h2>
       <span class="section-meta">LIVE · MAPLIBRE + GEOJSON</span>
     </div>
-    <div id="cc-map" role="region" aria-label="Map of Delaware licensed childcare providers. Pan and zoom; select a point for the provider's name, capacity, and STARS rating."></div>
+    <div id="cc-map" role="region" aria-label="Map of Delaware's licensed child care centers. Pan and zoom; select a point for the center's name, capacity, and STARS rating."></div>
     <p class="kpi-source" style="margin-top:12px;">SOURCE · FIRSTMAP DE_CHILDCARECENTERS · POINTS SIZED BY LICENSED CAPACITY</p>
   </section>
 
   <section class="section" aria-labelledby="near-title">
     <div class="section-head">
-      <h2 class="section-title" id="near-title">Licensed child care near you</h2>
+      <h2 class="section-title" id="near-title">Licensed child care centers near you</h2>
       <span class="section-meta">YOUR LOCATION STAYS IN YOUR BROWSER</span>
     </div>
-    <p class="nm-note">Share your location to list the 25 closest licensed providers, closest first, or pick a town to list every provider there, A to Z. Your location is used only on this page, in your browser; it is never sent to First State Lens or anyone else. Distance is a straight line, not a driving route. Call a provider to ask about openings: licensed capacity is not the same as open slots.</p>
+    <p class="nm-note">Share your location to list the 25 closest licensed centers, closest first, or pick a town to list every center there, A to Z. Your location is used only on this page, in your browser; it is never sent to First State Lens or anyone else. Distance is a straight line, not a driving route. Call a center to ask about openings: licensed capacity is not the same as open slots.</p>
     <div class="nm-controls">
       <button type="button" id="nm-locate">Use my location</button>
       <label for="nm-town">or pick a town</label>
@@ -235,6 +231,7 @@
 
     document.getElementById("meta-providers").textContent = fmtInt(s.total_providers) + " PROVIDERS";
     document.getElementById("kpi-providers").textContent = fmtInt(s.total_providers);
+    if (s.total_centers) document.getElementById("kpi-split").textContent = fmtInt(s.total_centers) + " are centers.";
     document.getElementById("kpi-capacity").textContent = fmtInt(s.total_capacity);
     document.getElementById("kpi-children").textContent = fmtInt(s.total_children_under_6);
     document.getElementById("kpi-ratio").textContent = s.statewide_children_per_slot;
@@ -249,13 +246,13 @@
     // (not a low rating). Ordinal, so the hue carries meaning.
     const starColor = (label) => {
       const l = (label || "").toLowerCase();
-      if (l.includes("five")) return "#f59e0b";
-      if (l.includes("four")) return "#fbbf24";
-      if (l.includes("three")) return "#fcd34d";
+      if (l.includes("five")) return "#855400";
+      if (l.includes("four")) return "#855400";
+      if (l.includes("three")) return "#855400";
       if (l.includes("two")) return "#fde68a";
       if (l.includes("one")) return "#fef08a";
       if (l.includes("starting")) return "#c7d2fe";
-      return "#64748b"; // Not Participating / Unrated — neutral, never red
+      return "#476068"; // Not Participating / Unrated — neutral, never red
     };
     document.getElementById("stars-bars").innerHTML = sd.map((x) =>
       `<div class="bar-row"><span class="bar-label">${esc(x.label)}</span><span class="bar-track"><span class="bar-fill" style="width:${(x.count / max * 100).toFixed(1)}%;background:${starColor(x.label)}"></span></span><span class="bar-value">${fmtInt(x.count)}</span></div>`).join("");
@@ -271,24 +268,21 @@
     if (typeof maplibregl === "undefined") return;
     const map = new maplibregl.Map({
       container: "cc-map",
-      style: {
-        version: 8,
-        sources: { carto: { type: "raster", tiles: ["https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png"], tileSize: 256, attribution: "© OpenStreetMap © CARTO" } },
-        layers: [{ id: "carto", type: "raster", source: "carto" }],
-      },
-      center: [-75.5, 39.1], zoom: 7.4,
+      style: FSLMap.style(),
+      center: [-75.42, 39.15], zoom: 7.2,
     });
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
     map.on("load", async () => {
       try {
+        await FSLMap.fill(map);
         const g = await (await fetch("./data/providers.geojson", { cache: "no-cache" })).json();
         map.addSource("providers", { type: "geojson", data: g });
         map.addLayer({
           id: "providers", type: "circle", source: "providers",
           paint: {
             "circle-radius": ["interpolate", ["linear"], ["get", "capacity"], 0, 3, 50, 5, 200, 9],
-            "circle-color": "#a78bfa", "circle-opacity": 0.7,
-            "circle-stroke-width": 1, "circle-stroke-color": "rgba(167,139,250,0.4)",
+            "circle-color": "#5a2b82", "circle-opacity": 0.7,
+            "circle-stroke-width": 1, "circle-stroke-color": "rgba(90,43,130,0.4)",
           },
         });
         map.on("click", "providers", (e) => {
@@ -336,12 +330,12 @@
     [...new Set(fs.map((f) => f.properties.city).filter(Boolean))].sort((a, b) => a.localeCompare(b)).forEach((c) => {
       const o = document.createElement("option"); o.value = c; o.textContent = c; sel.appendChild(o);
     });
-  }).catch(() => { status.textContent = "The provider list did not load. Try again later."; });
+  }).catch(() => { status.textContent = "The list did not load. Try again later."; });
   sel.addEventListener("change", () => {
     if (!sel.value) { list.hidden = true; status.textContent = ""; return; }
     get().then((fs) => {
       const rows = fs.filter((f) => f.properties.city === sel.value).map((f) => ({ f })).sort((a, b) => a.f.properties.name.localeCompare(b.f.properties.name));
-      status.textContent = rows.length + " licensed provider" + (rows.length === 1 ? "" : "s") + " listed in " + sel.value + ", A to Z.";
+      status.textContent = rows.length + " licensed center" + (rows.length === 1 ? "" : "s") + " listed in " + sel.value + ", A to Z.";
       render(rows, false);
     });
   });
@@ -352,9 +346,9 @@
       const me = [pos.coords.longitude, pos.coords.latitude];
       get().then((fs) => {
         const rows = fs.map((f) => ({ f, d: miles(me, f.geometry.coordinates) })).sort((a, b) => a.d - b.d).slice(0, 25);
-        if (!rows.length || rows[0].d > 30) { status.textContent = "No licensed Delaware provider within 30 miles of your location. Pick a town instead."; list.hidden = true; return; }
+        if (!rows.length || rows[0].d > 30) { status.textContent = "No licensed Delaware center within 30 miles of your location. Pick a town instead."; list.hidden = true; return; }
         sel.value = "";
-        status.textContent = "The 25 licensed providers closest to you, closest first (straight-line distance).";
+        status.textContent = "The 25 licensed centers closest to you, closest first (straight-line distance).";
         render(rows, true);
       });
     }, () => { status.textContent = "Location was not shared. Pick a town instead."; }, { timeout: 10000, maximumAge: 300000 });

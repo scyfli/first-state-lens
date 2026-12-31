@@ -7,7 +7,7 @@
 <meta name="description" content="A live, nonpartisan tracker for Delaware Senate Bill 272 — project labor agreements for school construction. Status, sponsors, the action timeline, and the recorded Senate vote. Public data, sourced." />
 <link rel="canonical" href="https://firststatelens.com/bill-tracker/sb-272/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="theme-color" content="#030712" />
+<meta name="theme-color" content="#1c6a86" />
 <meta name="geo.region" content="US-DE" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -70,48 +70,48 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/fsl.css" />
 <style>
   /* Bill Tracker accent: legislative gold — deliberately NOT party red/blue. */
-  :root { --accent-primary: #d8a13a; }
-  .title-eyebrow { color: #d8a13a; border-color: rgba(216,161,58,0.28); background: rgba(216,161,58,0.06); }
-  .title-eyebrow::before { background: #d8a13a; box-shadow: 0 0 6px #d8a13a; }
-  .neutrality { border-left-color: #d8a13a; }
+  :root { --accent-primary: #7a5510; }
+  .title-eyebrow { color: #7a5510; border-color: rgba(122,85,16,0.28); background: rgba(122,85,16,0.06); }
+  .title-eyebrow::before { background: #7a5510; box-shadow: none; }
+  .neutrality { border-left-color: #7a5510; }
 
   .progress { display:flex; gap:10px; flex-wrap:wrap; margin:4px 0 8px; }
   .stage { flex:1 1 150px; border:1px solid var(--border-strong); border-radius:10px; padding:12px 14px; background:var(--surface-base); }
-  .stage .st-step { font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--text-tertiary); }
+  .stage .st-step { font-family: var(--font); font-size:14px; color:var(--text-tertiary); }
   .stage .st-name { font-weight:600; margin-top:3px; }
-  .stage .st-state { font-size:12px; margin-top:6px; color:var(--text-tertiary); }
-  .stage.done { border-color:rgba(216,161,58,0.5); }
-  .stage.done .st-state { color:#d8a13a; }
+  .stage .st-state { font-size:14px; margin-top:6px; color:var(--text-tertiary); }
+  .stage.done { border-color:rgba(122,85,16,0.5); }
+  .stage.done .st-state { color:#7a5510; }
   .stage.active { border-color:var(--text-primary); }
   .stage.active .st-state { color:var(--text-primary); }
 
   .timeline { list-style:none; margin:0; padding:0; }
   .timeline li { position:relative; padding:10px 0 10px 26px; border-left:2px solid var(--border-strong); margin-left:6px; }
-  .timeline li::before { content:""; position:absolute; left:-7px; top:16px; width:10px; height:10px; border-radius:50%; background:var(--surface-base); border:2px solid #d8a13a; }
-  .timeline .tl-date { font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--text-tertiary); letter-spacing:.04em; }
-  .timeline .tl-chamber { font-family:'JetBrains Mono',monospace; font-size:10px; text-transform:uppercase; letter-spacing:.06em; color:#d8a13a; margin-left:8px; }
+  .timeline li::before { content:""; position:absolute; left:-7px; top:16px; width:10px; height:10px; border-radius:50%; background:var(--surface-base); border:2px solid #7a5510; }
+  .timeline .tl-date { font-family: var(--font); font-size:14px; color:var(--text-tertiary); }
+  .timeline .tl-chamber { font-family: var(--font); font-size:14px; color:#7a5510; margin-left:8px; }
   .timeline .tl-desc { margin-top:2px; }
 
   .vote-counts { display:flex; gap:10px; flex-wrap:wrap; margin:6px 0 14px; }
-  .vc { border:1px solid var(--border-strong); border-radius:8px; padding:8px 14px; font-family:'JetBrains Mono',monospace; font-size:13px; }
+  .vc { border:1px solid var(--border-strong); border-radius:8px; padding:8px 14px; font-family: var(--font); font-size:15px; }
   .vc b { font-size:18px; display:block; }
-  .badge { font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.05em; text-transform:uppercase; padding:2px 8px; border-radius:6px; border:1px solid var(--border-strong); color:var(--text-secondary); }
+  .badge { font-family: var(--font); font-size:14px; padding:2px 8px; border-radius:6px; border:1px solid var(--border-strong); color:var(--text-secondary); }
 
   .sponsors { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:8px; }
-  .sponsor { border:1px solid var(--border-strong); border-radius:8px; padding:9px 12px; font-size:14px; }
-  .sponsor .sp-role { font-family:'JetBrains Mono',monospace; font-size:10px; text-transform:uppercase; letter-spacing:.06em; color:var(--text-tertiary); }
+  .sponsor { border:1px solid var(--border-strong); border-radius:8px; padding:9px 12px; font-size:16px; }
+  .sponsor .sp-role { font-family: var(--font); font-size:14px; color:var(--text-tertiary); }
 
   .doc-link { display:inline-block; margin:4px 10px 4px 0; }
   .positions { display:grid; gap:12px; }
-  .pos { border:1px solid var(--border-strong); border-left:3px solid var(--border-strong); border-radius:8px; padding:12px 16px; }
-  .pos h4 { margin:0 0 6px; font-size:14px; }
-  .pos .pos-tag { font-family:'JetBrains Mono',monospace; font-size:10px; text-transform:uppercase; letter-spacing:.06em; color:var(--text-tertiary); }
-  .pos ul { margin:6px 0 0; padding-left:18px; font-size:14px; color:var(--text-secondary); }
-  .pos .pos-src { font-size:12px; color:var(--text-tertiary); margin-top:8px; }
+  .pos { border:1px solid var(--border-strong); border-left:1px solid var(--line); border-radius:8px; padding:12px 16px; }
+  .pos h4 { margin:0 0 6px; font-size:16px; }
+  .pos .pos-tag { font-family: var(--font); font-size:14px; color:var(--text-tertiary); }
+  .pos ul { margin:6px 0 0; padding-left:18px; font-size:16px; color:var(--text-secondary); }
+  .pos .pos-src { font-size:14px; color:var(--text-tertiary); margin-top:8px; }
 </style>
 </head>
 <body>
@@ -119,18 +119,10 @@
 <div class="container">
 
   <header class="topbar">
-    <div class="brand">
-      <div class="brand-mark">FS</div>
-      <div class="brand-text">
-        <div class="brand-name">First State Lens</div>
-        <div class="brand-tagline">Civic Analytics Lab · Delaware</div>
-      </div>
-    </div>
-    <div class="topbar-meta">
-      <div class="meta-item"><span class="pulse-dot"></span><span>LIVE DATA</span></div>
-      <div class="meta-item"><span id="meta-session">SESSION —</span></div>
-    </div>
+    <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
+  <div class="page-meta"><div class="meta-item"><span id="meta-session">SESSION —</span></div></div>
 
   <main>
   <div class="title-block">
@@ -187,7 +179,7 @@
       <span class="section-meta">OFFICIAL SYNOPSIS</span>
     </div>
     <div class="panel">
-      <p id="abstract" style="font-size:15px; line-height:1.6;">—</p>
+      <p id="abstract" style="font-size:16px; line-height:1.6;">—</p>
       <p class="kpi-source" style="margin-top:14px;">SOURCE · OPEN STATES v3 · OFFICIAL TEXT AT LEGIS.DELAWARE.GOV</p>
     </div>
   </section>
@@ -208,7 +200,7 @@
       <h2 class="section-title" id="rc-title">The recorded vote</h2>
       <span class="section-meta">ROLL CALL · BY MEMBER</span>
     </div>
-    <div class="panel">
+    <div class="panel" tabindex="0" role="region" aria-label="Roll call">
       <div id="vote-summary"></div>
       <table class="data-table">
         <caption>How each member voted on the recorded roll call. First State Lens uses no party colors and takes no position; this is the official record.</caption>
@@ -253,7 +245,7 @@
       <span class="section-meta">ATTRIBUTED · NO POSITION TAKEN</span>
     </div>
     <div class="panel">
-      <p style="font-size:13px; color:var(--text-tertiary); margin:0 0 14px;">Summarized from public reporting. Each position is attributed to a named source. First State Lens takes no position and presents these only so the public record of the debate is visible alongside the legislative record.</p>
+      <p style="font-size:15px; color:var(--text-tertiary); margin:0 0 14px;">Summarized from public reporting. Each position is attributed to a named source. First State Lens takes no position and presents these only so the public record of the debate is visible alongside the legislative record.</p>
       <div class="positions">
         <div class="pos">
           <span class="pos-tag">In support</span>

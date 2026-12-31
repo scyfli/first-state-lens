@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://firststatelens.com/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority></url>
+  <url><loc>https://firststatelens.com/</loc><lastmod>2026-12-30</lastmod><priority>1.0</priority></url>
   <url><loc>https://firststatelens.com/candidates/</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://firststatelens.com/vote/</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://firststatelens.com/candidates/us-house/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
@@ -474,7 +474,7 @@
   <!-- WATER:END -->
   <url><loc>https://firststatelens.com/spending/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
   <url><loc>https://firststatelens.com/federal/</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://firststatelens.com/childcare/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://firststatelens.com/childcare/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
   <url><loc>https://firststatelens.com/votes/</loc><lastmod>2026-11-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://firststatelens.com/campaign-finance/</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://firststatelens.com/reassessment/</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>

@@ -7,7 +7,7 @@
 <meta name="description" content="The recorded voting record of every Delaware legislator this session — votes cast, yes, no, and participation. Public data, sourced, nonpartisan." />
 <link rel="canonical" href="https://firststatelens.com/votes/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="theme-color" content="#030712" />
+<meta name="theme-color" content="#1c6a86" />
 <meta name="geo.region" content="US-DE" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -70,19 +70,19 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/fsl.css" />
 <style>
   /* Votes accent: teal (civic / participation) — deliberately NOT party red/blue. */
-  :root { --accent-primary: #2dd4bf; }
-  .title-eyebrow { color: #2dd4bf; border-color: rgba(45,212,191,0.25); background: rgba(45,212,191,0.05); }
-  .title-eyebrow::before { background: #2dd4bf; box-shadow: 0 0 6px #2dd4bf; }
-  .neutrality { border-left-color: #2dd4bf; }
+  :root { --accent-primary: #0b6259; }
+  .title-eyebrow { color: #0b6259; border-color: rgba(11,98,89,0.25); background: rgba(11,98,89,0.05); }
+  .title-eyebrow::before { background: #0b6259; box-shadow: none; }
+  .neutrality { border-left-color: #0b6259; }
   .ctrl { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:14px; }
-  .ctrl input, .ctrl select { background:var(--surface-base); color:var(--text-primary); border:1px solid var(--border-strong); border-radius:8px; padding:8px 11px; font-size:13px; }
+  .ctrl input, .ctrl select { background:var(--surface-base); color:var(--text-primary); border:1px solid var(--border-strong); border-radius:8px; padding:8px 11px; font-size:15px; }
   .ctrl input { min-width:240px; }
-  .ctrl label { font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--text-tertiary); letter-spacing:.05em; text-transform:uppercase; }
-  .count-note { font-size:12px; color:var(--text-tertiary); margin-left:auto; }
+  .ctrl label { font-family: var(--font); font-size:14px; color:var(--text-tertiary); }
+  .count-note { font-size:14px; color:var(--text-tertiary); margin-left:auto; }
 </style>
 </head>
 <body>
@@ -90,18 +90,10 @@
 <div class="container">
 
   <header class="topbar">
-    <div class="brand">
-      <div class="brand-mark">FS</div>
-      <div class="brand-text">
-        <div class="brand-name">First State Lens</div>
-        <div class="brand-tagline">Civic Analytics Lab · Delaware</div>
-      </div>
-    </div>
-    <div class="topbar-meta">
-      <div class="meta-item"><span class="pulse-dot"></span><span>LIVE DATA</span></div>
-      <div class="meta-item"><span id="meta-session">SESSION —</span></div>
-    </div>
+    <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
+  <div class="page-meta"><div class="meta-item"><span id="meta-session">SESSION —</span></div></div>
 
   <main>
   <div class="title-block">
@@ -146,7 +138,7 @@
       <h2 class="section-title" id="leg-title">Find your legislator</h2>
       <span class="section-meta">RECORDED VOTES · THIS SESSION</span>
     </div>
-    <div class="panel">
+    <div class="panel" tabindex="0" role="region" aria-label="Legislators table">
       <div class="ctrl">
         <label for="filter">Search</label>
         <input id="filter" type="search" placeholder="Name, district, party, or chamber…" aria-label="Filter legislators" />

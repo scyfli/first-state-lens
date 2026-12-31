@@ -13,6 +13,10 @@ a reuse of the food-desert capacity-vs-need pattern, but county-level (FirstMap
 carries ADR_COUNTY, so no geometry join is needed). Providers appear one row per
 age-group, so capacity is deduped on the resource id (RSR_RSRC_I) before summing.
 
+Privacy: family and large family child care are run in private homes. They count
+in the totals and are never written out one by one. providers.geojson holds only
+rows the state types as "Licensed Child Care Center"; any other type is withheld.
+
 CENSUS_API_KEY is read from the environment and threaded into the request — the
 orchestrated path must pass it (the silent-zero discipline: an unauthenticated
 Census call returns HTML-at-200 and zeroes silently).
@@ -41,6 +45,8 @@ FIRSTMAP = (
 CENSUS = "https://api.census.gov/data/2023/acs/acs5"
 ACS_VINTAGE = "2019-2023 5-year"
 COUNTY_FIPS = {"001": "Kent", "003": "New Castle", "005": "Sussex"}
+CENTER_TYPE = "Licensed Child Care Center"
+MIN_CENTERS = 400
 OUT_GEOJSON = "providers.geojson"
 OUT_SUMMARY = "childcare-summary.json"
 OUT_MANIFEST = "manifest.json"
@@ -85,6 +91,7 @@ def _pull_providers() -> list[dict]:
         if rid not in by_id:
             by_id[rid] = {
                 "id": rid,
+                "type": (p.get("RSR_TYPE_T") or "").strip(),
                 "name": (p.get("RSR_RESO_1") or "").strip() or "(unnamed)",
                 "capacity": cap,
                 "stars": (p.get("STARLEVEL") or "").strip() or "Unrated",
@@ -97,6 +104,8 @@ def _pull_providers() -> list[dict]:
             }
         else:
             by_id[rid]["capacity"] = max(by_id[rid]["capacity"], cap)
+            if (p.get("RSR_TYPE_T") or "").strip() != by_id[rid]["type"]:
+                by_id[rid]["type"] = ""  # mixed types on one id: withhold it
     return list(by_id.values())
 
 
@@ -131,6 +140,9 @@ def _pull_child_pop() -> dict:
 def pull(out_dir: Path) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     providers = _pull_providers()
+    centers = [p for p in providers if p["type"] == CENTER_TYPE]
+    if len(centers) < MIN_CENTERS:
+        raise RuntimeError(f"Only {len(centers)} centers found; the state's type field may have changed.")
     child_pop = _pull_child_pop()
 
     counties = {}
@@ -157,6 +169,7 @@ def pull(out_dir: Path) -> dict:
         "generated_at": _utc_now(),
         "acs_vintage": ACS_VINTAGE,
         "total_providers": len(providers),
+        "total_centers": len(centers),
         "total_capacity": int(total_cap),
         "total_children_under_6": total_pop,
         "statewide_children_per_slot": round(total_pop / total_cap, 2) if total_cap else None,
@@ -168,7 +181,7 @@ def pull(out_dir: Path) -> dict:
         },
     }
 
-    # providers.geojson for the map (deduped points).
+    # providers.geojson for the map and the near-you list: centers only, never homes.
     geo = {
         "type": "FeatureCollection",
         "features": [
@@ -178,7 +191,7 @@ def pull(out_dir: Path) -> dict:
                 "properties": {"name": p["name"], "capacity": p["capacity"], "stars": p["stars"],
                                "city": p["city"], "county": p["county"]},
             }
-            for p in providers if p["lon"] is not None and p["lat"] is not None
+            for p in centers if p["lon"] is not None and p["lat"] is not None
         ],
     }
 
@@ -187,7 +200,7 @@ def pull(out_dir: Path) -> dict:
     (out_dir / OUT_MANIFEST).write_text(json.dumps({
         "generated_at": summary["generated_at"], "dashboard": "childcare-access",
         "sources": summary["source"],
-        "row_counts": {"providers": len(providers), "mapped_points": len(geo["features"]),
+        "row_counts": {"providers": len(providers), "centers": len(centers), "mapped_points": len(geo["features"]),
                        "total_capacity": int(total_cap), "total_children_under_6": total_pop},
     }, indent=2), encoding="utf-8")
     return summary

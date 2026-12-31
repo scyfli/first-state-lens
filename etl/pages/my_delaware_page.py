@@ -78,27 +78,27 @@ def build_data() -> dict:
 
 STYLE_EXTRA = """<style>
   :root { --accent-primary: var(--violet-400); }
-  .crumbs { font-size: 13px; color: var(--text-tertiary); margin-bottom: 18px; }
+  .crumbs { font-size: 15px; color: var(--text-tertiary); margin-bottom: 18px; }
   .crumbs a { color: var(--text-secondary); }
-  .bl-form { max-width: 760px; background: var(--surface-elevated); border: 1px solid var(--border-default); border-left: 3px solid var(--violet-400); border-radius: 14px; padding: 18px 20px; }
-  .bl-form label { display: block; font-size: 14px; font-weight: 600; color: var(--text-primary); margin-bottom: 8px; }
+  .bl-form { max-width: 760px; background: var(--surface-elevated); border: 1px solid var(--border-default); border-left:1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+  .bl-form label { display: block; font-size: 16px; font-weight: 600; color: var(--text-primary); margin-bottom: 8px; }
   .bl-row { display: flex; gap: 10px; flex-wrap: wrap; }
-  .bl-row input { flex: 1 1 280px; min-width: 0; font: inherit; font-size: 15px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border-strong); background: rgba(3,7,18,0.6); color: var(--text-primary); }
-  .bl-row button { font: inherit; font-weight: 600; font-size: 14px; padding: 10px 16px; border-radius: 8px; border: 1px solid var(--violet-400); background: rgba(167,139,250,0.15); color: var(--text-primary); cursor: pointer; min-height: 44px; }
+  .bl-row input { flex: 1 1 280px; min-width: 0; font: inherit; font-size: 16px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border-strong); background: rgba(255,255,255,0.92); color: var(--text-primary); }
+  .bl-row button { font: inherit; font-weight: 600; font-size: 16px; padding: 10px 16px; border-radius: 8px; border: 1px solid var(--violet-400); background: rgba(90,43,130,0.15); color: var(--text-primary); cursor: pointer; min-height: 44px; }
   .bl-row button:disabled { opacity: .6; cursor: progress; }
-  .bl-privacy { font-size: 12px; color: var(--text-tertiary); margin-top: 10px; }
-  .bl-status { font-size: 14px; color: var(--text-secondary); margin: 10px 0 0; min-height: 1.4em; max-width: 760px; }
+  .bl-privacy { font-size: 14px; color: var(--text-tertiary); margin-top: 10px; }
+  .bl-status { font-size: 16px; color: var(--text-secondary); margin: 10px 0 0; min-height: 1.4em; max-width: 760px; }
   .md-result { max-width: 760px; margin-top: 16px; }
-  .md-result h3 { font-family: 'Space Grotesk', sans-serif; font-size: 17px; color: var(--text-primary); margin: 22px 0 8px; }
+  .md-result h3 { font-family: var(--font); font-size: 17px; color: var(--text-primary); margin: 22px 0 8px; }
   .md-result h3:first-child { margin-top: 6px; }
   .md-result h3:focus { outline: 2px solid var(--violet-400); outline-offset: 4px; }
-  .md-msg { font-size: 14px; color: var(--text-secondary); line-height: 1.6; margin: 8px 0; }
+  .md-msg { font-size: 16px; color: var(--text-secondary); line-height: 1.6; margin: 8px 0; }
   .md-msg strong { color: var(--text-primary); }
   .md-msg a, .md-list a { color: var(--text-primary); font-weight: 600; }
   .md-list { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 8px; }
-  .md-list li { background: var(--surface-elevated); border: 1px solid var(--border-default); border-radius: 10px; padding: 10px 14px; font-size: 14px; color: var(--text-secondary); line-height: 1.5; }
+  .md-list li { background: var(--surface-elevated); border: 1px solid var(--border-default); border-radius: 10px; padding: 10px 14px; font-size: 16px; color: var(--text-secondary); line-height: 1.5; }
   .md-warn { color: var(--amber-400); }
-  .md-what { font-size: 14px; color: var(--text-secondary); line-height: 1.7; max-width: 860px; }
+  .md-what { font-size: 16px; color: var(--text-secondary); line-height: 1.7; max-width: 860px; }
   .md-what a { color: var(--text-primary); }
 </style>"""
 

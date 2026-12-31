@@ -1,0 +1,195 @@
+{
+ "food": [
+  {
+   "restname": "ZEBRA  Test Cafe",
+   "restaddress": "1 Sample St",
+   "restcity": "Testville",
+   "geocoded_column": {
+    "longitude": "-75.6000012",
+    "latitude": "39.5",
+    "human_address": "{}"
+   }
+  },
+  {
+   "restname": "Alpha Test Diner",
+   "restaddress": "2 Sample St",
+   "restcity": "Testville",
+   "geocoded_column": {
+    "longitude": "-75.6",
+    "latitude": "39.1",
+    "human_address": "{}"
+   }
+  },
+  {
+   "restname": "Mobile Test Truck",
+   "restaddress": "77 Hidden Home Rd",
+   "restcity": "Testville",
+   "geocoded_column": {
+    "longitude": "-75.61234",
+    "latitude": "39.61234",
+    "human_address": "{}"
+   }
+  },
+  {
+   "restname": "Outside Test Grill",
+   "restaddress": "4 Sample St",
+   "restcity": "Testville",
+   "geocoded_column": {
+    "longitude": "-75.1",
+    "latitude": "39.5",
+    "human_address": "{}"
+   }
+  },
+  {
+   "restname": "No Point Test Deli",
+   "restaddress": "5 Sample St",
+   "restcity": "Testville"
+  },
+  {
+   "restname": "Two Point Test Pub",
+   "restaddress": "6 Sample St",
+   "restcity": "Testville",
+   "geocoded_column": {
+    "longitude": "-75.6",
+    "latitude": "39.5",
+    "human_address": "{}"
+   }
+  },
+  {
+   "restname": "Two Point Test Pub",
+   "restaddress": "6 Sample St",
+   "restcity": "Testville",
+   "geocoded_column": {
+    "longitude": "-75.6",
+    "latitude": "39.6",
+    "human_address": "{}"
+   }
+  },
+  {
+   "restname": "Unlinked Test Bar",
+   "restaddress": "7 Sample St",
+   "restcity": "Testville",
+   "geocoded_column": {
+    "longitude": "-75.1",
+    "latitude": "38.65",
+    "human_address": "{}"
+   }
+  }
+ ],
+ "childcare": [
+  {
+   "resource_id": "1",
+   "resource_name": "LITTLE TEST CHILDREN'S CENTER, LLC",
+   "resource_type": "Licensed Child Care Center",
+   "site_street_address": "100 WEST 11TH STREET",
+   "site_city": "TESTVILLE",
+   "capacity": "99",
+   "age_range": "6 weeks through 6 years.",
+   "geocoded_location": {
+    "type": "Point",
+    "coordinates": [
+     -75.6,
+     39.5
+    ]
+   }
+  },
+  {
+   "resource_id": "2",
+   "resource_name": "A TEST PLACE",
+   "resource_type": "Licensed Child Care Center",
+   "site_street_address": "200 SAMPLE AVENUE",
+   "site_city": "TESTVILLE",
+   "capacity": "n/a",
+   "age_range": "6 weeks through 6 years.",
+   "geocoded_location": {
+    "type": "Point",
+    "coordinates": [
+     -75.6,
+     38.6
+    ]
+   }
+  },
+  {
+   "resource_id": "3",
+   "resource_name": "NOWHERE TEST",
+   "resource_type": "Licensed Child Care Center",
+   "site_street_address": "300 SAMPLE AVENUE",
+   "site_city": "TESTVILLE",
+   "capacity": "5",
+   "age_range": "6 weeks through 6 years."
+  },
+  {
+   "resource_id": "4",
+   "resource_name": "PRIVATE TEST PERSON",
+   "resource_type": "Licensed Family Child Care",
+   "site_street_address": "400 HIDDEN HOME ROAD",
+   "site_city": "TESTVILLE",
+   "capacity": "6",
+   "age_range": "6 weeks through 6 years.",
+   "geocoded_location": {
+    "type": "Point",
+    "coordinates": [
+     -75.6,
+     39.5
+    ]
+   }
+  },
+  {
+   "resource_id": "5",
+   "resource_name": "OTHER TEST PERSON",
+   "resource_type": "Licensed Large Family Child Care",
+   "site_street_address": "500 HIDDEN HOME ROAD",
+   "site_city": "TESTVILLE",
+   "capacity": "12",
+   "age_range": "6 weeks through 6 years.",
+   "geocoded_location": {
+    "type": "Point",
+    "coordinates": [
+     -75.6,
+     39.5
+    ]
+   }
+  }
+ ],
+ "meta": {
+  "id": "iuzd-3dbt",
+  "rowsUpdatedAt": 1798641025
+ },
+ "schools": {
+  "features": [
+   {
+    "attributes": {
+     "NAME": "Test High",
+     "STREET": "9  School Ln",
+     "CITY": "Testville",
+     "STATE": "DE",
+     "LAT": 39.5,
+     "LON": -75.6,
+     "SCHOOLYEAR": "2024-2025"
+    }
+   },
+   {
+    "attributes": {
+     "NAME": "Bay Test School",
+     "STREET": "9  School Ln",
+     "CITY": "Testville",
+     "STATE": "DE",
+     "LAT": 39.5,
+     "LON": -75.3,
+     "SCHOOLYEAR": "2024-2025"
+    }
+   },
+   {
+    "attributes": {
+     "NAME": "Other State Test",
+     "STREET": "9  School Ln",
+     "CITY": "Testville",
+     "STATE": "MD",
+     "LAT": 39.5,
+     "LON": -75.6,
+     "SCHOOLYEAR": "2024-2025"
+    }
+   }
+  ]
+ }
+}

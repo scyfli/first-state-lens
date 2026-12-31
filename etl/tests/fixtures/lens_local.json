@@ -1,0 +1,748 @@
+{
+ "manifest": {
+  "source_updated": "2026-03-05",
+  "row_counts": {
+   "establishments": 7
+  },
+  "source": {
+   "name": "Test Inspections",
+   "url": "https://example.org/food"
+  }
+ },
+ "town": {
+  "town": "Testville",
+  "slug": "testville",
+  "establishments": [
+   {
+    "id": "aaaaaaaaa1",
+    "name": "Zebra Test Cafe",
+    "address": "1 Sample St",
+    "city": "Testville",
+    "zip": "19999",
+    "mobile": false,
+    "inspections": [
+     {
+      "date": "2026-03-02",
+      "type": "Routine",
+      "violations": [
+       {
+        "code": "1",
+        "description": "Clean Hands"
+       },
+       {
+        "code": "2",
+        "description": "Food Labels"
+       }
+      ]
+     },
+     {
+      "date": "2026-03-02",
+      "type": "Follow-up",
+      "violations": [
+       {
+        "code": "2",
+        "description": "Food Labels"
+       },
+       {
+        "code": null,
+        "description": null
+       }
+      ]
+     },
+     {
+      "date": "2025-01-01",
+      "type": "Routine",
+      "violations": [
+       {
+        "code": "9",
+        "description": "Old Violation"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "1234567890",
+    "name": "alpha Test Diner",
+    "address": "2 Sample St",
+    "city": "Testville",
+    "zip": "19999",
+    "mobile": false,
+    "inspections": [
+     {
+      "date": "2026-02-01",
+      "type": "Routine",
+      "violations": []
+     }
+    ]
+   },
+   {
+    "id": "aaaaaaaaa3",
+    "name": "Mobile Test Truck",
+    "address": null,
+    "city": "Testville",
+    "zip": null,
+    "mobile": true,
+    "inspections": [
+     {
+      "date": "2026-02-01",
+      "type": "Routine",
+      "violations": [
+       {
+        "code": "1",
+        "description": "Clean Hands"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "aaaaaaaaa4",
+    "name": "Outside Test Grill",
+    "address": "4 Sample St",
+    "city": "Testville",
+    "zip": "19999",
+    "mobile": false,
+    "inspections": [
+     {
+      "date": "2026-02-01",
+      "type": "Routine",
+      "violations": [
+       {
+        "code": "7",
+        "description": "Only Unplaced"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "aaaaaaaaa5",
+    "name": "No Point Test Deli",
+    "address": "5 Sample St",
+    "city": "Testville",
+    "zip": "19999",
+    "mobile": false,
+    "inspections": [
+     {
+      "date": "2026-02-01",
+      "type": "Routine",
+      "violations": []
+     }
+    ]
+   },
+   {
+    "id": "aaaaaaaaa6",
+    "name": "Two Point Test Pub",
+    "address": "6 Sample St",
+    "city": "Testville",
+    "zip": "19999",
+    "mobile": false,
+    "inspections": [
+     {
+      "date": "2026-02-01",
+      "type": "Routine",
+      "violations": []
+     }
+    ]
+   },
+   {
+    "id": "aaaaaaaaa7",
+    "name": "Unlinked Test Bar",
+    "address": "7 Sample St",
+    "city": "Testville",
+    "zip": "19999",
+    "mobile": false,
+    "inspections": [
+     {
+      "date": "2026-02-01",
+      "type": "Routine",
+      "violations": [
+       {
+        "code": "1",
+        "description": "Clean Hands"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "search": [
+  [
+   "Zebra Test Cafe",
+   "1 Sample St",
+   "Testville",
+   "/inspections/testville/#e-aaaaaaaaa1",
+   "2026-02-01"
+  ],
+  [
+   "alpha Test Diner",
+   "2 Sample St",
+   "Testville",
+   "/inspections/testville/#e-1234567890",
+   "2026-02-01"
+  ],
+  [
+   "Mobile Test Truck",
+   null,
+   "Testville",
+   "/inspections/testville/#e-aaaaaaaaa3",
+   "2026-02-01"
+  ],
+  [
+   "Outside Test Grill",
+   "4 Sample St",
+   "Testville",
+   "/inspections/testville/#e-aaaaaaaaa4",
+   "2026-02-01"
+  ],
+  [
+   "No Point Test Deli",
+   "5 Sample St",
+   "Testville",
+   "/inspections/testville/#e-aaaaaaaaa5",
+   "2026-02-01"
+  ],
+  [
+   "Two Point Test Pub",
+   "6 Sample St",
+   "Testville",
+   "/inspections/testville/#e-aaaaaaaaa6",
+   "2026-02-01"
+  ]
+ ],
+ "registry": {
+  "offices": [
+   {
+    "id": "state-house-41",
+    "holder": {
+     "name": "Test House 41",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-40",
+    "holder": {
+     "name": "Test House 40",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-39",
+    "holder": {
+     "name": "Test House 39",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-38",
+    "holder": {
+     "name": "Test House 38",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-37",
+    "holder": {
+     "name": "Test House 37",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-36",
+    "holder": {
+     "name": "Test House 36",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-35",
+    "holder": {
+     "name": "Test House 35",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-34",
+    "holder": {
+     "name": "Test House 34",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-33",
+    "holder": {
+     "name": "Test House 33",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-32",
+    "holder": {
+     "name": "Test House 32",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-31",
+    "holder": {
+     "name": "Test House 31",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-30",
+    "holder": {
+     "name": "Test House 30",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-29",
+    "holder": {
+     "name": "Test House 29",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-28",
+    "holder": {
+     "name": "Test House 28",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-27",
+    "holder": {
+     "name": "Test House 27",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-26",
+    "holder": {
+     "name": "Test House 26",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-25",
+    "holder": {
+     "name": "Test House 25",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-24",
+    "holder": {
+     "name": "Test House 24",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-23",
+    "holder": {
+     "name": "Test House 23",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-22",
+    "holder": {
+     "name": "Test House 22",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-21",
+    "holder": {
+     "name": "Test House 21",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-20",
+    "holder": {
+     "name": "Test House 20",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-19",
+    "holder": {
+     "name": "Test House 19",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-18",
+    "holder": {
+     "name": "Test House 18",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-17",
+    "holder": {
+     "name": "Test House 17",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-16",
+    "holder": {
+     "name": "Test House 16",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-15",
+    "holder": {
+     "name": "Test House 15",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-14",
+    "holder": {
+     "name": "Test House 14",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-13",
+    "holder": {
+     "name": "Test House 13",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-12",
+    "holder": {
+     "name": "Test House 12",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-11",
+    "holder": {
+     "name": "Test House 11",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-10",
+    "holder": {
+     "name": "Test House 10",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-9",
+    "holder": {
+     "name": "Test House 9",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-8",
+    "holder": {
+     "name": "Test House 8",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-7",
+    "holder": {
+     "name": "Test House 7",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-6",
+    "holder": {
+     "name": "Test House 6",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-5",
+    "holder": {
+     "name": "Test House 5",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-4",
+    "holder": {
+     "name": "Test House 4",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-3",
+    "holder": {
+     "name": "Test House 3",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-house-2",
+    "holder": {
+     "name": "Test House 2",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-house-1",
+    "holder": {
+     "name": "Test House 1",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-senate-21",
+    "holder": {
+     "name": "Test Senate 21",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-senate-20",
+    "holder": {
+     "name": "Test Senate 20",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-senate-19",
+    "holder": {
+     "name": "Test Senate 19",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-senate-18",
+    "holder": {
+     "name": "Test Senate 18",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-senate-17",
+    "holder": {
+     "name": "Test Senate 17",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-senate-16",
+    "holder": {
+     "name": "Test Senate 16",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-senate-15",
+    "holder": {
+     "name": "Test Senate 15",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-senate-14",
+    "holder": {
+     "name": "Test Senate 14",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-senate-13",
+    "holder": {
+     "name": "Test Senate 13",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-senate-12",
+    "holder": {
+     "name": "Test Senate 12",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-senate-11",
+    "holder": {
+     "name": "Test Senate 11",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-senate-10",
+    "holder": {
+     "name": "Test Senate 10",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-senate-9",
+    "holder": {
+     "name": "Test Senate 9",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-senate-8",
+    "holder": {
+     "name": "Test Senate 8",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-senate-7",
+    "holder": {
+     "name": "Test Senate 7",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-senate-6",
+    "holder": {
+     "name": "Test Senate 6",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-senate-5",
+    "holder": {
+     "name": "Test Senate 5",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-senate-4",
+    "holder": {
+     "name": "Test Senate 4",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-senate-3",
+    "holder": {
+     "name": "Test Senate 3",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "state-senate-2",
+    "holder": {
+     "name": "Test Senate 2",
+     "party": "Republican"
+    }
+   },
+   {
+    "id": "state-senate-1",
+    "holder": {
+     "name": "Test Senate 1",
+     "party": "Democratic"
+    }
+   },
+   {
+    "id": "attorney-general",
+    "holder": null
+   }
+  ]
+ },
+ "base": {
+  "co": [
+   {
+    "n": "New Castle County",
+    "r": [
+     [
+      [
+       -75.7,
+       39.4
+      ],
+      [
+       -75.5,
+       39.4
+      ],
+      [
+       -75.5,
+       39.8
+      ],
+      [
+       -75.7,
+       39.8
+      ]
+     ]
+    ]
+   },
+   {
+    "n": "Kent County",
+    "r": [
+     [
+      [
+       -75.7,
+       39.0
+      ],
+      [
+       -75.5,
+       39.0
+      ],
+      [
+       -75.5,
+       39.3
+      ],
+      [
+       -75.7,
+       39.3
+      ]
+     ]
+    ]
+   },
+   {
+    "n": "Sussex County",
+    "r": [
+     [
+      [
+       -75.7,
+       38.5
+      ],
+      [
+       -75.2,
+       38.5
+      ],
+      [
+       -75.2,
+       38.9
+      ],
+      [
+       -75.7,
+       38.9
+      ]
+     ],
+     [
+      [
+       -75.12,
+       38.6
+      ],
+      [
+       -75.08,
+       38.6
+      ],
+      [
+       -75.08,
+       38.7
+      ],
+      [
+       -75.12,
+       38.7
+      ]
+     ]
+    ]
+   }
+  ]
+ }
+}

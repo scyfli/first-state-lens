@@ -7,7 +7,7 @@
 <meta name="description" content="What Kent County, Delaware assessed its property at after its 2024 reassessment — median and total assessed value, by property type. Public data, sourced, nonpartisan. Assessed value is not a tax bill." />
 <link rel="canonical" href="https://firststatelens.com/reassessment/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="theme-color" content="#030712" />
+<meta name="theme-color" content="#1c6a86" />
 <meta name="geo.region" content="US-DE" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -70,15 +70,15 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/fsl.css" />
 <style>
   /* Reassessment accent: warm stone — deliberately neutral, evokes land/property,
      not tied to any political colour. */
-  :root { --accent-primary: #c99a6b; }
+  :root { --accent-primary: #74502c; }
   /* Neutrality: no magnitude bars anywhere on this page. Assessed values are shown as
      plain figures, never encoded as length or colour, so nothing reads as a ranking. */
-  .use-tag { font-family: var(--font-mono, monospace); font-size: .82em; color: var(--text-secondary); letter-spacing: .04em; }
+  .use-tag { font-family: var(--font); font-size: .82em; color: var(--text-secondary); }
 </style>
 </head>
 <body>
@@ -86,18 +86,10 @@
 <div class="container">
 
   <header class="topbar">
-    <div class="brand">
-      <div class="brand-mark">FS</div>
-      <div class="brand-text">
-        <div class="brand-name">First State Lens</div>
-        <div class="brand-tagline">Civic Analytics Lab · Delaware</div>
-      </div>
-    </div>
-    <div class="topbar-meta">
-      <div class="meta-item"><span class="pulse-dot"></span><span>LIVE DATA</span></div>
-      <div class="meta-item"><span id="meta-county">KENT COUNTY</span></div>
-    </div>
+    <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
+  <div class="page-meta"><div class="meta-item"><span id="meta-county">KENT COUNTY</span></div></div>
 
   <main>
   <div class="title-block">
@@ -144,7 +136,7 @@
       <h2 class="section-title" id="rm-title">Typical assessed value, by residential type</h2>
       <span class="section-meta">MEDIAN · AS ASSESSED</span>
     </div>
-    <div class="panel">
+    <div class="panel" tabindex="0" role="region" aria-label="Assessed values">
       <table class="data-table">
         <caption>Median assessed value for the places people live. Median (not average) is the typical value: half are assessed below it, half above. Nothing here is a ranking.</caption>
         <thead><tr>
@@ -164,7 +156,7 @@
       <h2 class="section-title" id="pu-title">Assessed value by property use</h2>
       <span class="section-meta" id="pu-meta">KENT COUNTY · AS ASSESSED</span>
     </div>
-    <div class="panel">
+    <div class="panel" tabindex="0" role="region" aria-label="Assessed values">
       <table class="data-table">
         <caption>Every property-use class on Kent County's roll, by number of parcels, total assessed value, and average per parcel. Averages are shown for context and run high where a class holds a few very large parcels. Not a ranking.</caption>
         <thead><tr>

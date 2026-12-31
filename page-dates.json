@@ -1,7 +1,7 @@
 {
   "/": {
-    "date": "2026-12-01",
-    "hash": "db295d0c9a91ccc3e42db50b4887b2577cb19fd12435cb569ed6d629f36f6de9"
+    "date": "2026-12-30",
+    "hash": "4b1db716423701694809a51bfd651f323da3b2038626ccc53811b2b8801d44ee"
   },
   "/bill-tracker/": {
     "date": "2026-11-03",
@@ -9,7 +9,7 @@
   },
   "/campaign-finance/": {
     "date": "2026-12-28",
-    "hash": "39ebf31ccc759641142fe824e16cd1cf879f3e98ee1fb37e2189a381ba02eb30"
+    "hash": "cf9e62da78717018b7ae503ae722275888fdc713a4c0ea8b4d5a5b82704a8fcc"
   },
   "/candidates/": {
     "date": "2026-12-01",
@@ -17,19 +17,19 @@
   },
   "/candidates/us-house/": {
     "date": "2026-12-01",
-    "hash": "6349c8683f5313611f3233bfbac77e048e67a33e353d53adfc6ac0a8a24a82e3"
+    "hash": "6975f9f715f45ec5ea1e9691864d63ceb7df3ba8ad7a0ba895cf44d567aeac4c"
   },
   "/childcare/": {
-    "date": "2026-12-15",
-    "hash": "476c80eab0e0f3a1d0d7d7a3640bd5da64044aed8883e72150b3467f8c9eac30"
+    "date": "2026-12-30",
+    "hash": "534beeebda11bc4188fe569ed35b0156c3e6d8e15982f737a8416dd9d0739f09"
   },
   "/dgi-food-access/": {
     "date": "2026-07-05",
-    "hash": "4825785c91cd70b4c35bdbc5367f8a038621ea40e3503ab1582df62b49b1ac96"
+    "hash": "bdbce338a45e67fd4bbf6cc1fc346ac0e427751cdf685b02ed8521cafb32a58a"
   },
   "/federal/": {
     "date": "2026-12-28",
-    "hash": "5bf7733d99326895870a278509f270916f7d1dc588a006ebaa5102e27eb1d70a"
+    "hash": "53310ac3c176b489061e6a4eb5c5ca9b1c1f4542ea3db43dd4a5661a077c369b"
   },
   "/inspections/": {
     "date": "2026-12-28",
@@ -45,7 +45,7 @@
   },
   "/reassessment/": {
     "date": "2026-12-28",
-    "hash": "199b96e00e82e5a6ffce8aab6f207d6b8c4885729a953a9e5b865e55c4665e17"
+    "hash": "104c03556b1cc67ba039b54874058bff35d4d213d3187559aab8292a3f484ea5"
   },
   "/road-safety/": {
     "date": "2026-10-14",
@@ -53,7 +53,7 @@
   },
   "/schools/": {
     "date": "2026-10-26",
-    "hash": "d8c1d9186460c4eb77ae5581d9ac00b2a50a1393e4e64fcc447a14361161f759"
+    "hash": "9aa620c61f86ceaf75af96cb223d4d6529d088d4dcf69a32c6e8a74eb9356423"
   },
   "/spending/": {
     "date": "2026-12-21",
@@ -65,10 +65,10 @@
   },
   "/votes/": {
     "date": "2026-11-02",
-    "hash": "a3b1792dcfad12272ecb107bc15666614db72646a5e6994bdeb5d90b1b32524b"
+    "hash": "e4bf3392ab0f353c4308bee33fe7119cfcf058290812e170b7f5ed8ac84029c9"
   },
   "/water/": {
     "date": "2026-10-14",
-    "hash": "0d10f9477eb0691326da0e65bf4d9843cb394482327502386f51cf671565e218"
+    "hash": "5d0aba552cab96242975dc2234468617402704d8ca4a870aa9fb423bbc59612a"
   }
 }
