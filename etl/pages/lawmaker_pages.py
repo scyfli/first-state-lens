@@ -34,7 +34,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SITE = "https://firststatelens.com"
 GLOSSARY = "https://legis.delaware.gov/Resources/GlossaryOfTerms"
 ISSUES = "https://github.com/scyfli/first-state-lens/issues"
-VOTES = {"Y": "Yes", "N": "No", "A": "Absent", "NV": "Not voting", "C": "Conflict"}
+VOTES = {"Y": "Yes", "N": "No", "A": "Absent", "X": "Not voting", "C": "Conflict"}
 ROLE = {"Senate": "State Senator", "House": "State Representative"}
 SHOWN = 12
 SESSION_END_YEAR = lambda s: 1720 + 2 * s  # noqa: E731  the 153rd ran 2025 and 2026
@@ -134,6 +134,16 @@ def served_in(member: dict, session: int, sponsored: bool) -> bool:
 def assemble(members: dict, registry: dict, rolls: dict[int, dict], bills: dict[int, dict]) -> list[dict]:
     offices = {o["id"]: o for o in registry["offices"] if o["level"] == "general-assembly"}
     titles = {b["legislation_id"]: b for s in bills.values() for b in s["bills"]}
+    by_number = {(s, b["number"].split(" -")[0]): b for s, f in bills.items() for b in f["bills"]}
+
+    def title(roll: dict, session: int) -> str:
+        """The bill's short title. An amendment has none of its own, so it gets its bill's."""
+        bill = titles.get(roll["legislation_id"])
+        if not bill:
+            parent = re.search(r"([A-Z]+ \d+)(?: w/.*)?$", roll["bill"] or "")
+            bill = by_number.get((session, parent.group(1))) if parent else None
+        return (bill or {}).get("short_title") or ""
+
     people = []
     for m in members["members"]:
         office = offices[f"state-{m['chamber'].lower()}-{m['district']}"]
@@ -151,12 +161,12 @@ def assemble(members: dict, registry: dict, rolls: dict[int, dict], bills: dict[
             served = served_in(m, session, bool(sponsored))
             if bool(sheet) != served:
                 raise RuntimeError(f"{m['name']}: service {m['service']} and roll call name {sheet!r} disagree for {session}")
-            votes = [{**r, "vote": r["votes"][sheet], "title": (titles.get(r["legislation_id"]) or {}).get("short_title") or ""}
+            votes = [{**r, "vote": r["votes"][sheet], "title": title(r, session)}
                      for r in reversed(calls) if sheet and sheet in r["votes"]]
             unknown = {v["vote"] for v in votes} - set(VOTES)
             if unknown:
                 raise RuntimeError(f"unknown vote codes {unknown}")
-            p["sessions"].append({"session": session, "sheet": sheet, "held": len(calls), "unread": sum(u["chamber"] == m["chamber"] for u in rolls[session].get("unread", [])), "votes": votes,
+            p["sessions"].append({"session": session, "sheet": sheet, "held": len(calls), "unread": sum(u["chamber"] == m["chamber"] for u in rolls[session].get("unread", [])), "unnamed": sum(u["chamber"] == m["chamber"] for u in rolls[session].get("unnamed", [])), "votes": votes,
                                   "bills": sorted(sponsored, key=lambda b: (b["introduced"], b["order"]), reverse=True) if session in bills else None})
         people.append(p)
     slugs = Counter(p["slug"] for p in people)
@@ -178,11 +188,12 @@ def totals_words(t: dict) -> str:
 def votes_section(p: dict, s: dict) -> str:
     n, chamber = ordinal(s["session"]), p["chamber"]
     count = Counter(v["vote"] for v in s["votes"])
-    order = ["Y", "N", "NV", "A", "C"]
-    labels = {"Y": "Yes", "N": "No", "NV": "Not voting", "A": "Absent", "C": "Conflict of interest"}
+    order = ["Y", "N", "X", "A", "C"]
+    labels = {"Y": "Yes", "N": "No", "X": "Not voting", "A": "Absent", "C": "Conflict of interest"}
     tally = "".join(f"<li><b>{count[c]:,}</b><span>{labels[c]}</span></li>" for c in order)
     off = s["held"] - len(s["votes"])
     missing = f" {e(p['display'])} is not on the sheet for the other {off:,}." if off else ""
+    unnamed = (f" The state lists {s['unnamed']:,} other {chamber} roll calls with no count and no names, so nobody's vote on those can be shown." if s["unnamed"] else "")
     unread = (f" {s['unread']:,} more could not be read from the state's site and are not counted here." if s["unread"] else "")
     rows = "".join(
         f'<tr><th scope="row">{bill_link(v["bill"] or "No bill number", v["legislation_id"])}<span class="sub">{e(v["title"])}</span></th>'
@@ -191,12 +202,12 @@ def votes_section(p: dict, s: dict) -> str:
     sid = s["session"]
     return f"""  <section class="section" aria-labelledby="votes-{sid}">
     <div class="section-head"><h2 class="section-title" id="votes-{sid}">Votes in the {n} General Assembly</h2></div>
-    <p class="fact">We have {s['held']:,} recorded {chamber} votes from {SESSION_END_YEAR(sid) - 1} and {SESSION_END_YEAR(sid)}. {e(p['display'])} is on the sheet for {len(s['votes']):,} of them.{missing}{unread}</p>
+    <p class="fact">We have {s['held']:,} recorded {chamber} votes from {SESSION_END_YEAR(sid) - 1} and {SESSION_END_YEAR(sid)}. {e(p['display'])} is on the sheet for {len(s['votes']):,} of them.{missing}{unread}{unnamed}</p>
     <ul class="tally">{tally}</ul>
     <div data-votes="/lawmakers/data/{chamber.lower()}-{sid}.json" data-member="{e(p['slug'])}">
       <div class="find" hidden>
         <label class="wide">Search these votes by bill number or subject<input type="search" autocomplete="off" placeholder="HB 4, schools, housing"></label>
-        <label>Vote<select><option value="">All votes</option><option value="Y">Yes</option><option value="N">No</option><option value="NV">Not voting</option><option value="A">Absent</option><option value="C">Conflict of interest</option></select></label>
+        <label>Vote<select><option value="">All votes</option><option value="Y">Yes</option><option value="N">No</option><option value="X">Not voting</option><option value="A">Absent</option><option value="C">Conflict of interest</option></select></label>
         <label class="check"><input type="checkbox">Only votes where someone voted no</label>
       </div>
       <p class="src" role="status">The {min(SHOWN, len(s['votes']))} most recent votes, newest first.</p>

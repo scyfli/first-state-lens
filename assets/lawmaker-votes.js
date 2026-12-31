@@ -1,6 +1,6 @@
 // Search and filter one lawmaker's recorded votes. Nothing typed here leaves the browser.
 (() => {
-  const WORD = { Y: "Yes", N: "No", A: "Absent", NV: "Not voting", C: "Conflict" }, PAGE = 25;
+  const WORD = { Y: "Yes", N: "No", A: "Absent", X: "Not voting", C: "Conflict" }, PAGE = 25;
   const day = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
   const plain = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   document.querySelectorAll("[data-votes]").forEach(async (box) => {
@@ -21,7 +21,7 @@
     const draw = () => {
       const q = plain(text.value), tight = q.replace(/ /g, ""), bill = /^[a-z]+\d+$/.test(tight);
       const hits = all.filter((v) => (!pick.value || v.c === pick.value) && (!dissent.checked || v.r[5] > 0)
-        && (!q || (bill ? v.n === tight || v.n.endsWith("for" + tight) || v.n.startsWith(tight + "w") : q.split(" ").every((w) => v.k.includes(w)))));
+        && (!q || (bill ? new RegExp("(^|to|for)" + tight + "(w|$)").test(v.n) : q.split(" ").every((w) => v.k.includes(w)))));
       body.replaceChildren(...hits.slice(0, shown).map(({ r, c }) => {
         const tr = document.createElement("tr");
         let name = document.createTextNode(r[1] || "No bill number");

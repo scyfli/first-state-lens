@@ -136,3 +136,13 @@ def test_unread_sheets_are_disclosed(site):
     (site / "lawmakers/data/rolls-153.json").write_text(json.dumps(rolls))
     lp.build(site, "2027-01-02")
     assert "1 more could not be read" in page(site, "kim-stone") and "could not be read" not in page(site, "ann-reed")
+
+
+def test_amendments_carry_their_bills_title_and_nameless_rolls_are_disclosed(site):
+    rolls = copy.deepcopy(ROLLS)
+    rolls["rolls"][1].update(bill="HA 1 to HB 1 w/ SA 2", legislation_id=77)
+    rolls["unnamed"] = [{"id": 8, "chamber": "House"}, {"id": 9, "chamber": "House"}]
+    (site / "lawmakers/data/rolls-153.json").write_text(json.dumps(rolls))
+    lp.build(site, "2027-01-02")
+    kim = page(site, "kim-stone")
+    assert kim.count("Bread &lt;b&gt;") == 3 and "lists 2 other House roll calls with no count and no names" in kim

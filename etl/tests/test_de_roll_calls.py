@@ -149,6 +149,13 @@ def test_every_sheet_comes_due_within_twelve_weeks():
 
 def test_an_empty_sheet_or_missing_totals_is_unread_not_zero(tmp_path):
     blank = {k: v for k, v in row(2).items() if not k.endswith("Total")}
-    client = Fake([row(1), blank], {1: sheet(1, GOOD), 2: sheet(2, [])})
+    client = Fake([row(1), blank, row(3)], {1: sheet(1, GOOD), 3: sheet(3, [])})
     got = rc.pull(153, tmp_path, client)
-    assert got["rolls"] == 1 and got["unread"][0]["id"] == 2 and got["unread"][0]["chamber"] == "House"
+    assert (got["rolls"], got["unnamed"]) == (1, 1) and [(u["id"], u["chamber"]) for u in got["unread"]] == [(3, "House")]
+    assert client.asked == [1, 3]  # no names to ask for on roll 2
+
+
+def test_not_voting_is_counted_and_the_full_bill_name_is_kept():
+    roll = rc.parse_roll({**row(1), "NotVotingTotal": 1, "LegislationDisplayText": "HA 1 to HB 431"})
+    assert roll["bill"] == "HA 1 to HB 431"
+    assert rc.parse_votes(roll, sheet(1, GOOD + [("Delta", "X")]))["Delta"] == "X"

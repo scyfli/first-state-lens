@@ -43,7 +43,7 @@ SEATS = {"Senate": 21, "House": 41}
 TOTALS = {"yes": "YesTotal", "no": "NoTotal", "not_voting": "NotVotingTotal",
           "absent": "AbsentTotal", "conflict": "ConflictTotal"}
 
-CODES = {"Y": "yes", "N": "no", "NV": "not_voting", "A": "absent", "C": "conflict"}
+CODES = {"Y": "yes", "N": "no", "X": "not_voting", "A": "absent", "C": "conflict"}
 
 
 class Client:
@@ -76,7 +76,7 @@ def parse_roll(row: dict) -> dict:
         "id": int(row["RollCallId"]),
         "chamber": CHAMBERS[int(row["ChamberId"])],
         "date": ms_date(row["TakenAtDateTime"]),
-        "bill": (row.get("LegislationDisplayCode") or "").strip() or None,
+        "bill": (row.get("LegislationDisplayText") or row.get("LegislationDisplayCode") or "").strip() or None,
         "legislation_id": row.get("LegislationId"),
         "type": (row.get("RollCallType") or "").strip() or None,
         "required": (row.get("VoteRequirementCode") or "").strip() or None,
@@ -187,8 +187,12 @@ def pull(session: int, out: Path, client: Client, partial: Path | None = None, t
         raise RuntimeError(f"{len(gone)} roll calls on file are no longer listed; refusing to shrink the record: {sorted(gone)[:5]}")
     if partial:
         write_json(partial, {"rolls": list(known.values()), "listed": rolls})
-    done, unread, fetched = [], [], 0
+    done, unread, unnamed, fetched = [], [], [], 0
     for roll in rolls:
+        if not any(roll["totals"].values()) and roll["id"] not in published:
+            # The state lists these with a result but no count and no names. Nothing to show per member.
+            unnamed.append({k: roll[k] for k in ("id", "chamber", "date", "bill", "result")})
+            continue
         old = known.get(roll["id"])
         if old and old["totals"] == roll["totals"] and not (roll["id"] in published and due_again(roll, today)):
             done.append({**roll, "votes": check_votes(roll, old["votes"])})
@@ -206,12 +210,12 @@ def pull(session: int, out: Path, client: Client, partial: Path | None = None, t
     if len(unread) > max(5, len(rolls) * 0.02):
         raise RuntimeError(f"{len(unread)} roll calls could not be read, first: {unread[0]}")
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    write_json(target, {"session": session, "source": f"{BASE}/Chambers/House/RollCall", "rolls": done, "unread": unread})
+    write_json(target, {"session": session, "source": f"{BASE}/Chambers/House/RollCall", "rolls": done, "unread": unread, "unnamed": unnamed})
     write_json(out / f"rolls-{session}-manifest.json", {
         "generated_at": now, "session": session, "source": {"name": "Delaware General Assembly roll calls",
         "house": f"{BASE}/Chambers/House/RollCall", "senate": f"{BASE}/Chambers/Senate/RollCall"},
-        "row_counts": {"rolls": len(done), "unread": len(unread)}, "latest_roll": done[-1]["date"] if done else None})
-    return {"rolls": len(done), "fetched": fetched, "unread": unread}
+        "row_counts": {"rolls": len(done), "unread": len(unread), "unnamed": len(unnamed)}, "latest_roll": done[-1]["date"] if done else None})
+    return {"rolls": len(done), "fetched": fetched, "unnamed": len(unnamed), "unread": unread}
 
 
 def main(argv: list[str] | None = None) -> int:
