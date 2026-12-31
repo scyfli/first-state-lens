@@ -7,7 +7,7 @@
 <meta name="description" content="Licensed childcare providers, capacity, and quality across Delaware, with children-per-slot by county. Public data, sourced, nonpartisan." />
 <link rel="canonical" href="https://firststatelens.com/childcare/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="theme-color" content="#030712" />
+<meta name="theme-color" content="#1c6a86" />
 <meta name="geo.region" content="US-DE" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -70,29 +70,30 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.min.css" rel="stylesheet" />
 <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.min.js"></script>
+<script src="/assets/map-base.js"></script>
 <link rel="stylesheet" href="/assets/fsl.css" />
 <style>
   /* Childcare accent: violet (families / early childhood). */
   :root { --accent-primary: var(--violet-400); }
-  .title-eyebrow { color: var(--violet-400); border-color: rgba(167,139,250,0.25); background: rgba(167,139,250,0.05); }
-  .title-eyebrow::before { background: var(--violet-400); box-shadow: 0 0 6px var(--violet-400); }
+  .title-eyebrow { color: var(--violet-400); border-color: rgba(90,43,130,0.25); background: rgba(90,43,130,0.05); }
+  .title-eyebrow::before { background: var(--violet-400); box-shadow: none; }
   .neutrality { border-left-color: var(--violet-400); }
   .bar-fill { background: linear-gradient(90deg, var(--violet-400), var(--indigo-500)); }
   #cc-map { width: 100%; height: 460px; border-radius: 14px; border: 1px solid var(--border-default); overflow: hidden; }
-  #cc-map .maplibregl-popup-content { background: rgba(2,6,23,0.96); color: var(--text-primary); border: 1px solid var(--border-strong); border-radius: 10px; font-family: 'Inter', sans-serif; font-size: 13px; }
+  #cc-map .maplibregl-popup-content { background: rgba(255,255,255,0.96); color: var(--text-primary); border: 1px solid var(--border-strong); border-radius: 10px; font-family: var(--font); font-size: 15px; }
   #cc-map .maplibregl-popup-content strong { color: var(--violet-400); }
   #cc-map .maplibregl-popup-tip { display: none; }
   #cc-map .maplibregl-ctrl-attrib a { text-decoration: underline; }
-  .nm-note { font-size: 14px; color: var(--text-secondary); line-height: 1.6; max-width: 860px; margin: 8px 0; }
+  .nm-note { font-size: 16px; color: var(--text-secondary); line-height: 1.6; max-width: 860px; margin: 8px 0; }
   .nm-note a { color: var(--text-primary); }
-  .nm-controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 12px 0; font-size: 14px; color: var(--text-secondary); }
-  .nm-controls button, .nm-controls select { font: inherit; font-size: 14px; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong); background: var(--surface-elevated); color: var(--text-primary); }
+  .nm-controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 12px 0; font-size: 16px; color: var(--text-secondary); }
+  .nm-controls button, .nm-controls select { font: inherit; font-size: 16px; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong); background: var(--surface-elevated); color: var(--text-primary); }
   .nm-controls button { border-color: var(--violet-400); cursor: pointer; }
   .nm-list { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 8px; max-width: 860px; }
-  .nm-list li { background: var(--surface-elevated); border: 1px solid var(--border-default); border-radius: 10px; padding: 10px 14px; font-size: 14px; color: var(--text-secondary); line-height: 1.5; }
+  .nm-list li { background: var(--surface-elevated); border: 1px solid var(--border-default); border-radius: 10px; padding: 10px 14px; font-size: 16px; color: var(--text-secondary); line-height: 1.5; }
   .nm-list strong { color: var(--text-primary); }
 </style>
 </head>
@@ -101,18 +102,10 @@
 <div class="container">
 
   <header class="topbar">
-    <div class="brand">
-      <div class="brand-mark">FS</div>
-      <div class="brand-text">
-        <div class="brand-name">First State Lens</div>
-        <div class="brand-tagline">Civic Analytics Lab · Delaware</div>
-      </div>
-    </div>
-    <div class="topbar-meta">
-      <div class="meta-item"><span class="pulse-dot"></span><span>LIVE DATA</span></div>
-      <div class="meta-item"><span id="meta-providers">— PROVIDERS</span></div>
-    </div>
+    <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
+  <div class="page-meta"><div class="meta-item"><span id="meta-providers">— PROVIDERS</span></div></div>
 
   <main>
   <div class="title-block">
@@ -157,7 +150,7 @@
       <h2 class="section-title" id="county-title">Access by county</h2>
       <span class="section-meta">CHILDREN UNDER 6 PER LICENSED SLOT</span>
     </div>
-    <div class="panel">
+    <div class="panel" tabindex="0" role="region" aria-label="Child care table">
       <table class="data-table">
         <caption>Licensed childcare supply against the under-6 population, by Delaware county. Higher children-per-slot indicates tighter supply.</caption>
         <thead><tr><th scope="col">County</th><th scope="col" class="num">Providers</th><th scope="col" class="num">Licensed capacity</th><th scope="col" class="num">Children under 6</th><th scope="col" class="num">Children per slot</th></tr></thead>
@@ -249,13 +242,13 @@
     // (not a low rating). Ordinal, so the hue carries meaning.
     const starColor = (label) => {
       const l = (label || "").toLowerCase();
-      if (l.includes("five")) return "#f59e0b";
-      if (l.includes("four")) return "#fbbf24";
-      if (l.includes("three")) return "#fcd34d";
+      if (l.includes("five")) return "#855400";
+      if (l.includes("four")) return "#855400";
+      if (l.includes("three")) return "#855400";
       if (l.includes("two")) return "#fde68a";
       if (l.includes("one")) return "#fef08a";
       if (l.includes("starting")) return "#c7d2fe";
-      return "#64748b"; // Not Participating / Unrated — neutral, never red
+      return "#476068"; // Not Participating / Unrated — neutral, never red
     };
     document.getElementById("stars-bars").innerHTML = sd.map((x) =>
       `<div class="bar-row"><span class="bar-label">${esc(x.label)}</span><span class="bar-track"><span class="bar-fill" style="width:${(x.count / max * 100).toFixed(1)}%;background:${starColor(x.label)}"></span></span><span class="bar-value">${fmtInt(x.count)}</span></div>`).join("");
@@ -271,24 +264,21 @@
     if (typeof maplibregl === "undefined") return;
     const map = new maplibregl.Map({
       container: "cc-map",
-      style: {
-        version: 8,
-        sources: { carto: { type: "raster", tiles: ["https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png"], tileSize: 256, attribution: "© OpenStreetMap © CARTO" } },
-        layers: [{ id: "carto", type: "raster", source: "carto" }],
-      },
-      center: [-75.5, 39.1], zoom: 7.4,
+      style: FSLMap.style(),
+      center: [-75.42, 39.15], zoom: 7.2,
     });
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
     map.on("load", async () => {
       try {
+        await FSLMap.fill(map);
         const g = await (await fetch("./data/providers.geojson", { cache: "no-cache" })).json();
         map.addSource("providers", { type: "geojson", data: g });
         map.addLayer({
           id: "providers", type: "circle", source: "providers",
           paint: {
             "circle-radius": ["interpolate", ["linear"], ["get", "capacity"], 0, 3, 50, 5, 200, 9],
-            "circle-color": "#a78bfa", "circle-opacity": 0.7,
-            "circle-stroke-width": 1, "circle-stroke-color": "rgba(167,139,250,0.4)",
+            "circle-color": "#5a2b82", "circle-opacity": 0.7,
+            "circle-stroke-width": 1, "circle-stroke-color": "rgba(90,43,130,0.4)",
           },
         });
         map.on("click", "providers", (e) => {

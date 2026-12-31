@@ -7,7 +7,7 @@
 <meta name="description" content="What Delaware's U.S. House and Senate candidates have raised and spent, as reported to the Federal Election Commission. Public data, sourced, nonpartisan." />
 <link rel="canonical" href="https://firststatelens.com/campaign-finance/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="theme-color" content="#030712" />
+<meta name="theme-color" content="#1c6a86" />
 <meta name="geo.region" content="US-DE" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -71,14 +71,14 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/fsl.css" />
 <style>
   /* Campaign finance accent: violet — deliberately neither party's color. */
-  :root { --accent-primary: #a78bfa; }
+  :root { --accent-primary: #5a2b82; }
   /* Neutrality: no magnitude bars anywhere on this page. Raw filed numbers only,
      so nothing reads as a fundraising scoreboard. */
-  .party-tag { font-family: var(--font-mono, monospace); font-size: .82em; color: var(--text-secondary); letter-spacing: .04em; }
+  .party-tag { font-family: var(--font); font-size: .82em; color: var(--text-secondary); }
 </style>
 </head>
 <body>
@@ -86,18 +86,10 @@
 <div class="container">
 
   <header class="topbar">
-    <div class="brand">
-      <div class="brand-mark">FS</div>
-      <div class="brand-text">
-        <div class="brand-name">First State Lens</div>
-        <div class="brand-tagline">Civic Analytics Lab · Delaware</div>
-      </div>
-    </div>
-    <div class="topbar-meta">
-      <div class="meta-item"><span class="pulse-dot"></span><span>LIVE DATA</span></div>
-      <div class="meta-item"><span id="meta-cycle">CYCLE —</span></div>
-    </div>
+    <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
+  <div class="page-meta"><div class="meta-item"><span id="meta-cycle">CYCLE —</span></div></div>
 
   <main>
   <div class="title-block">
@@ -150,7 +142,7 @@
       <h2 class="section-title" id="ct-title">Every Delaware federal candidate</h2>
       <span class="section-meta" id="ct-meta">FEC · AS FILED</span>
     </div>
-    <div class="panel">
+    <div class="panel" tabindex="0" role="region" aria-label="Candidates table">
       <table class="data-table">
         <caption>Delaware U.S. House and Senate candidates and their as-filed FEC totals. Grouped by office, then by receipts. A dash (—) means no figure was reported. Nothing here is a ranking.</caption>
         <thead><tr>

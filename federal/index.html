@@ -7,7 +7,7 @@
 <meta name="description" content="What federal grants, contracts, and loans flow into Delaware — by agency, recipient, and type. Public data, sourced, nonpartisan." />
 <link rel="canonical" href="https://firststatelens.com/federal/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="theme-color" content="#030712" />
+<meta name="theme-color" content="#1c6a86" />
 <meta name="geo.region" content="US-DE" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -70,7 +70,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/fsl.css" />
 <style>
   /* Federal Dollars accent: cyan (federal / civic). */
@@ -83,18 +83,10 @@
 <div class="container">
 
   <header class="topbar">
-    <div class="brand">
-      <div class="brand-mark">FS</div>
-      <div class="brand-text">
-        <div class="brand-name">First State Lens</div>
-        <div class="brand-tagline">Civic Analytics Lab · Delaware</div>
-      </div>
-    </div>
-    <div class="topbar-meta">
-      <div class="meta-item"><span class="pulse-dot"></span><span>LIVE DATA</span></div>
-      <div class="meta-item"><span id="meta-fy">FY—</span></div>
-    </div>
+    <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
+  <div class="page-meta"><div class="meta-item"><span id="meta-fy">FY—</span></div></div>
 
   <main>
   <div class="title-block">
@@ -153,7 +145,7 @@
       <h2 class="section-title" id="tc-title">Largest contracts</h2>
       <span class="section-meta">BY AWARD AMOUNT · DE PLACE OF PERFORMANCE</span>
     </div>
-    <div class="panel">
+    <div class="panel" tabindex="0" role="region" aria-label="Awards">
       <table class="data-table">
         <caption>Top federal contracts with work performed in Delaware, by award amount.</caption>
         <thead><tr><th scope="col">Recipient</th><th scope="col">Awarding agency</th><th scope="col" class="num">Award amount</th></tr></thead>
@@ -169,7 +161,7 @@
       <h2 class="section-title" id="tg-title">Largest grants</h2>
       <span class="section-meta">BY AWARD AMOUNT · DE PLACE OF PERFORMANCE</span>
     </div>
-    <div class="panel">
+    <div class="panel" tabindex="0" role="region" aria-label="Awards">
       <table class="data-table">
         <caption>Top federal grants and financial-assistance awards in Delaware, by award amount. Large values often reflect federal-to-state pass-through programs.</caption>
         <thead><tr><th scope="col">Recipient</th><th scope="col">Awarding agency</th><th scope="col" class="num">Award amount</th></tr></thead>
@@ -229,7 +221,7 @@
     ];
     const max = Math.max(1, ...buckets.map((b) => b[1]));
     // One distinct hue per award type — color encodes the category, not magnitude.
-    const CAT = ["#38bdf8", "#a78bfa", "#fbbf24", "#34d399", "#fb7185"];
+    const CAT = ["#1c6a86", "#5a2b82", "#855400", "#00573f", "#9b3150"];
     document.getElementById("bd-bars").innerHTML = buckets.map(([label, val], i) =>
       `<div class="bar-row">
          <span class="bar-label">${esc(label)}</span>

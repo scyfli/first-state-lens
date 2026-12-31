@@ -7,7 +7,7 @@
 <meta name="description" content="Proficiency, graduation, chronic absenteeism, and enrollment for every Delaware school district. Public DOE data, sourced, nonpartisan." />
 <link rel="canonical" href="https://firststatelens.com/schools/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="theme-color" content="#030712" />
+<meta name="theme-color" content="#1c6a86" />
 <meta name="geo.region" content="US-DE" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -45,17 +45,17 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/fsl.css" />
 <style>
   /* Schools accent: indigo (education). */
   :root { --accent-primary: var(--indigo-400); }
-  .title-eyebrow { color: var(--indigo-400); border-color: rgba(129,140,248,0.25); background: rgba(129,140,248,0.05); }
-  .title-eyebrow::before { background: var(--indigo-400); box-shadow: 0 0 6px var(--indigo-400); }
+  .title-eyebrow { color: var(--indigo-400); border-color: rgba(61,79,156,0.25); background: rgba(61,79,156,0.05); }
+  .title-eyebrow::before { background: var(--indigo-400); box-shadow: none; }
   .neutrality { border-left-color: var(--indigo-400); }
   .ctrl { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:14px; }
-  .ctrl label { font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--text-tertiary); letter-spacing:.05em; text-transform:uppercase; }
-  .ctrl select { background:var(--surface-base); color:var(--text-primary); border:1px solid var(--border-strong); border-radius:8px; padding:7px 10px; font-size:13px; }
+  .ctrl label { font-family: var(--font); font-size:14px; color:var(--text-tertiary); }
+  .ctrl select { background:var(--surface-base); color:var(--text-primary); border:1px solid var(--border-strong); border-radius:8px; padding:7px 10px; font-size:15px; }
 </style>
 </head>
 <body>
@@ -63,18 +63,10 @@
 <div class="container">
 
   <header class="topbar">
-    <div class="brand">
-      <div class="brand-mark">FS</div>
-      <div class="brand-text">
-        <div class="brand-name">First State Lens</div>
-        <div class="brand-tagline">Civic Analytics Lab · Delaware</div>
-      </div>
-    </div>
-    <div class="topbar-meta">
-      <div class="meta-item"><span class="pulse-dot"></span><span>LIVE DATA</span></div>
-      <div class="meta-item"><span id="meta-districts">— LEAs</span></div>
-    </div>
+    <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
+  <div class="page-meta"><div class="meta-item"><span id="meta-districts">— LEAs</span></div></div>
 
   <main>
   <div class="title-block">
@@ -119,7 +111,7 @@
       <h2 class="section-title" id="dist-title">Every district and charter network</h2>
       <span class="section-meta" id="dist-meta">DE DOE REPORT CARD</span>
     </div>
-    <div class="panel">
+    <div class="panel" tabindex="0" role="region" aria-label="Districts table">
       <div class="ctrl">
         <label for="sortby">Sort by</label>
         <select id="sortby" aria-label="Sort districts by">

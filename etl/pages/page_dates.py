@@ -53,7 +53,11 @@ class PageSpec:
 # citations are not fetches. No page loads a runtime-selected glob. Static builders
 # already put their inputs into the HTML. A changed data period remains content.
 REGISTRY: dict[str, PageSpec] = {
-    "/": PageSpec("index.html", region="header-footer", stamp_class="card-tagline"),
+    "/": PageSpec(
+        "index.html", region="header-footer", stamp_class="updated",
+        data=("assets/lens-base.json", "lens/data/points.json"),
+        volatile={"lens/data/points.json": ("generated_at",)},
+    ),  # assets/lens.js draws the map base and the weekly records.
     "/vote/": PageSpec("vote/index.html"),
     "/candidates/": PageSpec(
         "candidates/index.html", data=("candidates/data/ballot-2026.json",),
@@ -79,7 +83,7 @@ REGISTRY: dict[str, PageSpec] = {
     ),
     "/childcare/": PageSpec(
         "childcare/index.html",
-        data=("childcare/data/childcare-summary.json", "childcare/data/providers.geojson"),
+        data=("assets/lens-base.json", "childcare/data/childcare-summary.json", "childcare/data/providers.geojson"),
         volatile={"childcare/data/childcare-summary.json": ("generated_at",)},
     ),  # providers.geojson has no run timestamps.
     "/votes/": PageSpec(
@@ -100,6 +104,7 @@ REGISTRY: dict[str, PageSpec] = {
     "/dgi-food-access/": PageSpec(
         "dgi-food-access/index.html", region="header-footer",
         data=(
+            "assets/lens-base.json",
             "dgi-food-access/data/dart-routes.geojson",
             "dgi-food-access/data/datapackage.json",
             "dgi-food-access/data/manifest.json",
@@ -124,14 +129,10 @@ RUNTIME_ONLY_SOURCES: dict[str, dict[str, str]] = {
     "/my-delaware/": {"/api/districts": "Worker resolves the submitted address or ZIP at runtime."},
     "/childcare/": {
         "https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.min.js": "Third-party map library; no local response blob.",
-        "https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png": "CARTO basemap tiles selected by viewport at runtime.",
     },
     "/dgi-food-access/": {
         "https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js": "Third-party chart library; no local response blob.",
         "https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.min.js": "Third-party map library; no local response blob.",
-        "https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png": "CARTO basemap tiles selected by viewport at runtime.",
-        "https://b.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png": "CARTO basemap tiles selected by viewport at runtime.",
-        "https://c.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png": "CARTO basemap tiles selected by viewport at runtime.",
     },
 }
 

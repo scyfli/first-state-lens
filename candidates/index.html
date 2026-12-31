@@ -7,7 +7,7 @@
 <meta name="description" content="A plain, nonpartisan record of Delaware's November 3, 2026 general election: which offices were on the ballot, the standardized public record for every candidate, and the certified result for every race. Primary sources only." />
 <link rel="canonical" href="https://firststatelens.com/candidates/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="theme-color" content="#030712" />
+<meta name="theme-color" content="#1c6a86" />
 <meta name="geo.region" content="US-DE" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -26,54 +26,54 @@
 <meta name="twitter:image" content="https://firststatelens.com/assets/og-image.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/fsl.css" />
 <style>
   /* Candidate record accent: violet — deliberately neither red nor blue. */
   :root { --accent-primary: var(--violet-400); }
-  .title-eyebrow { color: var(--violet-400); border-color: rgba(167,139,250,0.25); background: rgba(167,139,250,0.05); }
-  .title-eyebrow::before { background: var(--violet-400); box-shadow: 0 0 6px var(--violet-400); }
+  .title-eyebrow { color: var(--violet-400); border-color: rgba(90,43,130,0.25); background: rgba(90,43,130,0.05); }
+  .title-eyebrow::before { background: var(--violet-400); box-shadow: none; }
   .neutrality { border-left-color: var(--violet-400); }
 
   .race-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; }
   .race { display:block; background:var(--surface-elevated); border:1px solid var(--border-default); border-radius:14px; padding:22px; text-decoration:none; transition:border-color 200ms ease; }
   .race:hover { border-color:var(--border-strong); }
-  .race.live { border-left:3px solid var(--violet-400); }
-  .race-office { font-family:'Space Grotesk',sans-serif; font-size:17px; font-weight:600; color:var(--text-primary); margin-bottom:6px; }
-  .race-desc { font-size:13px; color:var(--text-secondary); line-height:1.5; }
-  .race-status { display:inline-block; margin-top:12px; font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.06em; text-transform:uppercase; color:var(--text-tertiary); }
+  .race.live { border-left:1px solid var(--line); }
+  .race-office { font-family: var(--font); font-size:17px; font-weight:600; color:var(--text-primary); margin-bottom:6px; }
+  .race-desc { font-size:15px; color:var(--text-secondary); line-height:1.5; }
+  .race-status { display:inline-block; margin-top:12px; font-family: var(--font); font-size:14px; color:var(--text-tertiary); }
   .race.live .race-status { color:var(--violet-400); }
 
   .faq { max-width:840px; }
   .faq-item { border-bottom:1px solid var(--border-subtle); padding:18px 0; }
-  .faq-q { font-family:'Space Grotesk',sans-serif; font-size:16px; font-weight:600; color:var(--text-primary); margin-bottom:8px; }
-  .faq-a { font-size:14px; color:var(--text-secondary); line-height:1.6; }
+  .faq-q { font-family: var(--font); font-size:16px; font-weight:600; color:var(--text-primary); margin-bottom:8px; }
+  .faq-a { font-size:16px; color:var(--text-secondary); line-height:1.6; }
   .faq-a a { color:var(--text-secondary); }
-  .sub-h { font-family:'Space Grotesk',sans-serif; font-size:15px; font-weight:600; color:var(--text-primary); margin:26px 0 12px; }
+  .sub-h { font-family: var(--font); font-size:16px; font-weight:600; color:var(--text-primary); margin:26px 0 12px; }
   .dist-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; }
-  .dist { display:flex; flex-direction:column; gap:2px; background:var(--surface-elevated); border:1px solid var(--border-default); border-left:3px solid var(--violet-400); border-radius:10px; padding:10px 12px; text-decoration:none; color:var(--text-primary); font-weight:600; font-size:14px; }
+  .dist { display:flex; flex-direction:column; gap:2px; background:var(--surface-elevated); border:1px solid var(--border-default); border-left:1px solid var(--line); border-radius:10px; padding:10px 12px; text-decoration:none; color:var(--text-primary); font-weight:600; font-size:16px; }
   .dist:hover { border-color:var(--border-strong); }
-  .dist span { font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:400; color:var(--text-secondary); }
-  .fact { font-size:14px; color:var(--text-secondary); line-height:1.6; max-width:860px; margin:10px 0; }
+  .dist span { font-family: var(--font); font-size:14px; font-weight:400; color:var(--text-secondary); }
+  .fact { font-size:16px; color:var(--text-secondary); line-height:1.6; max-width:860px; margin:10px 0; }
   .fact a { color:var(--text-primary); }
-  .src { font-size:12px; color:var(--text-tertiary); margin-top:14px; }
+  .src { font-size:14px; color:var(--text-tertiary); margin-top:14px; }
   .src a { color:var(--text-tertiary); }
-  .bl-form { max-width: 760px; background: var(--surface-elevated); border: 1px solid var(--border-default); border-left: 3px solid var(--violet-400); border-radius: 14px; padding: 18px 20px; }
-  .bl-form label { display: block; font-size: 14px; font-weight: 600; color: var(--text-primary); margin-bottom: 8px; }
+  .bl-form { max-width: 760px; background: var(--surface-elevated); border: 1px solid var(--border-default); border-left:1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+  .bl-form label { display: block; font-size: 16px; font-weight: 600; color: var(--text-primary); margin-bottom: 8px; }
   .bl-row { display: flex; gap: 10px; flex-wrap: wrap; }
-  .bl-row input { flex: 1 1 280px; min-width: 0; font: inherit; font-size: 15px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border-strong); background: rgba(3,7,18,0.6); color: var(--text-primary); }
-  .bl-row button { font: inherit; font-weight: 600; font-size: 14px; padding: 10px 16px; border-radius: 8px; border: 1px solid var(--violet-400); background: rgba(167,139,250,0.15); color: var(--text-primary); cursor: pointer; }
+  .bl-row input { flex: 1 1 280px; min-width: 0; font: inherit; font-size: 16px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border-strong); background: rgba(255,255,255,0.92); color: var(--text-primary); }
+  .bl-row button { font: inherit; font-weight: 600; font-size: 16px; padding: 10px 16px; border-radius: 8px; border: 1px solid var(--violet-400); background: rgba(90,43,130,0.15); color: var(--text-primary); cursor: pointer; }
   .bl-row button:disabled { opacity: .6; cursor: progress; }
-  .bl-privacy { font-size: 12px; color: var(--text-tertiary); margin-top: 10px; }
+  .bl-privacy { font-size: 14px; color: var(--text-tertiary); margin-top: 10px; }
   .bl-result { max-width: 760px; margin-top: 16px; }
-  .bl-status { font-size: 14px; color: var(--text-secondary); margin: 10px 0 0; min-height: 1.4em; max-width: 760px; }
-  .bl-heading { font-family: 'Space Grotesk', sans-serif; font-size: 17px; color: var(--text-primary); margin: 6px 0; }
+  .bl-status { font-size: 16px; color: var(--text-secondary); margin: 10px 0 0; min-height: 1.4em; max-width: 760px; }
+  .bl-heading { font-family: var(--font); font-size: 17px; color: var(--text-primary); margin: 6px 0; }
   .bl-heading:focus { outline: 2px solid var(--violet-400); outline-offset: 4px; }
-  .bl-matched, .bl-msg { font-size: 14px; color: var(--text-secondary); line-height: 1.6; margin: 8px 0; }
+  .bl-matched, .bl-msg { font-size: 16px; color: var(--text-secondary); line-height: 1.6; margin: 8px 0; }
   .bl-matched strong { color: var(--text-primary); }
   .bl-warn { color: var(--amber-400); }
   .bl-list { list-style: none; margin: 10px 0; padding: 0; display: grid; gap: 8px; }
-  .bl-list li { background: var(--surface-elevated); border: 1px solid var(--border-default); border-radius: 10px; padding: 10px 14px; font-size: 14px; }
+  .bl-list li { background: var(--surface-elevated); border: 1px solid var(--border-default); border-radius: 10px; padding: 10px 14px; font-size: 16px; }
   .bl-list a, .bl-msg a { color: var(--text-primary); font-weight: 600; }
   .bl-detail { color: var(--text-secondary); }
 </style>
@@ -83,17 +83,8 @@
 <div class="container">
 
   <header class="topbar">
-    <div class="brand">
-      <div class="brand-mark">FS</div>
-      <div class="brand-text">
-        <div class="brand-name">First State Lens</div>
-        <div class="brand-tagline">Civic Analytics Lab · Delaware</div>
-      </div>
-    </div>
-    <div class="topbar-meta">
-      <div class="meta-item"><span>DELAWARE · 2026</span></div>
-      <div class="meta-item"><a href="/candidates/method/">Method ↗</a></div>
-    </div>
+    <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
 
   <main>

@@ -7,7 +7,7 @@
 <meta name="description" content="Delaware held its general election on November 3, 2026. The dates and rules that applied, from the October 10 registration deadline and early voting October 22 to November 1 to Election Day hours and absentee rules, with a link to the certified results. Sourced to the Delaware Department of Elections." />
 <link rel="canonical" href="https://firststatelens.com/vote/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="theme-color" content="#030712" />
+<meta name="theme-color" content="#1c6a86" />
 <meta name="geo.region" content="US-DE" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -26,37 +26,37 @@
 <meta name="twitter:image" content="https://firststatelens.com/assets/og-image.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/fsl.css" />
 <style>
   /* How-to-vote accent: amber, the same as the deadline banner. A date, not a side. */
   :root { --accent-primary: var(--amber-400); }
-  .title-eyebrow { color: var(--amber-400); border-color: rgba(251,191,36,0.25); background: rgba(251,191,36,0.05); }
-  .title-eyebrow::before { background: var(--amber-400); box-shadow: 0 0 6px var(--amber-400); }
+  .title-eyebrow { color: var(--amber-400); border-color: rgba(133,84,0,0.25); background: rgba(133,84,0,0.05); }
+  .title-eyebrow::before { background: var(--amber-400); box-shadow: none; }
   .prose { max-width: 860px; }
-  .prose p, .prose li { font-size: 15px; color: var(--text-secondary); line-height: 1.6; }
+  .prose p, .prose li { font-size: 16px; color: var(--text-secondary); line-height: 1.6; }
   .prose p + p { margin-top: 10px; }
   .prose ul { margin: 10px 0 0 22px; }
   .prose li { margin: 6px 0; }
   .prose strong { color: var(--text-primary); }
   .prose a, .faq-a a, .dates a { color: var(--text-primary); }
-  .next-up { border: 1px solid rgba(251,191,36,0.4); background: rgba(251,191,36,0.08); border-radius: 14px; padding: 22px 24px; margin-bottom: 36px; max-width: 980px; }
-  .next-up .nu-label { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber-400); margin-bottom: 8px; }
-  .next-up .nu-text { font-family: 'Space Grotesk', sans-serif; font-size: clamp(18px, 2.6vw, 24px); font-weight: 600; line-height: 1.3; color: var(--text-primary); }
-  .next-up a { color: var(--amber-400); font-size: 14px; font-weight: 600; display: inline-block; margin-top: 10px; }
-  .dates { width: 100%; max-width: 980px; border-collapse: collapse; font-size: 14px; }
+  .next-up { border: 1px solid rgba(133,84,0,0.4); background: rgba(133,84,0,0.08); border-radius: 14px; padding: 22px 24px; margin-bottom: 36px; max-width: 980px; }
+  .next-up .nu-label { font-family: var(--font); font-size: 14px; color: var(--amber-400); margin-bottom: 8px; }
+  .next-up .nu-text { font-family: var(--font); font-size: clamp(18px, 2.6vw, 24px); font-weight: 600; line-height: 1.3; color: var(--text-primary); }
+  .next-up a { color: var(--amber-400); font-size: 16px; font-weight: 600; display: inline-block; margin-top: 10px; }
+  .dates { width: 100%; max-width: 980px; border-collapse: collapse; font-size: 16px; }
   .dates th, .dates td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border-subtle); vertical-align: top; }
-  .dates th { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary); font-weight: 500; }
+  .dates th { font-family: var(--font); font-size: 14px; color: var(--text-tertiary); font-weight: 500; }
   .dates td:first-child { white-space: nowrap; color: var(--text-primary); font-weight: 600; }
   .dates td { color: var(--text-secondary); }
   .rule { background: var(--surface-elevated); border: 1px solid var(--border-default); border-radius: 14px; padding: 20px 22px; margin-bottom: 14px; }
-  .rule h3 { font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 600; margin-bottom: 8px; color: var(--text-primary); }
-  .src { font-size: 12px; color: var(--text-tertiary); margin-top: 10px; }
+  .rule h3 { font-family: var(--font); font-size: 16px; font-weight: 600; margin-bottom: 8px; color: var(--text-primary); }
+  .src { font-size: 14px; color: var(--text-tertiary); margin-top: 10px; }
   .src a { color: var(--text-tertiary); }
   .faq { max-width: 860px; }
   .faq-item { border-bottom: 1px solid var(--border-subtle); padding: 18px 0; }
-  .faq-q { font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 600; color: var(--text-primary); margin-bottom: 8px; }
-  .faq-a { font-size: 14px; color: var(--text-secondary); line-height: 1.6; }
+  .faq-q { font-family: var(--font); font-size: 16px; font-weight: 600; color: var(--text-primary); margin-bottom: 8px; }
+  .faq-a { font-size: 16px; color: var(--text-secondary); line-height: 1.6; }
   @media (max-width: 640px) {
     .dates td:first-child { white-space: normal; }
     .dates th, .dates td { padding: 10px 8px; }
@@ -68,17 +68,8 @@
 <div class="container">
 
   <header class="topbar">
-    <a class="brand" href="/" style="text-decoration:none;color:inherit;">
-      <div class="brand-mark">FS</div>
-      <div class="brand-text">
-        <div class="brand-name">First State Lens</div>
-        <div class="brand-tagline">Civic Analytics Lab · Delaware</div>
-      </div>
-    </a>
-    <div class="topbar-meta">
-      <div class="meta-item"><span>GENERAL ELECTION · NOV 3, 2026</span></div>
-      <div class="meta-item"><a href="/results/2026/">2026 results ↗</a></div>
-    </div>
+    <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
 
   <main>

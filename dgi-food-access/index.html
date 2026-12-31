@@ -7,7 +7,7 @@
 <meta name="description" content="The Delaware Grocery Initiative's grant awards, mapped alongside SB 254 food-access indicators — food-desert tracts, SNAP retailers, and DART transit. Public data, sourced, nonpartisan." />
 <link rel="canonical" href="https://firststatelens.com/dgi-food-access/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="theme-color" content="#030712" />
+<meta name="theme-color" content="#1c6a86" />
 <meta name="geo.region" content="US-DE" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -71,10 +71,11 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <link href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.min.css" rel="stylesheet" />
 <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.min.js"></script>
+<script src="/assets/map-base.js"></script>
 <!--
   DGI Food Access Tracker · scaffold v0.1.0
   Methodology v0.2.0 (definition-locked)
@@ -96,41 +97,41 @@
 <style>
   :root {
     /* Slate scale */
-    --slate-950: #020617;
-    --slate-900: #0f172a;
-    --slate-800: #1e293b;
-    --slate-700: #334155;
-    --slate-500: #64748b;
-    --slate-400: #94a3b8;
-    --slate-300: #cbd5e1;
-    --slate-100: #f1f5f9;
+    --slate-950: #ffffff;
+    --slate-900: #ffffff;
+    --slate-800: #eef3f4;
+    --slate-700: #cfd9dc;
+    --slate-500: #476068;
+    --slate-400: #476068;
+    --slate-300: #28434e;
+    --slate-100: #0a2834;
 
     /* Accents */
-    --indigo-400: #818cf8;
-    --indigo-500: #6366f1;
-    --violet-400: #a78bfa;
-    --cyan-400: #22d3ee;
-    --emerald-400: #34d399;
-    --emerald-500: #10b981;
-    --amber-400: #fbbf24;
-    --amber-500: #f59e0b;
-    --rose-400: #fb7185;
-    --rose-500: #f43f5e;
+    --indigo-400: #3d4f9c;
+    --indigo-500: #3d4f9c;
+    --violet-400: #5a2b82;
+    --cyan-400: #1c6a86;
+    --emerald-400: #00573f;
+    --emerald-500: #00573f;
+    --amber-400: #855400;
+    --amber-500: #855400;
+    --rose-400: #9b3150;
+    --rose-500: #9b3150;
 
     /* Semantic */
-    --surface-base: #030712;
-    --surface-raised: #0f172a;
-    --surface-elevated: rgba(15, 23, 42, 0.7);
-    --surface-glass: rgba(15, 23, 42, 0.4);
+    --surface-base: #ffffff;
+    --surface-raised: #ffffff;
+    --surface-elevated: rgba(255,255,255,0.92);
+    --surface-glass: rgba(255,255,255,0.92);
 
-    --text-primary: rgba(248, 250, 252, 0.95);
-    --text-secondary: #cbd5e1;
-    --text-tertiary: #94a3b8;
+    --text-primary: rgba(10,40,52,0.95);
+    --text-secondary: #28434e;
+    --text-tertiary: #476068;
 
-    --border-subtle: rgba(148, 163, 184, 0.08);
-    --border-default: rgba(148, 163, 184, 0.14);
-    --border-strong: rgba(148, 163, 184, 0.22);
-    --border-accent: rgba(52, 211, 153, 0.3);
+    --border-subtle: rgba(10,40,52,0.09);
+    --border-default: rgba(10,40,52,0.16);
+    --border-strong: rgba(10,40,52,0.25);
+    --border-accent: rgba(0,87,63,0.3);
 
     /* DGI dashboard accent: emerald (food access / agriculture) */
     --accent-primary: var(--emerald-400);
@@ -144,7 +145,7 @@
   html { scroll-behavior: smooth; }
 
   body {
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-family: var(--font);
     background: var(--surface-base);
     color: var(--text-primary);
     line-height: 1.5;
@@ -159,9 +160,9 @@
     position: fixed;
     inset: 0;
     background:
-      radial-gradient(ellipse 800px 500px at 15% 20%, rgba(52, 211, 153, 0.06), transparent 50%),
-      radial-gradient(ellipse 600px 400px at 85% 80%, rgba(245, 158, 11, 0.04), transparent 50%),
-      radial-gradient(ellipse 500px 300px at 50% 50%, rgba(99, 102, 241, 0.025), transparent 60%);
+      radial-gradient(ellipse 800px 500px at 15% 20%, rgba(0,87,63,0.06), transparent 50%),
+      radial-gradient(ellipse 600px 400px at 85% 80%, rgba(133,84,0,0.04), transparent 50%),
+      radial-gradient(ellipse 500px 300px at 50% 50%, rgba(61,79,156,0.025), transparent 60%);
     pointer-events: none;
     z-index: 0;
   }
@@ -171,8 +172,8 @@
     position: fixed;
     inset: 0;
     background-image:
-      linear-gradient(rgba(148, 163, 184, 0.025) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(148, 163, 184, 0.025) 1px, transparent 1px);
+      linear-gradient(rgba(10,40,52,0.09) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(10,40,52,0.09) 1px, transparent 1px);
     background-size: 48px 48px;
     pointer-events: none;
     z-index: 0;
@@ -202,37 +203,33 @@
     border-radius: 8px;
     background: linear-gradient(135deg, var(--emerald-500), var(--amber-400));
     display: grid; place-items: center;
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-weight: 700;
     color: white;
     font-size: 18px;
-    box-shadow: 0 0 24px rgba(52, 211, 153, 0.25);
+    box-shadow: none;
   }
   .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
   .brand-name {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 600; font-size: 15px;
-    letter-spacing: 0.01em;
+    font-family: var(--font);
+    font-weight: 600; font-size: 16px;
   }
   .brand-tagline {
-    font-size: 11px;
+    font-size: 14px;
     color: var(--text-tertiary);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
   }
   .topbar-meta {
     display: flex; align-items: center; gap: 24px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-family: var(--font);
+    font-size: 14px;
     color: var(--text-tertiary);
-    letter-spacing: 0.04em;
   }
   .meta-item { display: flex; align-items: center; gap: 8px; }
   .pulse-dot {
     width: 7px; height: 7px;
     border-radius: 50%;
     background: var(--accent-warning);
-    box-shadow: 0 0 8px var(--accent-warning);
+    box-shadow: none;
     animation: pulse 2s ease-in-out infinite;
   }
   @keyframes pulse {
@@ -246,26 +243,24 @@
   }
   .title-eyebrow {
     display: inline-flex; align-items: center; gap: 10px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-family: var(--font);
+    font-size: 14px;
     color: var(--accent-primary);
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
     align-self: flex-start;
     padding: 6px 12px;
     border-radius: 999px;
-    border: 1px solid rgba(52, 211, 153, 0.25);
-    background: rgba(52, 211, 153, 0.05);
+    border: 1px solid rgba(0,87,63,0.25);
+    background: rgba(0,87,63,0.05);
   }
   .title-eyebrow::before {
     content: '';
     width: 6px; height: 6px;
     border-radius: 50%;
     background: var(--accent-primary);
-    box-shadow: 0 0 6px var(--accent-primary);
+    box-shadow: none;
   }
   .title-h1 {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: clamp(28px, 4.5vw, 44px);
     font-weight: 600;
     letter-spacing: -0.02em;
@@ -289,8 +284,6 @@
   }
   .kpi-card {
     background: var(--surface-elevated);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
     border: 1px solid var(--border-default);
     border-radius: 14px;
     padding: 22px 22px 20px;
@@ -314,19 +307,17 @@
   .kpi-card[data-tone="pending"] { --accent-color: var(--amber-400); }
   .kpi-card[data-tone="pending"] {
     border-style: dashed;
-    border-color: rgba(251, 191, 36, 0.3);
+    border-color: rgba(133,84,0,0.3);
   }
 
   .kpi-label {
-    font-size: 11px;
+    font-size: 14px;
     font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: var(--text-tertiary);
     margin-bottom: 10px;
   }
   .kpi-value {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 36px;
     font-weight: 600;
     letter-spacing: -0.02em;
@@ -337,36 +328,34 @@
   .kpi-value-tone-warning { color: var(--accent-warning); }
   .kpi-value-tone-success { color: var(--accent-success); }
   .kpi-unit {
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 500;
     color: var(--text-secondary);
     margin-left: 4px;
   }
   .kpi-context {
     margin-top: 12px;
-    font-size: 12px;
+    font-size: 14px;
     color: var(--text-secondary);
     line-height: 1.45;
   }
   .kpi-context strong { color: var(--text-primary); font-weight: 500; }
   .kpi-source {
     margin-top: 10px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
+    font-family: var(--font);
+    font-size: 14px;
     color: var(--text-tertiary);
-    letter-spacing: 0.04em;
   }
   .kpi-placeholder {
     display: inline-block;
     margin-left: 6px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 9px;
+    font-family: var(--font);
+    font-size: 14px;
     color: var(--accent-warning);
-    background: rgba(251, 191, 36, 0.08);
-    border: 1px solid rgba(251, 191, 36, 0.25);
+    background: rgba(133,84,0,0.08);
+    border: 1px solid rgba(133,84,0,0.25);
     padding: 2px 6px;
     border-radius: 4px;
-    letter-spacing: 0.04em;
     vertical-align: middle;
   }
 
@@ -378,35 +367,31 @@
     border-bottom: 1px solid var(--border-subtle);
   }
   .section-title {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 18px;
     font-weight: 600;
     letter-spacing: -0.01em;
   }
   .section-meta {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-family: var(--font);
+    font-size: 14px;
     color: var(--text-tertiary);
   }
 
   .panel {
     background: var(--surface-elevated);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
     border: 1px solid var(--border-default);
     border-radius: 14px;
     padding: 24px;
   }
   .panel-title {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 15px;
+    font-family: var(--font);
+    font-size: 16px;
     font-weight: 600;
     margin-bottom: 6px;
   }
   .panel-sub {
-    font-size: 12px;
+    font-size: 14px;
     color: var(--text-tertiary);
     margin-bottom: 20px;
   }
@@ -431,18 +416,18 @@
   .gap-row:last-child { margin-bottom: 0; }
   .gap-row-label {
     display: flex; align-items: baseline; justify-content: space-between;
-    font-size: 13px;
+    font-size: 15px;
     color: var(--text-secondary);
   }
   .gap-row-label .num {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-weight: 600;
     color: var(--text-primary);
     font-size: 16px;
   }
   .gap-bar {
     height: 14px;
-    background: rgba(148, 163, 184, 0.08);
+    background: rgba(10,40,52,0.09);
     border-radius: 7px;
     overflow: hidden;
     position: relative;
@@ -452,23 +437,23 @@
     border-radius: 7px;
     background: linear-gradient(90deg, var(--bar-color, var(--emerald-400)), var(--bar-color-2, var(--cyan-400)));
     transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
-    box-shadow: 0 0 12px rgba(52, 211, 153, 0.2);
+    box-shadow: none;
   }
   .gap-bar-fill.danger {
     background: linear-gradient(90deg, var(--rose-500), var(--rose-400));
-    box-shadow: 0 0 12px rgba(244, 63, 94, 0.2);
+    box-shadow: none;
   }
   .gap-bar-fill.warn {
     background: linear-gradient(90deg, var(--amber-500), var(--amber-400));
-    box-shadow: 0 0 12px rgba(245, 158, 11, 0.2);
+    box-shadow: none;
   }
   .gap-bar-fill.success {
     background: linear-gradient(90deg, var(--emerald-500), var(--emerald-400));
-    box-shadow: 0 0 12px rgba(52, 211, 153, 0.2);
+    box-shadow: none;
   }
   .gap-bar-fill.indigo {
     background: linear-gradient(90deg, var(--indigo-500), var(--indigo-400));
-    box-shadow: 0 0 12px rgba(99, 102, 241, 0.2);
+    box-shadow: none;
   }
 
   .math-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
@@ -480,21 +465,19 @@
     padding: 22px;
     position: relative;
   }
-  .math-card[data-state="current"] { border-color: rgba(244, 63, 94, 0.3); }
-  .math-card[data-state="goal"] { border-color: rgba(251, 191, 36, 0.3); }
-  .math-card[data-state="promised"] { border-color: rgba(52, 211, 153, 0.3); }
+  .math-card[data-state="current"] { border-color: rgba(155,49,80,0.3); }
+  .math-card[data-state="goal"] { border-color: rgba(133,84,0,0.3); }
+  .math-card[data-state="promised"] { border-color: rgba(0,87,63,0.3); }
   .math-state {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    font-family: var(--font);
+    font-size: 14px;
     margin-bottom: 6px;
   }
   .math-state-current { color: var(--accent-danger); }
   .math-state-goal { color: var(--accent-warning); }
   .math-state-promised { color: var(--accent-success); }
   .math-headline {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 17px;
     font-weight: 600;
     margin-bottom: 14px;
@@ -503,13 +486,13 @@
   .math-stat-row {
     display: flex; justify-content: space-between;
     padding: 8px 0;
-    font-size: 13px;
+    font-size: 15px;
     border-bottom: 1px solid var(--border-subtle);
   }
   .math-stat-row:last-of-type { border-bottom: none; }
   .math-stat-label { color: var(--text-secondary); }
   .math-stat-value {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--font);
     font-weight: 500;
     color: var(--text-primary);
   }
@@ -517,7 +500,7 @@
     margin-top: 14px;
     padding-top: 14px;
     border-top: 1px solid var(--border-subtle);
-    font-size: 13px;
+    font-size: 15px;
     line-height: 1.5;
     color: var(--text-secondary);
   }
@@ -539,7 +522,7 @@
     content: '"';
     position: absolute;
     top: -2px; left: 14px;
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 56px;
     line-height: 1;
     color: var(--accent-primary);
@@ -547,14 +530,14 @@
     font-weight: 700;
   }
   .quote-text {
-    font-size: 14px; line-height: 1.55;
+    font-size: 16px; line-height: 1.55;
     font-style: italic;
     color: var(--text-primary);
     margin-bottom: 14px;
     margin-top: 6px;
   }
   .quote-attribution {
-    font-size: 11px;
+    font-size: 14px;
     color: var(--text-tertiary);
     line-height: 1.4;
   }
@@ -566,16 +549,14 @@
     border-radius: 14px;
     overflow: hidden;
   }
-  .source-table table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .source-table table { width: 100%; border-collapse: collapse; font-size: 15px; }
   .source-table th {
     text-align: left;
     padding: 14px 18px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-family: var(--font);
+    font-size: 14px;
     color: var(--text-tertiary);
-    background: rgba(15, 23, 42, 0.4);
+    background: rgba(255,255,255,0.92);
     border-bottom: 1px solid var(--border-default);
     font-weight: 500;
   }
@@ -588,14 +569,14 @@
   .source-table tr:last-child td { border-bottom: none; }
   .source-table .src-name { color: var(--text-primary); font-weight: 500; }
   .source-table .src-meta {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-family: var(--font);
+    font-size: 14px;
     color: var(--text-tertiary);
   }
   .source-table a {
     color: var(--accent-primary);
     text-decoration: none;
-    border-bottom: 1px dotted rgba(52, 211, 153, 0.3);
+    border-bottom: 1px dotted rgba(0,87,63,0.3);
   }
   .source-table a:hover { border-bottom-style: solid; }
 
@@ -604,7 +585,7 @@
   /* Map placeholder panel */
   .map-placeholder {
     background: var(--surface-elevated);
-    border: 1px dashed rgba(52, 211, 153, 0.25);
+    border: 1px dashed rgba(0,87,63,0.25);
     border-radius: 14px;
     padding: 48px 32px;
     text-align: center;
@@ -616,12 +597,12 @@
     position: absolute;
     inset: 0;
     background:
-      radial-gradient(ellipse 400px 200px at 20% 80%, rgba(52, 211, 153, 0.08), transparent 60%),
-      radial-gradient(ellipse 300px 200px at 80% 20%, rgba(99, 102, 241, 0.06), transparent 60%);
+      radial-gradient(ellipse 400px 200px at 20% 80%, rgba(0,87,63,0.08), transparent 60%),
+      radial-gradient(ellipse 300px 200px at 80% 20%, rgba(61,79,156,0.06), transparent 60%);
     pointer-events: none;
   }
   .map-placeholder-title {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 17px;
     font-weight: 600;
     color: var(--text-primary);
@@ -629,7 +610,7 @@
     position: relative;
   }
   .map-placeholder-sub {
-    font-size: 13px;
+    font-size: 15px;
     color: var(--text-secondary);
     line-height: 1.55;
     max-width: 640px;
@@ -644,11 +625,10 @@
     position: relative;
   }
   .map-placeholder-layer {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    letter-spacing: 0.04em;
+    font-family: var(--font);
+    font-size: 14px;
     color: var(--text-secondary);
-    background: rgba(15, 23, 42, 0.6);
+    background: rgba(255,255,255,0.92);
     border: 1px solid var(--border-default);
     padding: 4px 10px;
     border-radius: 999px;
@@ -661,23 +641,22 @@
     display: flex; align-items: center; justify-content: space-between;
     flex-wrap: wrap;
     gap: 16px;
-    font-size: 11px;
+    font-size: 14px;
     color: var(--text-tertiary);
-    font-family: 'JetBrains Mono', monospace;
-    letter-spacing: 0.04em;
+    font-family: var(--font);
   }
   .footer-build {
     padding: 4px 10px;
     border: 1px solid var(--border-default);
     border-radius: 999px;
     color: var(--accent-warning);
-    font-size: 10px;
+    font-size: 14px;
   }
 
   @media (max-width: 600px) {
     .container { padding: 18px 18px 48px; }
     .topbar { flex-direction: column; align-items: flex-start; gap: 10px; }
-    .topbar-meta { gap: 12px; flex-wrap: wrap; font-size: 10px; }
+    .topbar-meta { gap: 12px; flex-wrap: wrap; font-size: 14px; }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -687,6 +666,15 @@
     }
   }
 </style>
+<link rel="stylesheet" href="/assets/fsl.css" />
+<style>
+  body::before, body::after { display: none; }
+  .title-h1 .highlight, .title-h1 span { color: inherit; }
+  .section-header { margin-bottom: 14px; }
+  .title-h1 { font-weight: 800; }
+  .kpi-card { border: 0; border-top: 2px solid var(--ink); border-radius: 0; }
+  .kpi-card::before { display: none; }
+</style>
 </head>
 <body>
 <!-- Soft-launch password gate (markup, script, and styles) removed at public launch 2026-07-05. -->
@@ -695,25 +683,8 @@
 
   <!-- ============ Top bar ============ -->
   <header class="topbar">
-    <div class="brand">
-      <div class="brand-mark">FS</div>
-      <div class="brand-text">
-        <div class="brand-name">First State Lens</div>
-        <div class="brand-tagline">Civic Analytics Lab · Delaware</div>
-      </div>
-    </div>
-    <div class="topbar-meta">
-      <div class="meta-item">
-        <span class="pulse-dot"></span>
-        <span>LIVE · v1.0.0</span>
-      </div>
-      <div class="meta-item">
-        <span>METHODOLOGY v0.2.0</span>
-      </div>
-      <div class="meta-item">
-        <span>UPDATED 2026.07.05</span>
-      </div>
-    </div>
+    <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt=""><span class="brand-name">First State Lens</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/inspections/">Restaurants</a><a href="/schools/">Schools</a><a href="/childcare/">Child care</a><a href="/water/">Water</a><a href="/votes/">Lawmakers</a><a href="/my-delaware/">My address</a></nav>
   </header>
 
   <!-- ============ Title block ============ -->
@@ -772,18 +743,18 @@
     .fsl-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
       overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
     #fsl-map { position: relative; width: 100%; height: 540px; border-radius: 12px; overflow: hidden;
-      border: 1px solid rgba(148,163,184,0.12); background: #0b1120; }
-    #fsl-map .maplibregl-popup-content { background: rgba(2,6,23,0.96); color: rgba(248,250,252,0.95);
-      border: 1px solid rgba(148,163,184,0.22); border-radius: 8px; padding: 10px 12px;
-      font: 12px/1.55 'Inter', system-ui, sans-serif; }
-    #fsl-map .maplibregl-popup-content strong { color: #34d399; font-weight: 600; }
+      border: 1px solid rgba(10,40,52,0.14); background: #dfeaec; }
+    #fsl-map .maplibregl-popup-content { background: rgba(255,255,255,0.96); color: rgba(10,40,52,0.95);
+      border: 1px solid rgba(10,40,52,0.25); border-radius: 8px; padding: 10px 12px;
+      font: 15px/1.5 Overpass; }
+    #fsl-map .maplibregl-popup-content strong { color: #00573f; font-weight: 600; }
     #fsl-map .maplibregl-popup-tip { display: none; }
     .map-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px; }
     .map-legend label { display: inline-flex; align-items: center; gap: 7px; cursor: pointer;
-      font: 500 12px/1 'Inter', system-ui, sans-serif; color: var(--text-secondary); user-select: none; }
-    .map-legend input { accent-color: #34d399; width: 14px; height: 14px; }
+      font: 600 15px/1.2 Overpass; color: var(--text-secondary); user-select: none; }
+    .map-legend input { accent-color: #00573f; width: 24px; height: 24px; }
     .map-legend .swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; flex: none; }
-    .map-note { margin-top: 10px; font: 11px/1.5 'JetBrains Mono', monospace; color: #94a3b8; }
+    .map-note { margin-top: 10px; font: 15px/1.5 Overpass; color: #476068; }
     /* Distinguish MapLibre attribution links beyond color (WCAG 1.4.1). */
     #fsl-map .maplibregl-ctrl-attrib a { text-decoration: underline; }
   </style>
@@ -794,13 +765,13 @@
     </div>
     <div id="fsl-map" role="region" aria-label="Interactive map of Delaware food-access layers: SB 254-effective tracts, USDA LILA food-desert tracts, SNAP retailers, DART transit routes, and Senate District 2. Pan and zoom; select a feature for details."></div>
     <div class="map-legend" id="fsl-map-legend" role="group" aria-label="Map layer toggles">
-      <label><input type="checkbox" data-layer="tracts" checked /><span class="swatch" style="background:#34d399"></span>Food-access tracts</label>
-      <label><input type="checkbox" data-layer="snap" checked /><span class="swatch" style="background:#a78bfa"></span>SNAP retailers</label>
-      <label><input type="checkbox" data-layer="dart" /><span class="swatch" style="background:rgba(148,163,184,0.6)"></span>DART transit</label>
-      <label><input type="checkbox" data-layer="sd2" checked /><span class="swatch" style="background:#f8fafc"></span>Senate District 2</label>
+      <label><input type="checkbox" data-layer="tracts" checked /><span class="swatch" style="background:#00573f"></span>Food-access tracts</label>
+      <label><input type="checkbox" data-layer="snap" checked /><span class="swatch" style="background:#5a2b82"></span>SNAP retailers</label>
+      <label><input type="checkbox" data-layer="dart" /><span class="swatch" style="background:rgba(10,40,52,0.69)"></span>DART transit</label>
+      <label><input type="checkbox" data-layer="sd2" checked /><span class="swatch" style="background:#0a2834"></span>Senate District 2</label>
     </div>
     <div class="map-note" id="fsl-map-note">Loading layers…</div>
-    <div class="map-note" style="margin-top:6px;">Tract fill — <span style="color:#34d399">■</span> SB 254-effective · <span style="color:#fbbf24">■</span> low-income · <span style="color:#22d3ee">■</span> USDA LILA food desert</div>
+    <div class="map-note" style="margin-top:6px;">Tract fill — <span style="color:#00573f">■</span> SB 254-effective · <span style="color:#855400">■</span> low-income · <span style="color:#1c6a86">■</span> USDA LILA food desert</div>
     <p class="fsl-sr-only" id="fsl-map-summary"></p>
   </section>
   <script>
@@ -810,10 +781,10 @@
     // Delaware bounding box — frames the state on init.
     const DE_BOUNDS = [[-75.80, 38.43], [-74.96, 39.86]];
     const PALETTE = {
-      effective: 'rgba(52,211,153,0.55)', effLine: 'rgba(52,211,153,0.95)',
-      lowincome: 'rgba(251,191,36,0.45)', other: 'rgba(100,116,139,0.22)',
-      lila: 'rgba(34,211,238,0.16)', lilaLine: 'rgba(34,211,238,0.45)',
-      snap: 'rgba(167,139,250,0.7)', dart: 'rgba(148,163,184,0.45)', sd2: 'rgba(248,250,252,0.7)'
+      effective: 'rgba(0,87,63,0.55)', effLine: 'rgba(0,87,63,0.95)',
+      lowincome: 'rgba(133,84,0,0.45)', other: 'rgba(10,40,52,0.25)',
+      lila: 'rgba(28,106,134,0.16)', lilaLine: 'rgba(28,106,134,0.45)',
+      snap: 'rgba(90,43,130,0.7)', dart: 'rgba(10,40,52,0.52)', sd2: 'rgba(10,40,52,0.7)'
     };
     let built = false, map = null;
 
@@ -827,13 +798,7 @@
       built = true;
       map = new maplibregl.Map({
         container: 'fsl-map', bounds: DE_BOUNDS, fitBoundsOptions: { padding: 24 }, minZoom: 6, maxZoom: 15,
-        style: { version: 8,
-          sources: { carto: { type: 'raster', tileSize: 256,
-            tiles: ['https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png',
-                    'https://b.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png',
-                    'https://c.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png'],
-            attribution: '© OpenStreetMap contributors © CARTO' } },
-          layers: [{ id: 'carto', type: 'raster', source: 'carto' }] }
+        style: FSLMap.style()
       });
       map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
       map.on('error', (e) => { note.textContent = 'Map error: ' + ((e && e.error && e.error.message) || 'unknown'); });
@@ -841,6 +806,7 @@
     }
     async function onLoad() {
       try {
+        await FSLMap.fill(map);
         const [sd2, lila, dart, snap, sb254] = await Promise.all([
           getJSON('senate-district-2.geojson'), getJSON('usda-lila-tracts.geojson'),
           getJSON('dart-routes.geojson'), getJSON('snap-retailers.geojson'),
@@ -858,7 +824,7 @@
         map.addLayer({ id: 'sb254-fill', type: 'fill', source: 'sb254',
           paint: { 'fill-color': ['case', ['get', 'sb254_effective'], PALETTE.effective, ['get', 'low_income'], PALETTE.lowincome, PALETTE.other] } });
         map.addLayer({ id: 'sb254-line', type: 'line', source: 'sb254',
-          paint: { 'line-color': ['case', ['get', 'sb254_effective'], PALETTE.effLine, 'rgba(148,163,184,0.22)'], 'line-width': ['case', ['get', 'sb254_effective'], 1.4, 0.3] } });
+          paint: { 'line-color': ['case', ['get', 'sb254_effective'], PALETTE.effLine, 'rgba(10,40,52,0.25)'], 'line-width': ['case', ['get', 'sb254_effective'], 1.4, 0.3] } });
 
         map.addSource('lila', { type: 'geojson', data: lila });
         map.addLayer({ id: 'lila', type: 'line', source: 'lila',
@@ -957,25 +923,25 @@
       <div class="panel">
         <div class="panel-title">USDA LILA (federal)</div>
         <div class="panel-sub">Low-Income, Low-Access. Census-tract level, USDA Food Access Research Atlas.</div>
-        <div style="font-size: 13px; line-height: 1.6; color: var(--text-secondary);">
-          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-subtle);"><span>Urban access</span><span style="font-family: 'JetBrains Mono', monospace; color: var(--text-primary);">1.0 mi to supermarket</span></div>
-          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-subtle);"><span>Rural access</span><span style="font-family: 'JetBrains Mono', monospace; color: var(--text-primary);">10 mi to supermarket</span></div>
-          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-subtle);"><span>Low-income</span><span style="font-family: 'JetBrains Mono', monospace; color: var(--text-primary);">Poverty ≥20% OR MFI ≤80%</span></div>
-          <div style="display: flex; justify-content: space-between; padding: 8px 0;"><span>Eligible source</span><span style="font-family: 'JetBrains Mono', monospace; color: var(--text-primary);">Supermarket / large grocery</span></div>
+        <div style="font-size: 15px; line-height: 1.6; color: var(--text-secondary);">
+          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-subtle);"><span>Urban access</span><span style="font-family: var(--font); color: var(--text-primary);">1.0 mi to supermarket</span></div>
+          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-subtle);"><span>Rural access</span><span style="font-family: var(--font); color: var(--text-primary);">10 mi to supermarket</span></div>
+          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-subtle);"><span>Low-income</span><span style="font-family: var(--font); color: var(--text-primary);">Poverty ≥20% OR MFI ≤80%</span></div>
+          <div style="display: flex; justify-content: space-between; padding: 8px 0;"><span>Eligible source</span><span style="font-family: var(--font); color: var(--text-primary);">Supermarket / large grocery</span></div>
         </div>
       </div>
       <div class="panel" style="border-color: var(--border-accent);">
         <div class="panel-title" style="color: var(--accent-primary);">SB 254 (statute)</div>
         <div class="panel-sub">Title 16 Ch. 36. Statute is unit-agnostic; dashboard interprets at tract level.</div>
-        <div style="font-size: 13px; line-height: 1.6; color: var(--text-secondary);">
-          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-subtle);"><span>Urban access</span><span style="font-family: 'JetBrains Mono', monospace; color: var(--accent-primary);">0.5 mi to food resource</span></div>
-          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-subtle);"><span>Rural access</span><span style="font-family: 'JetBrains Mono', monospace; color: var(--text-primary);">10 mi (same as LILA)</span></div>
-          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-subtle);"><span>Low-income</span><span style="font-family: 'JetBrains Mono', monospace; color: var(--text-primary);">"Typically lower-income" (qualitative)</span></div>
-          <div style="display: flex; justify-content: space-between; padding: 8px 0;"><span>Eligible sources</span><span style="font-family: 'JetBrains Mono', monospace; color: var(--accent-primary);">Pantries, corner stores, specialty grocers, +</span></div>
+        <div style="font-size: 15px; line-height: 1.6; color: var(--text-secondary);">
+          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-subtle);"><span>Urban access</span><span style="font-family: var(--font); color: var(--accent-primary);">0.5 mi to food resource</span></div>
+          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-subtle);"><span>Rural access</span><span style="font-family: var(--font); color: var(--text-primary);">10 mi (same as LILA)</span></div>
+          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-subtle);"><span>Low-income</span><span style="font-family: var(--font); color: var(--text-primary);">"Typically lower-income" (qualitative)</span></div>
+          <div style="display: flex; justify-content: space-between; padding: 8px 0;"><span>Eligible sources</span><span style="font-family: var(--font); color: var(--accent-primary);">Pantries, corner stores, specialty grocers, +</span></div>
         </div>
       </div>
     </div>
-    <div style="margin-top: 16px; font-size: 12px; color: var(--text-tertiary); line-height: 1.55; max-width: 980px;">
+    <div style="margin-top: 16px; font-size: 14px; color: var(--text-tertiary); line-height: 1.55; max-width: 980px;">
       <strong style="color: var(--text-secondary);">Cross-walk consequence:</strong> in urban Delaware (Wilmington especially), SB 254-effective tracts will generally be a <em>superset</em> of USDA LILA tracts because the 0.5-mi threshold is more restrictive than 1.0-mi. The broader "food resource" denominator partially offsets this — pantries and corner stores count under SB 254 but not under USDA LILA. In rural Sussex, the two definitions converge at the 10-mi threshold. The dashboard ships <strong>both</strong> as filterable layers; methodology v0.2.0 §Q6 specifies the precise tract-level rule.
     </div>
   </section>
@@ -1053,8 +1019,8 @@
         </tbody>
       </table>
     </div>
-    <div style="margin-top: 16px; font-size: 12px; color: var(--text-tertiary); line-height: 1.55; max-width: 980px;">
-      <strong style="color: var(--text-secondary);">Calculation notes:</strong> Statewide mean ($17.15 per food-insecure resident) = $2.15M deployed ÷ 125,370 food-insecure individuals. County-level food insecurity figures: Sussex (32,050 / 13.3%) is confirmed from MMG 2025; New Castle and Kent are scaffold placeholders pending the bulk ETL pull. Tract-level distribution requires population-weighted areal interpolation (methodology v0.2.0 §Q3) using ACS block-group population as the weighting layer. Both USDA LILA and SB 254-effective tract layers ship; the 50% population threshold for SB 254-effective is tunable in the bulk-data ETL. Full methodology in <code style="font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 2px 6px; background: rgba(15, 23, 42, 0.6); border-radius: 4px; color: var(--text-secondary);">/methodology/dgi-food-access-kpi-definitions.md</code>.
+    <div style="margin-top: 16px; font-size: 14px; color: var(--text-tertiary); line-height: 1.55; max-width: 980px;">
+      <strong style="color: var(--text-secondary);">Calculation notes:</strong> Statewide mean ($17.15 per food-insecure resident) = $2.15M deployed ÷ 125,370 food-insecure individuals. County-level food insecurity figures: Sussex (32,050 / 13.3%) is confirmed from MMG 2025; New Castle and Kent are scaffold placeholders pending the bulk ETL pull. Tract-level distribution requires population-weighted areal interpolation (methodology v0.2.0 §Q3) using ACS block-group population as the weighting layer. Both USDA LILA and SB 254-effective tract layers ship; the 50% population threshold for SB 254-effective is tunable in the bulk-data ETL. Full methodology in <code style="font-family: var(--font); font-size: 14px; padding: 2px 6px; background: rgba(255,255,255,0.92); border-radius: 4px; color: var(--text-secondary);">/methodology/dgi-food-access-kpi-definitions.md</code>.
     </div>
   </section>
 
@@ -1068,12 +1034,12 @@
 
 <script>
   // Shared chart styling
-  const TEXT_PRIMARY = 'rgba(248, 250, 252, 0.95)';
-  const TEXT_SECONDARY = 'rgba(148, 163, 184, 0.7)';
-  const TEXT_TERTIARY = 'rgba(100, 116, 139, 0.5)';
-  const GRID_COLOR = 'rgba(148, 163, 184, 0.06)';
-  const FONT_FAMILY = "'Inter', system-ui, sans-serif";
-  const MONO_FAMILY = "'JetBrains Mono', monospace";
+  const TEXT_PRIMARY = 'rgba(10,40,52,0.95)';
+  const TEXT_SECONDARY = 'rgba(10,40,52,0.8)';
+  const TEXT_TERTIARY = 'rgba(10,40,52,0.57)';
+  const GRID_COLOR = 'rgba(10,40,52,0.09)';
+  const FONT_FAMILY = "'Overpass'";
+  const MONO_FAMILY = "'Overpass'";
 
   Chart.defaults.font.family = FONT_FAMILY;
   Chart.defaults.color = TEXT_SECONDARY;
@@ -1089,20 +1055,20 @@
         label: 'Dollars awarded',
         data: [475000, 475000, 475000, 475000, 250000, 712500],
         backgroundColor: [
-          'rgba(52, 211, 153, 0.5)',
-          'rgba(52, 211, 153, 0.5)',
-          'rgba(52, 211, 153, 0.5)',
-          'rgba(52, 211, 153, 0.5)',
-          'rgba(34, 211, 238, 0.5)',
-          'rgba(52, 211, 153, 0.5)'
+          'rgba(0,87,63,0.5)',
+          'rgba(0,87,63,0.5)',
+          'rgba(0,87,63,0.5)',
+          'rgba(0,87,63,0.5)',
+          'rgba(28,106,134,0.5)',
+          'rgba(0,87,63,0.5)'
         ],
         borderColor: [
-          'rgba(52, 211, 153, 1)',
-          'rgba(52, 211, 153, 1)',
-          'rgba(52, 211, 153, 1)',
-          'rgba(52, 211, 153, 1)',
-          'rgba(34, 211, 238, 1)',
-          'rgba(52, 211, 153, 1)'
+          'rgba(0,87,63,1)',
+          'rgba(0,87,63,1)',
+          'rgba(0,87,63,1)',
+          'rgba(0,87,63,1)',
+          'rgba(28,106,134,1)',
+          'rgba(0,87,63,1)'
         ],
         borderWidth: 1.5,
         borderRadius: 4
@@ -1114,8 +1080,8 @@
       plugins: {
         legend: { display: false },
         tooltip: {
-          backgroundColor: 'rgba(2, 6, 23, 0.95)',
-          borderColor: 'rgba(148, 163, 184, 0.2)',
+          backgroundColor: 'rgba(255,255,255,0.95)',
+          borderColor: 'rgba(10,40,52,0.23)',
           borderWidth: 1,
           padding: 12,
           callbacks: {
@@ -1143,8 +1109,8 @@
   // ===== Cumulative deployed dollars =====
   const cumCtx = document.getElementById('cumChart').getContext('2d');
   const gradAccent = cumCtx.createLinearGradient(0, 0, 0, 280);
-  gradAccent.addColorStop(0, 'rgba(52, 211, 153, 0.35)');
-  gradAccent.addColorStop(1, 'rgba(52, 211, 153, 0)');
+  gradAccent.addColorStop(0, 'rgba(0,87,63,0.35)');
+  gradAccent.addColorStop(1, 'rgba(0,87,63,0)');
 
   const cumLabels = ['Cycle 1', 'Cycle 2', 'Cycle 3', 'Cycle 4', '2025 round', 'Cycle 5'];
   // Deployed (disbursed) line tops out at $2.15M; Cycle 5 is awarded but not yet
@@ -1160,25 +1126,25 @@
         {
           label: 'Deployed (actual)',
           data: cumActual,
-          borderColor: 'rgba(52, 211, 153, 1)',
+          borderColor: 'rgba(0,87,63,1)',
           borderWidth: 2.5,
           backgroundColor: gradAccent,
           fill: true,
           pointRadius: 3,
-          pointBackgroundColor: 'rgba(52, 211, 153, 1)',
-          pointBorderColor: '#0f172a',
+          pointBackgroundColor: 'rgba(0,87,63,1)',
+          pointBorderColor: '#ffffff',
           pointBorderWidth: 2,
           tension: 0.25
         },
         {
           label: 'Projected with Cycle 5',
           data: cumProjected,
-          borderColor: 'rgba(251, 191, 36, 0.8)',
+          borderColor: 'rgba(133,84,0,0.8)',
           borderDash: [3, 3],
           borderWidth: 2,
           backgroundColor: 'transparent',
           pointRadius: 2,
-          pointBackgroundColor: 'rgba(251, 191, 36, 1)',
+          pointBackgroundColor: 'rgba(133,84,0,1)',
           tension: 0.2
         }
       ]
@@ -1193,8 +1159,8 @@
           labels: { boxWidth: 10, boxHeight: 10, padding: 14, font: { size: 11 }, usePointStyle: true, pointStyle: 'rectRounded' }
         },
         tooltip: {
-          backgroundColor: 'rgba(2, 6, 23, 0.95)',
-          borderColor: 'rgba(148, 163, 184, 0.2)',
+          backgroundColor: 'rgba(255,255,255,0.95)',
+          borderColor: 'rgba(10,40,52,0.23)',
           borderWidth: 1,
           padding: 12,
           titleFont: { family: MONO_FAMILY, size: 11 },

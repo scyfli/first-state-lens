@@ -185,10 +185,21 @@ def test_name_absorbing_contact_block_fails():
 
 def test_withdrawn_incumbent_is_not_called_a_candidate():
     from etl.pages import candidate_pages as cp
-    race = {"level": "state-house", "district": 1, "current_holder": {"name": "Test Candidate Gamma", "party": "Republican"},
+    race = {"level": "county", "current_holder": {"name": "Test Candidate Gamma", "party": "Republican",
+            "source": "https://example.test/", "source_label": "Test source"},
             "candidates": [{"name": "Test Candidate Gamma", "status": "withdrawn", "withdrawn_on": "2026-08-03", "incumbent": True}]}
-    out = cp.holder_block(race, "State House District 1")
+    out = cp.holder_block(race, "County seat")
     assert "withdrew from this race on August 3, 2026" in out and "is a candidate" not in out
+
+
+def test_legislative_seat_names_the_member_on_the_current_roster(monkeypatch):
+    from etl.pages import candidate_pages as cp
+    monkeypatch.setattr(cp, "post_election", lambda: True)
+    monkeypatch.setattr(cp, "seated_members", lambda: {"state-house-1": {
+        "name": "New Member", "party": "Democratic", "source": "https://example.test/", "checked": "2026-12-30"}})
+    race = {"level": "state-house", "district": 1, "current_holder": {"name": "Old Member", "party": "Republican"}, "candidates": []}
+    out = cp.holder_block(race, "State House District 1")
+    assert "New Member" in out and "December 30, 2026" in out and "Old Member" not in out
 
 
 # --- Cato (codex gpt-6-astra) cross-vendor fixes, 2026-10-06 ------------------------
