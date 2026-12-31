@@ -23,7 +23,7 @@
 - [Example water system page](https://firststatelens.com/water/system/de0000263/): One page per Delaware public water system at /water/system/<pwsid>/. Source: EPA SDWIS.
 - [Where Delaware's Money Goes](https://firststatelens.com/spending/): Every dollar the State of Delaware disbursed in the latest complete fiscal year, by department, category, and vendor. Source: DE Online Checkbook.
 - [Federal Dollars into Delaware](https://firststatelens.com/federal/): Every federal grant, contract, and loan with work performed in Delaware. Source: USAspending.gov.
-- [Childcare Access in Delaware](https://firststatelens.com/childcare/): Every licensed childcare provider, capacity, quality rating, and children-per-slot by county. Source: DE Office of Child Care Licensing + U.S. Census.
+- [Childcare Access in Delaware](https://firststatelens.com/childcare/): Every licensed child care center, capacity, quality rating, and children-per-slot by county. Source: DE Office of Child Care Licensing + U.S. Census.
 - [How Your Delaware Legislator Votes](https://firststatelens.com/votes/): The recorded roll-call voting record of every member of the Delaware General Assembly this session. Source: Open States.
 - [Delaware Federal Campaign Finance](https://firststatelens.com/campaign-finance/): What Delaware's U.S. House and Senate candidates raised and spent this cycle. Source: FEC OpenFEC.
 - [Kent County Property Reassessment](https://firststatelens.com/reassessment/): Aggregate assessed property values for Kent County after its 2024 reassessment — median and total assessed value, land vs improvements, and a breakdown by property type. Assessed value only; no tax figures and no owner data. Source: Kent County, Delaware ArcGIS parcels.

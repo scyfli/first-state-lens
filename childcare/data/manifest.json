@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:25:23Z",
+  "generated_at": "2026-12-31T01:56:23Z",
   "dashboard": "childcare-access",
   "sources": {
     "providers": {
@@ -15,7 +15,8 @@
   },
   "row_counts": {
     "providers": 1180,
-    "mapped_points": 1180,
+    "centers": 594,
+    "mapped_points": 594,
     "total_capacity": 66652,
     "total_children_under_6": 66258
   }
